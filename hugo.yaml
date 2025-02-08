@@ -1,6 +1,6 @@
 baseURL: "https://sample-url.io"
 title: brt.fyi
-copyright: ©brt
+copyright: ©Max Bretschneider
 paginate: 5
 theme: [PaperMod]
 
