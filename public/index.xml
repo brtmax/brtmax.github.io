@@ -2,30 +2,30 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>brt.fyi</title>
-    <link>http://localhost:38745/</link>
+    <link>http://localhost:38785/</link>
     <description>Recent content on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:38745/images/papermod-cover.png</url>
-      <link>http://localhost:38745/images/papermod-cover.png</link>
+      <url>http://localhost:38785/images/papermod-cover.png</url>
+      <link>http://localhost:38785/images/papermod-cover.png</link>
     </image>
     <generator>Hugo -- 0.147.0</generator>
     <language>en</language>
     <copyright>©Max Bretschneider</copyright>
     <lastBuildDate>Sat, 03 May 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:38745/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:38785/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Moccamaster KBG Select Repair and Cleaning Guide</title>
-      <link>http://localhost:38745/posts/moccamaster-repair/</link>
+      <link>http://localhost:38785/posts/moccamaster-repair/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:38745/posts/moccamaster-repair/</guid>
+      <guid>http://localhost:38785/posts/moccamaster-repair/</guid>
       <description>Complete disassembly, cleaning and repair guide for Moccamaster KBG Select coffee makers. Step-by-step instructions for fixing leaks, cleaning, and maintenance with photos.</description>
     </item>
     <item>
       <title>OpenCV Bin Picking Challenge</title>
-      <link>http://localhost:38745/posts/opencv-bpc/</link>
+      <link>http://localhost:38785/posts/opencv-bpc/</link>
       <pubDate>Sun, 02 Feb 2025 17:23:30 +0100</pubDate>
-      <guid>http://localhost:38745/posts/opencv-bpc/</guid>
+      <guid>http://localhost:38785/posts/opencv-bpc/</guid>
       <description>&lt;h3 id=&#34;what-is-the-opencv-bin-picking-challenge&#34;&gt;What is the OpenCV Bin Picking Challenge?&lt;/h3&gt;
 &lt;p&gt;The OpenCV Bin Picking Challenge focuses on robotic object detection and manipulation in industrial settings. The core task involves identifying and localizing objects in bins - a common challenge in manufacturing and warehouse automation. Participants must develop algorithms that can accurately detect objects despite challenging conditions like overlapping, varying orientations, and complex lighting situations.&lt;/p&gt;
 &lt;p&gt;The challenge specifically emphasizes the use of polarization imaging, which offers unique advantages over traditional RGB or depth imaging for detecting reflective objects. This approach helps address common industrial vision problems like glare and specular reflections that often confound conventional computer vision methods.&lt;/p&gt;</description>
