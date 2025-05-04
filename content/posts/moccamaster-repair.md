@@ -43,7 +43,7 @@ Additionally, some of the screws inside are hard to reach. For this, it was real
 | Water | |
 | Towel | |
 | Toothbrush | |
-A bent toothbrush came in very useful in combination with a cleaning paste, but be careful not to use too abrasive paste. 
+The (bent) toothbrush came in very useful in combination with a cleaning paste, but be careful not to use too abrasive paste. 
 
 ## Before You Begin
 - Unplug the machine and let it cool completely
@@ -67,28 +67,28 @@ After letting the machine cool down, turn the machine on it's side and place it 
 </div>
 
 The inside of the machine looks like this:
-![Inside](/images/Moccamaster/underside.JPEG)
+![Inside of the machine](/images/Moccamaster/underside.JPEG)
 As well as the tooling, it's possible that the elements inside have also changed over the years. Be sure to take picutres throughout so you can reassemble the machine correctly.
 
 ### 2. Removing The Filter Funnel Holder
 
-The filter funnel holder can be removed by unscrewing the 2 screws on the side of the holder. They are difficult to reach, so I used a magnetic bit holder extender to reach them.
+The filter funnel holder can be removed by unscrewing the 2 screws on the side of the holder. They are difficult to reach, so I used a magnetic bit holder extender to reach them. This one is by iFixit.
 
-![Removing screws](/images/Moccamaster/extender.JPG)
+![Magnetic bit holder extender](/images/Moccamaster/extender.JPG)
 
 After removing both of the screws, the holder itself can be taken apart into two parts simply by pulling them apart slightly. It can get greasy under there, so it is suggested to clean it up before reassembling.
 
 <div style="display: flex; gap: 10px; margin: 20px 0;">
-    <img src="/images/Moccamaster/IMG_2014.JPG" alt="Bottom view" style="width: 49%;">
-    <img src="/images/Moccamaster/IMG_1996.JPG" alt="Removing screws" style="width: 49%;">
+    <img src="/images/Moccamaster/IMG_2014.JPG" alt="Screws on the bottom of the holder" style="width: 49%;">
+    <img src="/images/Moccamaster/IMG_1996.JPG" alt="Two parts of the holder" style="width: 49%;">
 </div>
 
 ### 3. Removing The Floating Element Cover
 Carefully remove the floating element cover by prying it open with a flathead screwdriver.
 
 <div style="display: flex; gap: 10px; margin: 20px 0;">
-    <img src="/images/Moccamaster/IMG_2006.JPG" alt="Bottom view" style="width: 49%;">
-    <img src="/images/Moccamaster/IMG_2002.JPG" alt="Removing screws" style="width: 49%;">
+    <img src="/images/Moccamaster/IMG_2006.JPG" alt="Floating element cover" style="width: 49%;">
+    <img src="/images/Moccamaster/IMG_2002.JPG" alt="Removed cover" style="width: 49%;">
 </div>
 Picture shows it after full disassembly.
 
@@ -100,47 +100,47 @@ I swear, there is a system to this.
 
 Starting with the switches: 
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0;">
-    <img src="/images/Moccamaster/IMG_2035.JPG" alt="Step detail" style="width: calc(50% - 5px);">
-    <img src="/images/Moccamaster/IMG_2034.JPG" alt="Step detail" style="width: calc(50% - 5px);">
-    <img src="/images/Moccamaster/IMG_2033.JPG" alt="Step detail" style="width: calc(50% - 5px);">
-    <img src="/images/Moccamaster/IMG_2032.JPG" alt="Step detail" style="width: calc(50% - 5px);">
-    <img src="/images/Moccamaster/IMG_2031.JPG" alt="Step detail" style="width: calc(50% - 5px);">
-    <img src="/images/Moccamaster/IMG_2030.JPG" alt="Step detail" style="width: calc(50% - 5px);">
-    <img src="/images/Moccamaster/IMG_2029.JPG" alt="Step detail" style="width: calc(50% - 5px);">
-    <img src="/images/Moccamaster/IMG_2028.JPG" alt="Step detail" style="width: calc(50% - 5px);">
+    <img src="/images/Moccamaster/IMG_2035.JPG" alt="Step 1" style="width: calc(50% - 5px);">
+    <img src="/images/Moccamaster/IMG_2034.JPG" alt="Step 2" style="width: calc(50% - 5px);">
+    <img src="/images/Moccamaster/IMG_2033.JPG" alt="Step 3" style="width: calc(50% - 5px);">
+    <img src="/images/Moccamaster/IMG_2032.JPG" alt="Step 4" style="width: calc(50% - 5px);">
+    <img src="/images/Moccamaster/IMG_2031.JPG" alt="Step 5" style="width: calc(50% - 5px);">
+    <img src="/images/Moccamaster/IMG_2030.JPG" alt="Step 6" style="width: calc(50% - 5px);">
+    <img src="/images/Moccamaster/IMG_2029.JPG" alt="Step 7" style="width: calc(50% - 5px);">
+    <img src="/images/Moccamaster/IMG_2028.JPG" alt="Step 8" style="width: calc(50% - 5px);">
 </div>
 
 After disconnecting them, they can then be removed by pressing against the sides and pulling them out. This is a bit tricky and requires some wiggling them out. 
 <div style="display: flex; gap: 10px; margin: 20px 0;">
-    <img src="/images/Moccamaster/switch1.JPG" alt="Bottom view" style="width: 49%;">
-    <img src="/images/Moccamaster/switch2.JPG" alt="Removing screws" style="width: 49%;">
+    <img src="/images/Moccamaster/switch1.JPG" alt="Switches connected" style="width: 49%;">
+    <img src="/images/Moccamaster/switch2.JPG" alt="Switches disconnected" style="width: 49%;">
 </div>
 
 Continue by disconnecting the hotplate. Unscrew it and remove the wire. 
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0;">
-    <img src="/images/Moccamaster/IMG_0422.JPEG" alt="Step detail" style="width: calc(50% - 5px);">
-    <img src="/images/Moccamaster/IMG_0421.JPEG" alt="Step detail" style="width: calc(50% - 5px);">
-    <img src="/images/Moccamaster/IMG_0420.JPEG" alt="Step detail" style="width: calc(50% - 5px);">
-    <img src="/images/Moccamaster/IMG_0419.JPEG" alt="Step detail" style="width: calc(50% - 5px);">
+    <img src="/images/Moccamaster/IMG_0422.JPEG" alt="Step 1" style="width: calc(50% - 5px);">
+    <img src="/images/Moccamaster/IMG_0421.JPEG" alt="Step 2" style="width: calc(50% - 5px);">
+    <img src="/images/Moccamaster/IMG_0420.JPEG" alt="Step 3" style="width: calc(50% - 5px);">
+    <img src="/images/Moccamaster/IMG_0419.JPEG" alt="Step 4" style="width: calc(50% - 5px);">
 </div>
 
 The wires and the ground connection from the heating element can then be unscrewed and removed
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0;">
-    <img src="/images/Moccamaster/IMG_0424.JPEG" alt="Step detail" style="width: calc(50% - 5px);">
-    <img src="/images/Moccamaster/IMG_0423.JPEG" alt="Step detail" style="width: calc(50% - 5px);">
-    <img src="/images/Moccamaster/IMG_2036.JPG" alt="Step detail" style="width: calc(50% - 5px);">
-    <img src="/images/Moccamaster/IMG_2024.JPG" alt="Step detail" style="width: calc(50% - 5px);">
+    <img src="/images/Moccamaster/IMG_0424.JPEG" alt="Step 1" style="width: calc(50% - 5px);">
+    <img src="/images/Moccamaster/IMG_0423.JPEG" alt="Step 2" style="width: calc(50% - 5px);">
+    <img src="/images/Moccamaster/IMG_2036.JPG" alt="Step 3" style="width: calc(50% - 5px);">
+    <img src="/images/Moccamaster/IMG_2024.JPG" alt="Step 4" style="width: calc(50% - 5px);">
 </div>
 Dont forget the small additional screw on the side.
 
-![Placing screws](/images/Moccamaster/IMG_2038.JPG)
+![Small screw inside](/images/Moccamaster/IMG_2038.JPG)
 
 After everything is disconnected, it is not possible to disconnect the underside from the tower. Be careful when pulling the cables through the hole.
-![Placing screws](/images/Moccamaster/IMG_2022.JPG)
+![Heating element cover](/images/Moccamaster/IMG_2022.JPG)
 
 ### 5. Mechanic Cat
 Not necessary, but recommended.
-![Placing screws](/images/Moccamaster/IMG_1998.JPG)
+![Junior](/images/Moccamaster/IMG_1998.JPG)
 
 ```bash 
 $ cat /proc/coffee_status > STATUS: Paw-sing - inspection in progress
@@ -149,8 +149,8 @@ $ cat /proc/coffee_status > STATUS: Paw-sing - inspection in progress
 ### 6. Disconnect Copper Tubing
 After removing the nut from the heating element, I removed the copper tubing.
 <div style="display: flex; gap: 10px; margin: 20px 0;">
-    <img src="/images/Moccamaster/IMG_2019.JPG" alt="Bottom view" style="width: 49%;">
-    <img src="/images/Moccamaster/seal.JPG" alt="Removing screws" style="width: 49%;">
+    <img src="/images/Moccamaster/IMG_2019.JPG" alt="Copper tubing removed" style="width: 49%;">
+    <img src="/images/Moccamaster/seal.JPG" alt="Rubber sealing" style="width: 49%;">
 </div>
 
 Ultimately, this is were the leak was coming from in my case. An elaboration on this is provided at the end.
@@ -158,15 +158,15 @@ Ultimately, this is were the leak was coming from in my case. An elaboration on 
 ### 7. Disconnect The Controller For The Floating Element
 This is one of the trickier steps, since the screw are inside and difficult to reach. Again, I used a magnetic bit holder extender to reach them.
 <div style="display: flex; gap: 10px; margin: 20px 0;">
-    <img src="/images/Moccamaster/IMG_2021.JPG" alt="Bottom view" style="width: 49%;">
+    <img src="/images/Moccamaster/IMG_2021.JPG" alt="Screws below" style="width: 49%;">
     <img src="/images/Moccamaster/IMG_2020.JPG" alt="Removing screws" style="width: 49%;">
 </div>
 
 ### 8. Disconnecting The Tower From The Water Tank
 Once everything is unscrewed, the heating element can be pulled out. Be careful, since it connects to the glass tube which is attached to the water tank. This will also reveal this small "stick" (I don't know what it's called) which is attached to the floating element and will create the connectiong to tell the heating element when to turn on and off. Be careful not to lose it.
 <div style="display: flex; gap: 10px; margin: 20px 0;">
-    <img src="/images/Moccamaster/IMG_2007.JPG" alt="Bottom view" style="width: 49%;">
-    <img src="/images/Moccamaster/IMG_2016.JPG" alt="Removing screws" style="width: 49%;">
+    <img src="/images/Moccamaster/IMG_2007.JPG" alt="Heating element" style="width: 49%;">
+    <img src="/images/Moccamaster/IMG_2016.JPG" alt="Stick" style="width: 49%;">
 </div>
 
 The tower in itself is connected with two Torx screws. Remove them to disconnect the tower from the water tank.
@@ -177,7 +177,7 @@ Necessary to clean! Can get very dirty
 This might seem unnecessary, but it is a good idea to clean the floating element. Even if you de-scale the coffee machine every 100 cycles, dirt, scale and possibly even mold can collect under there. Disassembly is easy, use the pair of tweezers to pull out the white plastic plug, then push the small rubber tube through the hole. Cleaning thoroughly with a bent toothbrush and a cleaning paste is recommended.
 <div style="display: flex; gap: 10px; margin: 20px 0;">
     <img src="/images/Moccamaster/IMG_2005.JPG" alt="Bottom view" style="width: 49%;">
-    <img src="/images/Moccamaster/IMG_2004.JPG" alt="Removing screws" style="width: 49%;">
+    <img src="/images/Moccamaster/IMG_2004.JPG" alt="Plug removed" style="width: 49%;">
 </div>
 
 ### 10. Cleaning and De-Scaling
@@ -192,15 +192,15 @@ I found [this](https://www.reddit.com/r/coffeestations/comments/pe638b/bought_us
 
 Removing the sides and plastic covers to clean underneath easy, just pull them out carefully. 
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0;">
-    <img src="/images/Moccamaster/IMG_1980.JPG" alt="Step detail" style="width: calc(33% - 7px);">
-    <img src="/images/Moccamaster/IMG_1986.JPG" alt="Step detail" style="width: calc(33% - 7px);">
-    <img src="/images/Moccamaster/IMG_1981.JPG" alt="Step detail" style="width: calc(33% - 7px);">
+    <img src="/images/Moccamaster/IMG_1980.JPG" alt="Side bars" style="width: calc(33% - 7px);">
+    <img src="/images/Moccamaster/IMG_1986.JPG" alt="Rubber sealing" style="width: calc(33% - 7px);">
+    <img src="/images/Moccamaster/IMG_1981.JPG" alt="Cleaning bottom plate" style="width: calc(33% - 7px);">
 </div>
 
 Cleaning worked very well with "Pink Stuff" paste, however I am sure other cleaning pastes would work as well. I tested it before and it did not scratch anything. I then washed it with Sonett All Purpose Cleaner and lukewarm water. Here is a before and after picture:
 <div style="display: flex; gap: 10px; margin: 20px 0;">
-    <img src="/images/Moccamaster/IMG_1984.JPG" alt="Bottom view" style="width: 49%;">
-    <img src="/images/Moccamaster/IMG_1983.JPG" alt="Removing screws" style="width: 49%;">
+    <img src="/images/Moccamaster/IMG_1983.JPG" alt="Before" style="width: 49%;">
+    <img src="/images/Moccamaster/IMG_1984.JPG" alt="After" style="width: 49%;">
 </div>
 
 ### 11. Reassembly
