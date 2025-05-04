@@ -1,7 +1,8 @@
 baseURL: "https://sample-url.io"
 title: brt.fyi
 copyright: ©Max Bretschneider
-paginate: 5
+pagination:
+  pagerSize: 5
 theme: [PaperMod]
 
 enableInlineShortcodes: true
@@ -157,5 +158,5 @@ markup:
 services:
   instagram:
     disableInlineCSS: true
-  twitter:
+  x:
     disableInlineCSS: true
