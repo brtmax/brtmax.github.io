@@ -2,48 +2,48 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://sample-url.io/</loc>
+    <loc>http://localhost:39911/</loc>
     <lastmod>2025-05-04T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://sample-url.io/categories/</loc>
+    <loc>http://localhost:39911/categories/</loc>
     <lastmod>2025-05-04T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://sample-url.io/categories/coffee/</loc>
+    <loc>http://localhost:39911/categories/coffee/</loc>
     <lastmod>2025-05-04T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://sample-url.io/tags/coffee-machine-maintenance/</loc>
+    <loc>http://localhost:39911/tags/coffee-machine-maintenance/</loc>
     <lastmod>2025-05-04T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://sample-url.io/tags/coffee-maker-repair/</loc>
+    <loc>http://localhost:39911/tags/coffee-maker-repair/</loc>
     <lastmod>2025-05-04T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://sample-url.io/tags/diy-repair/</loc>
+    <loc>http://localhost:39911/tags/diy-repair/</loc>
     <lastmod>2025-05-04T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://sample-url.io/tags/kbg-select/</loc>
+    <loc>http://localhost:39911/tags/kbg-select/</loc>
     <lastmod>2025-05-04T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://sample-url.io/tags/moccamaster/</loc>
+    <loc>http://localhost:39911/tags/moccamaster/</loc>
     <lastmod>2025-05-04T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://sample-url.io/posts/moccamaster-repair/</loc>
+    <loc>http://localhost:39911/posts/moccamaster-repair/</loc>
     <lastmod>2025-05-04T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://sample-url.io/posts/</loc>
+    <loc>http://localhost:39911/posts/</loc>
     <lastmod>2025-05-04T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://sample-url.io/categories/repair-guides/</loc>
+    <loc>http://localhost:39911/categories/repair-guides/</loc>
     <lastmod>2025-05-04T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://sample-url.io/tags/</loc>
+    <loc>http://localhost:39911/tags/</loc>
     <lastmod>2025-05-04T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://sample-url.io/tags/technivorm/</loc>
+    <loc>http://localhost:39911/tags/technivorm/</loc>
     <lastmod>2025-05-04T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://sample-url.io/posts/opencv-bpc/</loc>
+    <loc>http://localhost:39911/posts/opencv-bpc/</loc>
     <lastmod>2025-02-02T17:23:30+01:00</lastmod>
   </url><url>
-    <loc>https://sample-url.io/series/</loc>
+    <loc>http://localhost:39911/series/</loc>
   </url>
 </urlset>
