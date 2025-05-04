@@ -2,48 +2,48 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:44223/</loc>
+    <loc>http://localhost:38745/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:44223/categories/</loc>
+    <loc>http://localhost:38745/categories/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:44223/categories/coffee/</loc>
+    <loc>http://localhost:38745/categories/coffee/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:44223/tags/coffee-machine-maintenance/</loc>
+    <loc>http://localhost:38745/tags/coffee-machine-maintenance/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:44223/tags/coffee-maker-repair/</loc>
+    <loc>http://localhost:38745/tags/coffee-maker-repair/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:44223/tags/diy-repair/</loc>
+    <loc>http://localhost:38745/tags/diy-repair/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:44223/tags/kbg-select/</loc>
+    <loc>http://localhost:38745/tags/kbg-select/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:44223/tags/moccamaster/</loc>
+    <loc>http://localhost:38745/tags/moccamaster/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:44223/posts/moccamaster-repair/</loc>
+    <loc>http://localhost:38745/posts/moccamaster-repair/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:44223/posts/</loc>
+    <loc>http://localhost:38745/posts/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:44223/categories/repair-guides/</loc>
+    <loc>http://localhost:38745/categories/repair-guides/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:44223/tags/</loc>
+    <loc>http://localhost:38745/tags/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:44223/tags/technivorm/</loc>
+    <loc>http://localhost:38745/tags/technivorm/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:44223/posts/opencv-bpc/</loc>
+    <loc>http://localhost:38745/posts/opencv-bpc/</loc>
     <lastmod>2025-02-02T17:23:30+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:44223/series/</loc>
+    <loc>http://localhost:38745/series/</loc>
   </url>
 </urlset>
