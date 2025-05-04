@@ -2,58 +2,58 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Tags on brt.fyi</title>
-    <link>http://localhost:39911/tags/</link>
+    <link>http://localhost:44223/tags/</link>
     <description>Recent content in Tags on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:39911/images/papermod-cover.png</url>
-      <link>http://localhost:39911/images/papermod-cover.png</link>
+      <url>http://localhost:44223/images/papermod-cover.png</url>
+      <link>http://localhost:44223/images/papermod-cover.png</link>
     </image>
     <generator>Hugo -- 0.147.0</generator>
     <language>en</language>
     <copyright>©Max Bretschneider</copyright>
-    <lastBuildDate>Sun, 04 May 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:39911/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 03 May 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:44223/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Coffee Machine Maintenance</title>
-      <link>http://localhost:39911/tags/coffee-machine-maintenance/</link>
-      <pubDate>Sun, 04 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:39911/tags/coffee-machine-maintenance/</guid>
+      <link>http://localhost:44223/tags/coffee-machine-maintenance/</link>
+      <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:44223/tags/coffee-machine-maintenance/</guid>
       <description></description>
     </item>
     <item>
       <title>Coffee Maker Repair</title>
-      <link>http://localhost:39911/tags/coffee-maker-repair/</link>
-      <pubDate>Sun, 04 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:39911/tags/coffee-maker-repair/</guid>
+      <link>http://localhost:44223/tags/coffee-maker-repair/</link>
+      <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:44223/tags/coffee-maker-repair/</guid>
       <description></description>
     </item>
     <item>
       <title>DIY Repair</title>
-      <link>http://localhost:39911/tags/diy-repair/</link>
-      <pubDate>Sun, 04 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:39911/tags/diy-repair/</guid>
+      <link>http://localhost:44223/tags/diy-repair/</link>
+      <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:44223/tags/diy-repair/</guid>
       <description></description>
     </item>
     <item>
       <title>KBG Select</title>
-      <link>http://localhost:39911/tags/kbg-select/</link>
-      <pubDate>Sun, 04 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:39911/tags/kbg-select/</guid>
+      <link>http://localhost:44223/tags/kbg-select/</link>
+      <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:44223/tags/kbg-select/</guid>
       <description></description>
     </item>
     <item>
       <title>Moccamaster</title>
-      <link>http://localhost:39911/tags/moccamaster/</link>
-      <pubDate>Sun, 04 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:39911/tags/moccamaster/</guid>
+      <link>http://localhost:44223/tags/moccamaster/</link>
+      <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:44223/tags/moccamaster/</guid>
       <description></description>
     </item>
     <item>
       <title>Technivorm</title>
-      <link>http://localhost:39911/tags/technivorm/</link>
-      <pubDate>Sun, 04 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:39911/tags/technivorm/</guid>
+      <link>http://localhost:44223/tags/technivorm/</link>
+      <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:44223/tags/technivorm/</guid>
       <description></description>
     </item>
   </channel>

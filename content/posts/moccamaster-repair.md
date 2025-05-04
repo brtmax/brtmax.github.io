@@ -1,6 +1,6 @@
 ---
 title: "Moccamaster KBG Select Repair and Cleaning Guide"
-date: 2025-05-04
+date: 2025-05-03
 description: "Complete disassembly, cleaning and repair guide for Moccamaster KBG Select coffee makers. Step-by-step instructions for fixing leaks, cleaning, and maintenance with photos."
 tags: ["moccamaster", "coffee maker repair", "KBG Select", "technivorm", "coffee machine maintenance", "DIY repair"]
 categories: ["Repair Guides", "Coffee"]

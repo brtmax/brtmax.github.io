@@ -2,48 +2,48 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:39911/</loc>
-    <lastmod>2025-05-04T00:00:00+00:00</lastmod>
+    <loc>http://localhost:44223/</loc>
+    <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:39911/categories/</loc>
-    <lastmod>2025-05-04T00:00:00+00:00</lastmod>
+    <loc>http://localhost:44223/categories/</loc>
+    <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:39911/categories/coffee/</loc>
-    <lastmod>2025-05-04T00:00:00+00:00</lastmod>
+    <loc>http://localhost:44223/categories/coffee/</loc>
+    <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:39911/tags/coffee-machine-maintenance/</loc>
-    <lastmod>2025-05-04T00:00:00+00:00</lastmod>
+    <loc>http://localhost:44223/tags/coffee-machine-maintenance/</loc>
+    <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:39911/tags/coffee-maker-repair/</loc>
-    <lastmod>2025-05-04T00:00:00+00:00</lastmod>
+    <loc>http://localhost:44223/tags/coffee-maker-repair/</loc>
+    <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:39911/tags/diy-repair/</loc>
-    <lastmod>2025-05-04T00:00:00+00:00</lastmod>
+    <loc>http://localhost:44223/tags/diy-repair/</loc>
+    <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:39911/tags/kbg-select/</loc>
-    <lastmod>2025-05-04T00:00:00+00:00</lastmod>
+    <loc>http://localhost:44223/tags/kbg-select/</loc>
+    <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:39911/tags/moccamaster/</loc>
-    <lastmod>2025-05-04T00:00:00+00:00</lastmod>
+    <loc>http://localhost:44223/tags/moccamaster/</loc>
+    <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:39911/posts/moccamaster-repair/</loc>
-    <lastmod>2025-05-04T00:00:00+00:00</lastmod>
+    <loc>http://localhost:44223/posts/moccamaster-repair/</loc>
+    <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:39911/posts/</loc>
-    <lastmod>2025-05-04T00:00:00+00:00</lastmod>
+    <loc>http://localhost:44223/posts/</loc>
+    <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:39911/categories/repair-guides/</loc>
-    <lastmod>2025-05-04T00:00:00+00:00</lastmod>
+    <loc>http://localhost:44223/categories/repair-guides/</loc>
+    <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:39911/tags/</loc>
-    <lastmod>2025-05-04T00:00:00+00:00</lastmod>
+    <loc>http://localhost:44223/tags/</loc>
+    <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:39911/tags/technivorm/</loc>
-    <lastmod>2025-05-04T00:00:00+00:00</lastmod>
+    <loc>http://localhost:44223/tags/technivorm/</loc>
+    <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:39911/posts/opencv-bpc/</loc>
+    <loc>http://localhost:44223/posts/opencv-bpc/</loc>
     <lastmod>2025-02-02T17:23:30+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:39911/series/</loc>
+    <loc>http://localhost:44223/series/</loc>
   </url>
 </urlset>
