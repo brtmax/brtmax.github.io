@@ -1,5 +1,5 @@
 ---
-date: '2025-07-25T23:23:30+01:00'
+date: '2025-06-25T21:21:30+01:00'
 draft: false
 title: 'Books read in 2025'
 ---
