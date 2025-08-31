@@ -2,51 +2,23 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Posts on brt.fyi</title>
-    <link>http://localhost:1313/posts/</link>
+    <link>https://brt.fyi/posts/</link>
     <description>Recent content in Posts on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:1313/images/papermod-cover.png</url>
-      <link>http://localhost:1313/images/papermod-cover.png</link>
+      <url>https://brt.fyi/images/papermod-cover.png</url>
+      <link>https://brt.fyi/images/papermod-cover.png</link>
     </image>
     <generator>Hugo -- 0.149.0</generator>
     <language>en</language>
     <copyright>©Max Bretschneider</copyright>
-    <lastBuildDate>Sat, 30 Aug 2025 11:54:43 +0200</lastBuildDate>
-    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Git Mini Summit</title>
-      <link>http://localhost:1313/posts/git-mini-summit/</link>
-      <pubDate>Sat, 30 Aug 2025 11:54:43 +0200</pubDate>
-      <guid>http://localhost:1313/posts/git-mini-summit/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Oss Day 3</title>
-      <link>http://localhost:1313/posts/oss-day-3/</link>
-      <pubDate>Sat, 30 Aug 2025 11:54:34 +0200</pubDate>
-      <guid>http://localhost:1313/posts/oss-day-3/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Oss Day 2</title>
-      <link>http://localhost:1313/posts/oss-day-2/</link>
-      <pubDate>Sat, 30 Aug 2025 11:54:31 +0200</pubDate>
-      <guid>http://localhost:1313/posts/oss-day-2/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Open Source Summit Europe - Day 1</title>
-      <link>http://localhost:1313/posts/oss-day-1/</link>
-      <pubDate>Sat, 30 Aug 2025 11:54:29 +0200</pubDate>
-      <guid>http://localhost:1313/posts/oss-day-1/</guid>
-      <description></description>
-    </item>
+    <lastBuildDate>Wed, 25 Jun 2025 21:21:30 +0100</lastBuildDate>
+    <atom:link href="https://brt.fyi/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Books read in 2025</title>
-      <link>http://localhost:1313/posts/books-2025/</link>
+      <link>https://brt.fyi/posts/books-2025/</link>
       <pubDate>Wed, 25 Jun 2025 21:21:30 +0100</pubDate>
-      <guid>http://localhost:1313/posts/books-2025/</guid>
+      <guid>https://brt.fyi/posts/books-2025/</guid>
       <description>&lt;ul&gt;
 &lt;li&gt;Category Theory for Programmers - Bartosz Milewski&lt;/li&gt;
 &lt;li&gt;Gödel, Escher, Bach: An Eternal Golden Braid - Douglas Hofstadter&lt;/li&gt;
@@ -70,9 +42,9 @@
     </item>
     <item>
       <title>Moccamaster KBG Select Repair and Cleaning Guide</title>
-      <link>http://localhost:1313/posts/moccamaster-repair/</link>
+      <link>https://brt.fyi/posts/moccamaster-repair/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/moccamaster-repair/</guid>
+      <guid>https://brt.fyi/posts/moccamaster-repair/</guid>
       <description>Complete disassembly, cleaning and repair guide for Moccamaster KBG Select coffee makers. Step-by-step instructions for fixing leaks, cleaning, and maintenance with photos.</description>
     </item>
   </channel>
