@@ -12,8 +12,44 @@
     <generator>Hugo -- 0.149.0</generator>
     <language>en</language>
     <copyright>©Max Bretschneider</copyright>
-    <lastBuildDate>Wed, 25 Jun 2025 21:21:30 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 31 Aug 2025 12:45:39 +0200</lastBuildDate>
     <atom:link href="https://brt.fyi/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Anki Decks</title>
+      <link>https://brt.fyi/anki/</link>
+      <pubDate>Sun, 31 Aug 2025 12:45:39 +0200</pubDate>
+      <guid>https://brt.fyi/anki/</guid>
+      <description>&lt;p&gt;As I recently finished my BSc and am now pursuing my Masters, I started polishing some of the Anki Decks I created all throughout my undergraduate studies. This will take some time, and I will upload them bit by bit, but I hope they will serve some other student well in the future.&lt;/p&gt;
+&lt;p&gt;Some remarks: Most of the decks use the Image Occlusion Enhanced Add-On. Also: most of the cards include some remarks or some further explanations, which are not strictly part of the learning content of the cards, but serve to gain a broader understanding of the topic. Since the cards are mostly engineering related, just learning the cards by heart is often not possibly and the explanations are necessary.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Git Mini Summit</title>
+      <link>https://brt.fyi/posts/git-mini-summit/</link>
+      <pubDate>Sat, 30 Aug 2025 11:54:43 +0200</pubDate>
+      <guid>https://brt.fyi/posts/git-mini-summit/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Oss Day 3</title>
+      <link>https://brt.fyi/posts/oss-day-3/</link>
+      <pubDate>Sat, 30 Aug 2025 11:54:34 +0200</pubDate>
+      <guid>https://brt.fyi/posts/oss-day-3/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Oss Day 2</title>
+      <link>https://brt.fyi/posts/oss-day-2/</link>
+      <pubDate>Sat, 30 Aug 2025 11:54:31 +0200</pubDate>
+      <guid>https://brt.fyi/posts/oss-day-2/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Open Source Summit Europe - Day 1</title>
+      <link>https://brt.fyi/posts/oss-day-1/</link>
+      <pubDate>Sat, 30 Aug 2025 11:54:29 +0200</pubDate>
+      <guid>https://brt.fyi/posts/oss-day-1/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Books read in 2025</title>
       <link>https://brt.fyi/posts/books-2025/</link>

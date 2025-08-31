@@ -1,6 +1,6 @@
 ---
 date: '2025-08-31T12:45:39+02:00'
-draft: true
+draft: false 
 title: 'Anki Decks'
 ---
 

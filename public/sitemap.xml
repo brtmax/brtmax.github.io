@@ -2,11 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://brt.fyi/anki/</loc>
+    <lastmod>2025-08-31T12:45:39+02:00</lastmod>
+  </url><url>
     <loc>https://brt.fyi/</loc>
     <lastmod>2025-08-31T12:45:39+02:00</lastmod>
   </url><url>
+    <loc>https://brt.fyi/posts/git-mini-summit/</loc>
+    <lastmod>2025-08-30T11:54:43+02:00</lastmod>
+  </url><url>
     <loc>https://brt.fyi/posts/</loc>
     <lastmod>2025-08-30T11:54:43+02:00</lastmod>
+  </url><url>
+    <loc>https://brt.fyi/posts/oss-day-3/</loc>
+    <lastmod>2025-08-30T11:54:34+02:00</lastmod>
+  </url><url>
+    <loc>https://brt.fyi/posts/oss-day-2/</loc>
+    <lastmod>2025-08-30T11:54:31+02:00</lastmod>
+  </url><url>
+    <loc>https://brt.fyi/posts/oss-day-1/</loc>
+    <lastmod>2025-08-30T11:54:29+02:00</lastmod>
   </url><url>
     <loc>https://brt.fyi/posts/books-2025/</loc>
     <lastmod>2025-06-25T21:21:30+01:00</lastmod>

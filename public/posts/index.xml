@@ -12,8 +12,36 @@
     <generator>Hugo -- 0.149.0</generator>
     <language>en</language>
     <copyright>©Max Bretschneider</copyright>
-    <lastBuildDate>Wed, 25 Jun 2025 21:21:30 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 30 Aug 2025 11:54:43 +0200</lastBuildDate>
     <atom:link href="https://brt.fyi/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Git Mini Summit</title>
+      <link>https://brt.fyi/posts/git-mini-summit/</link>
+      <pubDate>Sat, 30 Aug 2025 11:54:43 +0200</pubDate>
+      <guid>https://brt.fyi/posts/git-mini-summit/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Oss Day 3</title>
+      <link>https://brt.fyi/posts/oss-day-3/</link>
+      <pubDate>Sat, 30 Aug 2025 11:54:34 +0200</pubDate>
+      <guid>https://brt.fyi/posts/oss-day-3/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Oss Day 2</title>
+      <link>https://brt.fyi/posts/oss-day-2/</link>
+      <pubDate>Sat, 30 Aug 2025 11:54:31 +0200</pubDate>
+      <guid>https://brt.fyi/posts/oss-day-2/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Open Source Summit Europe - Day 1</title>
+      <link>https://brt.fyi/posts/oss-day-1/</link>
+      <pubDate>Sat, 30 Aug 2025 11:54:29 +0200</pubDate>
+      <guid>https://brt.fyi/posts/oss-day-1/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Books read in 2025</title>
       <link>https://brt.fyi/posts/books-2025/</link>
