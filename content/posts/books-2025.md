@@ -4,6 +4,11 @@ draft: false
 title: 'Books read in 2025'
 ---
 
+- Endless Highway - David Carradine
+- The Mythical Man-Month: Essays on Software Engineering - Frederick P.Brooks Jr.
+- The Hobbit - J.R.R Tolkien
+- The Day of the Jackal - Frederick Forsyth
+- The Moon is a Harsh Mistress - Robert A. Heinlein
 - Category Theory for Programmers - Bartosz Milewski
 - Gödel, Escher, Bach: An Eternal Golden Braid - Douglas Hofstadter
 - Musashi - Eiji Yoshikawa
