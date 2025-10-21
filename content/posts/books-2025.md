@@ -4,6 +4,9 @@ draft: false
 title: 'Books read in 2025'
 ---
 
+- Zeit, sich aus dem Staub zu machen - Andrea Petković
+- Zwischen Ruhm und Ehre liegt die Nacht - Andrea Petković
+- Alone Together, Sailing solo to Hawaii and beyond - Christian Williams
 - Endless Highway - David Carradine
 - The Mythical Man-Month: Essays on Software Engineering - Frederick P.Brooks Jr.
 - The Hobbit - J.R.R Tolkien
