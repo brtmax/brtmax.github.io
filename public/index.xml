@@ -22,6 +22,13 @@
       <description>&lt;img src=&#34;http://localhost:1313/images/bookshelf2.png&#34; style=&#34;width:100%; height:auto;&#34;&gt;</description>
     </item>
     <item>
+      <title>Blog Recommendations</title>
+      <link>http://localhost:1313/blog-recommendations/</link>
+      <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog-recommendations/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Favourites</title>
       <link>http://localhost:1313/favourites/</link>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
@@ -101,13 +108,6 @@ Hello! My name is Max Bretschneider, and I am a software engineer from Germany. 
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/posts/moccamaster-repair/</guid>
       <description>Complete disassembly, cleaning and repair guide for Moccamaster KBG Select coffee makers. Step-by-step instructions for fixing leaks, cleaning, and maintenance with photos.</description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://localhost:1313/blog-recommendations/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/blog-recommendations/</guid>
-      <description></description>
     </item>
     <item>
       <title></title>

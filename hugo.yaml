@@ -1,5 +1,6 @@
 baseURL: "https://brt.fyi"
 title: brt.fyi
+enableRSS: true
 copyright: ©Max Bretschneider <img src="/images/bookshelf2.png" style="width:100%; height:auto; display:block; margin-top:1em;">'
 pagination:
   pagerSize: 5
