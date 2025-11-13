@@ -2,79 +2,79 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/posts/banner/</loc>
+    <loc>https://brt.fyi/posts/banner/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/</loc>
+    <loc>https://brt.fyi/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/favourites/</loc>
+    <loc>https://brt.fyi/favourites/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/</loc>
+    <loc>https://brt.fyi/posts/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/about/</loc>
+    <loc>https://brt.fyi/about/</loc>
     <lastmod>2025-11-12T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/anki/</loc>
+    <loc>https://brt.fyi/anki/</loc>
     <lastmod>2025-08-31T12:45:39+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/anki/</loc>
+    <loc>https://brt.fyi/posts/anki/</loc>
     <lastmod>2025-08-31T12:45:39+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/git-mini-summit/</loc>
+    <loc>https://brt.fyi/posts/git-mini-summit/</loc>
     <lastmod>2025-08-30T11:54:43+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/oss-day-3/</loc>
+    <loc>https://brt.fyi/posts/oss-day-3/</loc>
     <lastmod>2025-08-30T11:54:34+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/oss-day-2/</loc>
+    <loc>https://brt.fyi/posts/oss-day-2/</loc>
     <lastmod>2025-08-30T11:54:31+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/oss-day-1/</loc>
+    <loc>https://brt.fyi/posts/oss-day-1/</loc>
     <lastmod>2025-08-30T11:54:29+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/books-2025/</loc>
+    <loc>https://brt.fyi/posts/books-2025/</loc>
     <lastmod>2025-06-25T21:21:30+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>https://brt.fyi/categories/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/coffee/</loc>
+    <loc>https://brt.fyi/categories/coffee/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/coffee-machine-maintenance/</loc>
+    <loc>https://brt.fyi/tags/coffee-machine-maintenance/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/coffee-maker-repair/</loc>
+    <loc>https://brt.fyi/tags/coffee-maker-repair/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/diy-repair/</loc>
+    <loc>https://brt.fyi/tags/diy-repair/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/kbg-select/</loc>
+    <loc>https://brt.fyi/tags/kbg-select/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/moccamaster/</loc>
+    <loc>https://brt.fyi/tags/moccamaster/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/moccamaster-repair/</loc>
+    <loc>https://brt.fyi/posts/moccamaster-repair/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/repair-guides/</loc>
+    <loc>https://brt.fyi/categories/repair-guides/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
+    <loc>https://brt.fyi/tags/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/technivorm/</loc>
+    <loc>https://brt.fyi/tags/technivorm/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/blog-recommendations/</loc>
+    <loc>https://brt.fyi/blog-recommendations/</loc>
   </url><url>
-    <loc>http://localhost:1313/dotfiles/</loc>
+    <loc>https://brt.fyi/dotfiles/</loc>
   </url><url>
-    <loc>http://localhost:1313/series/</loc>
+    <loc>https://brt.fyi/series/</loc>
   </url>
 </urlset>
