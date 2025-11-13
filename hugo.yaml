@@ -1,6 +1,6 @@
 baseURL: "https://brt.fyi"
 title: brt.fyi
-copyright: ©Max Bretschneider
+copyright: ©Max Bretschneider <img src="/images/bookshelf2.png" style="width:100%; height:auto; display:block; margin-top:1em;">'
 pagination:
   pagerSize: 5
 theme: [PaperMod]
@@ -28,11 +28,11 @@ languages:
       series: series
     menu:
       main:
-        - name: /Search 
-          url: search/
-          weight: 5
         - name: /Tags
           url: tags/
+          weight: 5
+        - name: /About
+          url: /about/
           weight: 5
         # custom params for each language should be under [langcode].parms - hugo v0.120.0
     outputs:
@@ -75,7 +75,10 @@ params:
   homeInfoParams:
     Title: ""
     Content: >
-          notes on personal projects, mostly engineering related. 
+      <img src="/images/bookshelf1.png" style="width:100%; height:auto;">
+      <div style="max-width: 700px; margin:auto; padding: 2em 0;">
+      Hello! This page contains notes on personal projects, mostly engineering related. I try to archive some of these things here. More information [About Me](/about/)
+      </div>
 
   socialIcons:
     - name: github
@@ -83,7 +86,7 @@ params:
       url: "https://github.com/brtmax"
     - name: linkedin
       title: LinkedIn
-      url: ""
+      url: "https://www.linkedin.com/in/max-bretschneider-895351237/"
     - name: email
       title: Contact me
       url: "maxbretschneider@protonmail.com"
@@ -136,24 +139,6 @@ markup:
     # guessSyntax: true
     # lineNos: true
     # style: monokai
-
-# privacy:
-#   vimeo:
-#     disabled: false
-#     simple: true
-
-#   twitter:
-#     disabled: false
-#     enableDNT: true
-#     simple: true
-
-#   instagram:
-#     disabled: false
-#     simple: true
-
-#   youtube:
-#     disabled: false
-#     privacyEnhanced: true
 
 services:
   instagram:

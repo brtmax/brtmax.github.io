@@ -2,8 +2,11 @@
 date: '2025-06-25T21:21:30+01:00'
 draft: false
 title: 'Books read in 2025'
+summary: "Keeps track of the books read this year."
 ---
 
+- The Wind-Up Bird Chronicles - Murakami
+- Musashi again
 - Zeit, sich aus dem Staub zu machen - Andrea Petković
 - Zwischen Ruhm und Ehre liegt die Nacht - Andrea Petković
 - Alone Together, Sailing solo to Hawaii and beyond - Christian Williams

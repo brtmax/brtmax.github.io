@@ -2,58 +2,58 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Tags on brt.fyi</title>
-    <link>https://brt.fyi/tags/</link>
+    <link>http://localhost:1313/tags/</link>
     <description>Recent content in Tags on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>https://brt.fyi/images/papermod-cover.png</url>
-      <link>https://brt.fyi/images/papermod-cover.png</link>
+      <url>http://localhost:1313/images/papermod-cover.png</url>
+      <link>http://localhost:1313/images/papermod-cover.png</link>
     </image>
-    <generator>Hugo -- 0.149.0</generator>
+    <generator>Hugo -- 0.152.2</generator>
     <language>en</language>
-    <copyright>©Max Bretschneider</copyright>
+    <copyright>©Max Bretschneider &#39;</copyright>
     <lastBuildDate>Sat, 03 May 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://brt.fyi/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Coffee Machine Maintenance</title>
-      <link>https://brt.fyi/tags/coffee-machine-maintenance/</link>
+      <link>http://localhost:1313/tags/coffee-machine-maintenance/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/tags/coffee-machine-maintenance/</guid>
+      <guid>http://localhost:1313/tags/coffee-machine-maintenance/</guid>
       <description></description>
     </item>
     <item>
       <title>Coffee Maker Repair</title>
-      <link>https://brt.fyi/tags/coffee-maker-repair/</link>
+      <link>http://localhost:1313/tags/coffee-maker-repair/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/tags/coffee-maker-repair/</guid>
+      <guid>http://localhost:1313/tags/coffee-maker-repair/</guid>
       <description></description>
     </item>
     <item>
       <title>DIY Repair</title>
-      <link>https://brt.fyi/tags/diy-repair/</link>
+      <link>http://localhost:1313/tags/diy-repair/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/tags/diy-repair/</guid>
+      <guid>http://localhost:1313/tags/diy-repair/</guid>
       <description></description>
     </item>
     <item>
       <title>KBG Select</title>
-      <link>https://brt.fyi/tags/kbg-select/</link>
+      <link>http://localhost:1313/tags/kbg-select/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/tags/kbg-select/</guid>
+      <guid>http://localhost:1313/tags/kbg-select/</guid>
       <description></description>
     </item>
     <item>
       <title>Moccamaster</title>
-      <link>https://brt.fyi/tags/moccamaster/</link>
+      <link>http://localhost:1313/tags/moccamaster/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/tags/moccamaster/</guid>
+      <guid>http://localhost:1313/tags/moccamaster/</guid>
       <description></description>
     </item>
     <item>
       <title>Technivorm</title>
-      <link>https://brt.fyi/tags/technivorm/</link>
+      <link>http://localhost:1313/tags/technivorm/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/tags/technivorm/</guid>
+      <guid>http://localhost:1313/tags/technivorm/</guid>
       <description></description>
     </item>
   </channel>
