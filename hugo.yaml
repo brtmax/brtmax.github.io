@@ -78,8 +78,19 @@ params:
     Title: ""
     Content: >
       <img src="/images/bookshelf1.png" style="width:100%; height:auto;">
-      <div style="max-width: 700px; margin:auto; padding: 2em 0;">
-      Hello! This page contains notes on personal projects, mostly engineering related. I try to archive some of these things here. More information [About Me](/about/)
+      <div style="max-width: 700px; margin: 0 auto; padding: 2em 0; line-height: 1.6;">
+      <p>Hello! My name is Max Bretschneider, and I am a software engineer from Germany.</p>
+
+      <p>I am currently pursuing my Master's Degree in Computer Science with a minor in Math at Karlsruhe Institute of Technology.</p>
+      <br>
+      <p>
+      <img src="/cv/me.jpeg"
+             style="float:right; width:160px; margin:0 0 1em 1em; border-radius:8px;">
+      This blog contains notes on personal projects, mostly engineering related. I mainly like to code in <strong>C++</strong>, and for the past 1.5 years have also developed a passion for programming in <strong>Haskell</strong>.</p>
+
+      <p>Among other things I have worked on navigation algorithms for autonomous driving, developed embedded systems for industrial cameras, and worked in the computer vision team of our university’s robotics club.</p>
+      <br>
+      <p>More information on the <a href="/about/">About Me</a> page.</p>
       </div>
 
   socialIcons:
