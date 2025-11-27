@@ -29,10 +29,10 @@ languages:
       series: series
     menu:
       main:
-        - name: /Tags
+        - name: Tags
           url: tags/
           weight: 5
-        - name: /About
+        - name: About
           url: /about/
           weight: 5
         # custom params for each language should be under [langcode].parms - hugo v0.120.0
@@ -45,9 +45,13 @@ params:
   # author: ["Me", "You"] # multiple authors
 
   defaultTheme: auto
+  disableShare: true
   # disableThemeToggle: true
-  ShowShareButtons: true
+  ShowShareButtons: false
   ShowReadingTime: true
+  tocopen: true
+  UseHugoToc: true
+  disableHugoGeneratorInject: true
   # disableSpecial1stPost: true
   displayFullLangName: true
   ShowPostNavLinks: true

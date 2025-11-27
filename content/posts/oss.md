@@ -29,7 +29,7 @@ This talk by Marta Rybczynska was a report covering what [Ygreky](https://ygreky
 #### My First Kernel Driver
 This was one of my favourite parts about the Summit. It was a workshop hosted by Hans de Goede. We were given an USB (ch341t) to qwiic converter and a qwiic sht40 temperature/humidity sensor. In the end we wrote our own (very simple) kernel driver for the sensor which offered sysfs attributes to provide temperature and humidity readings. This was a lot of fun and I learned many things. I'll try to do a detailed summary of this workshop too.
 
-### Second Day
+### Day Two 
 The first talk on the second day was by Dirk Hondel, titled "Why open matters". We should think about how much of the essence of our projects (PRs, comments, issues, ...) is owned and locked away by one of the largest copmanies in the world. He mentioned a good example, more specifically GitHub turning off certain repositories which contained malicious code related to crypto. Obviously he was not talking about whether turning those repositories off itself was the right decision, but simply that Microsoft has the power to do so. We should consider how much of what we are doing every day in our projects is no longer under our control. 
 
 We need to invest in a healthy open source infrastructure, for that whenever we can we should consider self-hosted alternatives. 
@@ -69,7 +69,7 @@ Batch your work! Instead of writing byte by byte into a file, bundle the data in
 
 The Interrupt Iceberg. Low CPU does not mean an Idle system! It might just be distracted. Hidden workloads are often hardware and software interrupts! Most practical takeaway: directly influence this as developers by batching data. 
 
-### Day 3
+### Day Three
 
 #### Automotive Grade Linux - Walt Miner
 Walter Miner (Project Manager at the Linux Foundation and such a nice guy!) talked about the [Automotive Grade Linux](https://www.automotivelinux.org/) project. He gave a quick overview, where AGL is like Mercedes-Benz (yay!) Vans, and the complete Toyota and Lexus line mainly. For example Toyota put flutter embedded into their vehicles, and also the general move from Tizen to Yocto as pimary upstream. Walt joined AGL more than ten years ago and gave a lessons-learned style conclusion which I'm again going to list: 

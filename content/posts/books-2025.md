@@ -20,7 +20,7 @@ summary: "Keeps track of the books read this year."
 - Musashi - Eiji Yoshikawa
 - Watership Down - Richard Adams
 - Noble House - James Clavell
-- Masters of Doom: How Two Guys Created an Empire and Transformed Pop Culture - David Kushner
+- Masters of Doom - David Kushner
 - City and Its Uncertain Walls - Haruki Murakami
 - Zen and the Art of Motorcycle Maintenance: An Inquiry Into Values - Robert M. Pirsig
 - Shōgun - James Clavell

@@ -2,23 +2,23 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Open Source on brt.fyi</title>
-    <link>http://localhost:38967/tags/open-source/</link>
+    <link>http://localhost:38721/tags/open-source/</link>
     <description>Recent content in Open Source on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:38967/images/papermod-cover.png</url>
-      <link>http://localhost:38967/images/papermod-cover.png</link>
+      <url>http://localhost:38721/images/papermod-cover.png</url>
+      <link>http://localhost:38721/images/papermod-cover.png</link>
     </image>
     <generator>Hugo -- 0.152.2</generator>
     <language>en</language>
     <copyright>©Max Bretschneider &#39;</copyright>
     <lastBuildDate>Sat, 30 Aug 2025 11:54:29 +0200</lastBuildDate>
-    <atom:link href="http://localhost:38967/tags/open-source/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:38721/tags/open-source/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Open Source Summit Europe &amp; Embedded Linux Conference</title>
-      <link>http://localhost:38967/posts/oss/</link>
+      <link>http://localhost:38721/posts/oss/</link>
       <pubDate>Sat, 30 Aug 2025 11:54:29 +0200</pubDate>
-      <guid>http://localhost:38967/posts/oss/</guid>
+      <guid>http://localhost:38721/posts/oss/</guid>
       <description>&lt;p&gt;I was lucky enough to be able to attend the &lt;a href=&#34;https://events.linuxfoundation.org/open-source-summit-europe/about/about-oss/&#34;&gt;Open Source Summit Europe 2025&lt;/a&gt; in Amsterdam last week. The event was hosted by the Linux Foundation and covered all sorts of topics ranging from cloud and containerization to embedded systems and AI (I think it is mandatory to mention &lt;em&gt;AI&lt;/em&gt; at least five times in every article now?). The next couple of posts will be my attempt at summarizing the experience and some of the stuff I learned.&lt;/p&gt;</description>
     </item>
   </channel>
