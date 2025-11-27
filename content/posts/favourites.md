@@ -1,8 +1,8 @@
 ---
 title: Favourites
 date: 2025-11-13
-draft:  true
-tags: []
+draft: false 
+tags: [Books, Movies, Music]
 links: []
 ---
 A page to which I can refer to when being asked about my favourite {Book,Movie,Album} and my memory fails me again. 
@@ -10,7 +10,7 @@ A page to which I can refer to when being asked about my favourite {Book,Movie,A
 ### On Books
 Some remarks about my favourite books and authors. 
 To name my all time favourites (in no-order); Musashi by Eiji Yoshikawa, The Count of Monte Christo by Alexandre Dumas, Surely you're joking Mr.Feynman, My Early Life by Sir Winston Churchill, Kafka on the Shore by Murakami and Adrian Neweys: How To Build a Car. 
-There are many, many other to mention which have influenced me one way or another. I had a lot of fun trying to digitally recreate the section of my bookshelves containing my favourite books in the banners on the front page.
+There are many, many other to mention which have influenced me one way or another. I had a lot of fun trying to digitally recreate the section of my bookshelves containing my favourite books in the banners on these pages. 
 
 I read mostly fiction, some non-fiction. 
 
@@ -28,13 +28,14 @@ Also on the topic of immersion, probably no other authors worlds draw me in as m
 
 Some of the obvious classics like Don Quixote, Master and Margarita, Lewis Carolls books, Dostoyewskis books (especially Brothers Karamazov), Mishima and Watership Down. 
 
-Try to get into some philosophy books, but never got much further than some more basic material like Meditations and Maps of Meaning
+I tried to get into some philosophy books, but never got much further than some more basic material like Meditations and Maps of Meaning
 
 Really most of these books are read in English. I don't know why, but I have stopped reading books in my mother tongue (German) at around twelve years old. I always told myself that if the books have not been written in German to start with, their English translation (or the original) will probably be better. Recently I've come to regret this to some part, and have started looking to some more of the German literature I missed. Ironically, I started reading a newish German translation of Crime and Punishment. But I have also found some great German authors like Andrea Petkovic or Walter Moers.
 
 I am always happy about recommendations, particularly books about/from other cultures. 
 
 This post took way too long. My want-to-read list keeps growing as well, I never can keep up. I have got to stop writing now if I want to have a chance at reading them all before I die!
+
 ### On Movies
 Maybe it's easier to go by directors. Fincher, Scorcese, Tarantino, Villeneuve, Sam Mendes
 Kill Bill (2>1)
@@ -52,4 +53,3 @@ In Bruges
 
 
 ### On Music
-

@@ -2,58 +2,93 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Tags on brt.fyi</title>
-    <link>http://localhost:43199/tags/</link>
+    <link>http://localhost:38967/tags/</link>
     <description>Recent content in Tags on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:43199/images/papermod-cover.png</url>
-      <link>http://localhost:43199/images/papermod-cover.png</link>
+      <url>http://localhost:38967/images/papermod-cover.png</url>
+      <link>http://localhost:38967/images/papermod-cover.png</link>
     </image>
     <generator>Hugo -- 0.152.2</generator>
     <language>en</language>
     <copyright>©Max Bretschneider &#39;</copyright>
-    <lastBuildDate>Sat, 03 May 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:43199/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 13 Nov 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:38967/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Books</title>
+      <link>http://localhost:38967/tags/books/</link>
+      <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:38967/tags/books/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Movies</title>
+      <link>http://localhost:38967/tags/movies/</link>
+      <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:38967/tags/movies/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Music</title>
+      <link>http://localhost:38967/tags/music/</link>
+      <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:38967/tags/music/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Linux</title>
+      <link>http://localhost:38967/tags/linux/</link>
+      <pubDate>Sat, 30 Aug 2025 11:54:29 +0200</pubDate>
+      <guid>http://localhost:38967/tags/linux/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Open Source</title>
+      <link>http://localhost:38967/tags/open-source/</link>
+      <pubDate>Sat, 30 Aug 2025 11:54:29 +0200</pubDate>
+      <guid>http://localhost:38967/tags/open-source/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Coffee Machine Maintenance</title>
-      <link>http://localhost:43199/tags/coffee-machine-maintenance/</link>
+      <link>http://localhost:38967/tags/coffee-machine-maintenance/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:43199/tags/coffee-machine-maintenance/</guid>
+      <guid>http://localhost:38967/tags/coffee-machine-maintenance/</guid>
       <description></description>
     </item>
     <item>
       <title>Coffee Maker Repair</title>
-      <link>http://localhost:43199/tags/coffee-maker-repair/</link>
+      <link>http://localhost:38967/tags/coffee-maker-repair/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:43199/tags/coffee-maker-repair/</guid>
+      <guid>http://localhost:38967/tags/coffee-maker-repair/</guid>
       <description></description>
     </item>
     <item>
       <title>DIY Repair</title>
-      <link>http://localhost:43199/tags/diy-repair/</link>
+      <link>http://localhost:38967/tags/diy-repair/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:43199/tags/diy-repair/</guid>
+      <guid>http://localhost:38967/tags/diy-repair/</guid>
       <description></description>
     </item>
     <item>
       <title>KBG Select</title>
-      <link>http://localhost:43199/tags/kbg-select/</link>
+      <link>http://localhost:38967/tags/kbg-select/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:43199/tags/kbg-select/</guid>
+      <guid>http://localhost:38967/tags/kbg-select/</guid>
       <description></description>
     </item>
     <item>
       <title>Moccamaster</title>
-      <link>http://localhost:43199/tags/moccamaster/</link>
+      <link>http://localhost:38967/tags/moccamaster/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:43199/tags/moccamaster/</guid>
+      <guid>http://localhost:38967/tags/moccamaster/</guid>
       <description></description>
     </item>
     <item>
       <title>Technivorm</title>
-      <link>http://localhost:43199/tags/technivorm/</link>
+      <link>http://localhost:38967/tags/technivorm/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:43199/tags/technivorm/</guid>
+      <guid>http://localhost:38967/tags/technivorm/</guid>
       <description></description>
     </item>
   </channel>

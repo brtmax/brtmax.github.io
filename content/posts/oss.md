@@ -1,6 +1,7 @@
 ---
 date: '2025-08-30T11:54:29+02:00'
 draft: false 
+tags: [Linux, Open Source]
 title: 'Open Source Summit Europe & Embedded Linux Conference'
 ---
 
