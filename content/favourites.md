@@ -48,6 +48,7 @@ Dune (2>1)
 Goodfellas
 Zodiac
 The Shining
+In Bruges
 
 
 ### On Music

@@ -2,74 +2,53 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Posts on brt.fyi</title>
-    <link>http://localhost:1313/posts/</link>
+    <link>http://localhost:43199/posts/</link>
     <description>Recent content in Posts on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:1313/images/papermod-cover.png</url>
-      <link>http://localhost:1313/images/papermod-cover.png</link>
+      <url>http://localhost:43199/images/papermod-cover.png</url>
+      <link>http://localhost:43199/images/papermod-cover.png</link>
     </image>
     <generator>Hugo -- 0.152.2</generator>
     <language>en</language>
     <copyright>©Max Bretschneider &#39;</copyright>
     <lastBuildDate>Thu, 13 Nov 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:43199/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title></title>
-      <link>http://localhost:1313/posts/banner/</link>
+      <link>http://localhost:43199/posts/banner/</link>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/banner/</guid>
-      <description>&lt;img src=&#34;http://localhost:1313/images/bookshelf2.png&#34; style=&#34;width:100%; height:auto;&#34;&gt;</description>
+      <guid>http://localhost:43199/posts/banner/</guid>
+      <description>&lt;img src=&#34;http://localhost:43199/images/bookshelf2.png&#34; style=&#34;width:100%; height:auto;&#34;&gt;</description>
     </item>
     <item>
       <title>Anki Decks</title>
-      <link>http://localhost:1313/posts/anki/</link>
+      <link>http://localhost:43199/posts/anki/</link>
       <pubDate>Sun, 31 Aug 2025 12:45:39 +0200</pubDate>
-      <guid>http://localhost:1313/posts/anki/</guid>
-      <description>&lt;p&gt;&lt;img alt=&#34;Anki&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/anki.jpeg&#34; title=&#34;Constraint Chair&#34;&gt;&lt;/p&gt;
+      <guid>http://localhost:43199/posts/anki/</guid>
+      <description>&lt;p&gt;&lt;img alt=&#34;Anki&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:43199/images/anki.jpeg&#34; title=&#34;Constraint Chair&#34;&gt;&lt;/p&gt;
 &lt;p&gt;As I recently finished my BSc and am now pursuing my Masters, I started polishing some of the Anki Decks I created all throughout my undergraduate studies. This will take some time, and I will upload them bit by bit, but I hope they will serve some other student well in the future.&lt;/p&gt;
 &lt;p&gt;Some remarks: Most of the decks use the Image Occlusion Enhanced Add-On. Also: most of the cards include some remarks or some further explanations, which are not strictly part of the learning content of the cards, but serve to gain a broader understanding of the topic. Since the cards are mostly engineering related, just learning the cards by heart is often not possibly and the explanations are necessary.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Git Mini Summit</title>
-      <link>http://localhost:1313/posts/git-mini-summit/</link>
-      <pubDate>Sat, 30 Aug 2025 11:54:43 +0200</pubDate>
-      <guid>http://localhost:1313/posts/git-mini-summit/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Open Source Summit Europe - Day 3</title>
-      <link>http://localhost:1313/posts/oss-day-3/</link>
-      <pubDate>Sat, 30 Aug 2025 11:54:34 +0200</pubDate>
-      <guid>http://localhost:1313/posts/oss-day-3/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Open Source Summit Europe - Day 2</title>
-      <link>http://localhost:1313/posts/oss-day-2/</link>
-      <pubDate>Sat, 30 Aug 2025 11:54:31 +0200</pubDate>
-      <guid>http://localhost:1313/posts/oss-day-2/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Open Source Summit Europe - Day 1</title>
-      <link>http://localhost:1313/posts/oss-day-1/</link>
+      <title>Open Source Summit Europe &amp; Embedded Linux Conference</title>
+      <link>http://localhost:43199/posts/oss/</link>
       <pubDate>Sat, 30 Aug 2025 11:54:29 +0200</pubDate>
-      <guid>http://localhost:1313/posts/oss-day-1/</guid>
+      <guid>http://localhost:43199/posts/oss/</guid>
       <description>&lt;p&gt;I was lucky enough to be able to attend the &lt;a href=&#34;https://events.linuxfoundation.org/open-source-summit-europe/about/about-oss/&#34;&gt;Open Source Summit Europe 2025&lt;/a&gt; in Amsterdam last week. The event was hosted by the Linux Foundation and covered all sorts of topics ranging from cloud and containerization to embedded systems and AI (I think it is mandatory to mention &lt;em&gt;AI&lt;/em&gt; at least five times in every article now?). The next couple of posts will be my attempt at summarizing the experience and some of the stuff I learned.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Books read in 2025</title>
-      <link>http://localhost:1313/posts/books-2025/</link>
+      <link>http://localhost:43199/posts/books-2025/</link>
       <pubDate>Wed, 25 Jun 2025 21:21:30 +0100</pubDate>
-      <guid>http://localhost:1313/posts/books-2025/</guid>
+      <guid>http://localhost:43199/posts/books-2025/</guid>
       <description>Keeps track of the books read this year.</description>
     </item>
     <item>
       <title>Moccamaster KBG Select Repair and Cleaning Guide</title>
-      <link>http://localhost:1313/posts/moccamaster-repair/</link>
+      <link>http://localhost:43199/posts/moccamaster-repair/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/moccamaster-repair/</guid>
+      <guid>http://localhost:43199/posts/moccamaster-repair/</guid>
       <description>Complete disassembly, cleaning and repair guide for Moccamaster KBG Select coffee makers. Step-by-step instructions for fixing leaks, cleaning, and maintenance with photos.</description>
     </item>
   </channel>
