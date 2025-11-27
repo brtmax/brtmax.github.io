@@ -28,5 +28,4 @@ Some of my personal interests:
 Other than that, I love to spend time with my friends and family, play tennis and read a lot of books. Feel free to get in touch!
 
 Also, the name is in reference to the great Antarctica blog [brr.fyi](https://brr.fyi). 
-
-
+This page was created using [Hugo](https://gohugo.io/) and [PaperMod](https://github.com/adityatelange/hugo-PaperMod).
