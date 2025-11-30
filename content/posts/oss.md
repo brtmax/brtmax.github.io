@@ -3,6 +3,7 @@ date: '2025-08-30T11:54:29+02:00'
 draft: false 
 tags: [Linux, Open Source]
 title: 'Open Source Summit Europe & Embedded Linux Conference'
+summary: "Summary of my time at the Embedded Linux Conference 2025"
 ---
 
 I was lucky enough to be able to attend the [Open Source Summit Europe 2025](https://events.linuxfoundation.org/open-source-summit-europe/about/about-oss/) in Amsterdam last week. The event was hosted by the Linux Foundation and covered all sorts of topics ranging from cloud and containerization to embedded systems and AI (I think it is mandatory to mention *AI* at least five times in every article now?). The next couple of posts will be my attempt at summarizing the experience and some of the stuff I learned. 

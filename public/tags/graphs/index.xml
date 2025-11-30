@@ -2,24 +2,24 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Graphs on brt.fyi</title>
-    <link>http://localhost:37691/tags/graphs/</link>
+    <link>http://localhost:40499/tags/graphs/</link>
     <description>Recent content in Graphs on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:37691/images/papermod-cover.png</url>
-      <link>http://localhost:37691/images/papermod-cover.png</link>
+      <url>http://localhost:40499/images/papermod-cover.png</url>
+      <link>http://localhost:40499/images/papermod-cover.png</link>
     </image>
     <generator>Hugo -- 0.152.2</generator>
     <language>en</language>
     <copyright>©Max Bretschneider </copyright>
     <lastBuildDate>Fri, 28 Nov 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:37691/tags/graphs/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:40499/tags/graphs/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>leiden-flamegraph</title>
-      <link>http://localhost:37691/posts/leiden-flamegraph/</link>
+      <link>http://localhost:40499/posts/leiden-flamegraph/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:37691/posts/leiden-flamegraph/</guid>
-      <description>&lt;p&gt;I am taking a course right now about algorithms which have a bad worst case runtime in theory, but run suprisingly well on many real world instances if they are structured properly. This can be observed well on different classes of graphs. Road networks for example have a very different structure than social networks, and usually contain many more hubs and somehwat follow the &lt;a href=&#34;https://en.wikipedia.org/wiki/Six_degrees_of_separation&#34;&gt;Six Degrees of Separation&lt;/a&gt; principle. It&amp;rsquo;s the general idea that such structures often follow the &amp;ldquo;law&amp;rdquo;, that any two nodes are always only six or fewer hops away from each other. There are some funny websites implementing this like &lt;a href=&#34;https://www.sixdegreesofwikipedia.com/&#34;&gt;www.sixdegreesofwikipedia.com&lt;/a&gt; which applies it to linking between Wikipedia articles or the &lt;a href=&#34;https://oracleofbacon.org/&#34;&gt;Oracle of Bacon&lt;/a&gt;, which visualizes the connections around Kevin Bacon (or any other actor). In the second case, the number of hops is called the &amp;ldquo;Bacon number&amp;rdquo;. Generally finding a connection with a large difference is very difficult, apparently Sofia Vergara has a Bacon number of infinity (= no connection), but finding the highest number is the real challenge (this if equivalent to finding the diameter of the graph).&lt;/p&gt;</description>
+      <guid>http://localhost:40499/posts/leiden-flamegraph/</guid>
+      <description>A C++ implementation of the Leiden algorithm</description>
     </item>
   </channel>
 </rss>

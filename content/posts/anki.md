@@ -2,6 +2,7 @@
 date: '2025-08-31T12:45:39+02:00'
 draft: false 
 title: 'Anki Decks'
+summary: "Anki Decks and Lecture notes" 
 ---
 ![Anki](/images/anki.jpeg "Constraint Chair")
 

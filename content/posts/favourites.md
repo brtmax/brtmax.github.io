@@ -4,6 +4,7 @@ date: 2025-11-13
 draft: false 
 tags: [Books, Movies, Music]
 links: []
+summary: "A page to which I can refer to when being asked about my favourite {Book,Movie,Album} and my memory fails me again."
 ---
 A page to which I can refer to when being asked about my favourite {Book,Movie,Album} and my memory fails me again. 
 

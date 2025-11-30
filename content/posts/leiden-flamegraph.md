@@ -4,6 +4,7 @@ date: 2025-11-28
 draft: false
 tags: [graphs, algorithms, c++]
 links: []
+summary: "A C++ implementation of the Leiden algorithm" 
 ---
 
 I am taking a course right now about algorithms which have a bad worst case runtime in theory, but run suprisingly well on many real world instances if they are structured properly. This can be observed well on different classes of graphs. Road networks for example have a very different structure than social networks, and usually contain many more hubs and somehwat follow the [Six Degrees of Separation](https://en.wikipedia.org/wiki/Six_degrees_of_separation) principle. It's the general idea that such structures often follow the "law", that any two nodes are always only six or fewer hops away from each other. There are some funny websites implementing this like [www.sixdegreesofwikipedia.com](https://www.sixdegreesofwikipedia.com/) which applies it to linking between Wikipedia articles or the [Oracle of Bacon](https://oracleofbacon.org/), which visualizes the connections around Kevin Bacon (or any other actor). In the second case, the number of hops is called the "Bacon number". Generally finding a connection with a large difference is very difficult, apparently Sofia Vergara has a Bacon number of infinity (= no connection), but finding the highest number is the real challenge (this if equivalent to finding the diameter of the graph). 

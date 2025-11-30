@@ -5,6 +5,7 @@ title: 'Books read in 2025'
 summary: "Keeps track of the books read this year."
 ---
 
+- Blood Meridian - Cormac McCarthy
 - The Wind-Up Bird Chronicles - Murakami
 - Musashi again
 - Zeit, sich aus dem Staub zu machen - Andrea Petković
