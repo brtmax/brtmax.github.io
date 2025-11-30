@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" dir="auto" data-theme="auto">
 
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=40499&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=36335&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
@@ -9,16 +9,16 @@
 <meta name="keywords" content="graphs, algorithms, c&#43;&#43;">
 <meta name="description" content="A C&#43;&#43; implementation of the Leiden algorithm">
 <meta name="author" content="">
-<link rel="canonical" href="http://localhost:40499/posts/leiden-flamegraph/">
+<link rel="canonical" href="http://localhost:36335/posts/leiden-flamegraph/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.343cc480b9ffc8f04ccbe5e968ad674880cab773ec19905e93033065c1e7a804.css" integrity="sha256-NDzEgLn/yPBMy&#43;XpaK1nSIDKt3PsGZBekwMwZcHnqAQ=" rel="preload stylesheet" as="style">
-<link rel="icon" href="http://localhost:40499/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:40499/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:40499/favicon-32x32.png">
-<link rel="apple-touch-icon" href="http://localhost:40499/apple-touch-icon.png">
-<link rel="mask-icon" href="http://localhost:40499/safari-pinned-tab.svg">
+<link rel="icon" href="http://localhost:36335/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:36335/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:36335/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:36335/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:36335/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" hreflang="en" href="http://localhost:40499/posts/leiden-flamegraph/">
+<link rel="alternate" hreflang="en" href="http://localhost:36335/posts/leiden-flamegraph/">
 <noscript>
     <style>
         #theme-toggle,
@@ -86,7 +86,7 @@
       throwOnError: false
     });
   });
-</script><meta property="og:url" content="http://localhost:40499/posts/leiden-flamegraph/">
+</script><meta property="og:url" content="http://localhost:36335/posts/leiden-flamegraph/">
   <meta property="og:site_name" content="brt.fyi">
   <meta property="og:title" content="leiden-flamegraph">
   <meta property="og:description" content="A C&#43;&#43; implementation of the Leiden algorithm">
@@ -98,9 +98,9 @@
     <meta property="article:tag" content="Graphs">
     <meta property="article:tag" content="Algorithms">
     <meta property="article:tag" content="C&#43;&#43;">
-      <meta property="og:image" content="http://localhost:40499/images/papermod-cover.png">
+      <meta property="og:image" content="http://localhost:36335/images/papermod-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="http://localhost:40499/images/papermod-cover.png">
+<meta name="twitter:image" content="http://localhost:36335/images/papermod-cover.png">
 <meta name="twitter:title" content="leiden-flamegraph">
 <meta name="twitter:description" content="A C&#43;&#43; implementation of the Leiden algorithm">
 
@@ -114,13 +114,13 @@
       "@type": "ListItem",
       "position":  1 ,
       "name": "Posts",
-      "item": "http://localhost:40499/posts/"
+      "item": "http://localhost:36335/posts/"
     }, 
     {
       "@type": "ListItem",
       "position":  2 ,
       "name": "leiden-flamegraph",
-      "item": "http://localhost:40499/posts/leiden-flamegraph/"
+      "item": "http://localhost:36335/posts/leiden-flamegraph/"
     }
   ]
 }
@@ -138,18 +138,18 @@
   "articleBody": "I am taking a course right now about algorithms which have a bad worst case runtime in theory, but run suprisingly well on many real world instances if they are structured properly. This can be observed well on different classes of graphs. Road networks for example have a very different structure than social networks, and usually contain many more hubs and somehwat follow the Six Degrees of Separation principle. It’s the general idea that such structures often follow the “law”, that any two nodes are always only six or fewer hops away from each other. There are some funny websites implementing this like www.sixdegreesofwikipedia.com which applies it to linking between Wikipedia articles or the Oracle of Bacon, which visualizes the connections around Kevin Bacon (or any other actor). In the second case, the number of hops is called the “Bacon number”. Generally finding a connection with a large difference is very difficult, apparently Sofia Vergara has a Bacon number of infinity (= no connection), but finding the highest number is the real challenge (this if equivalent to finding the diameter of the graph).\nHubs like those that can be found in social networks can speed up certain algorithms a lot. For example, Bi-Directional BFS is much faster than traditional when it can use such hubs as compared to graphs with a different structure.\nWe were handed a dataset of different graphs and told to inspect them for different properties. There are many easy ways to do this, and many libraries already implementing tools to work with graphs on that level. When trying those out I had the idea to combine a certain algorithm, namely the Leiden Algorithm with a tool for visualizing hierarchical data that I like called Flame Graphs.\nFlamegraph This visualization was originally created by Brendan Gregg to visualize stack traces of profiled software (which is what I normally use it for). With it, it’s easy to identify resource flow like frequent code-paths. It also looks very pretty:\nImage taken from the FlameGraph Github.\n.folded format It’s really easy to work with flamegraph since it relies on a very simple text format called .folded, which the visualization script uses as input. To provide an example:\nmain;init;load_config 13 main;handle_request;parse 42 main;handle_request;render_page 37 which results in: Each line represents one stack trace, and the functions are written in order from root to leaf, separated by semicolons. At the end of the lline is a number showing how many times that exact stack was seen.\nSo in this example the stack main → handle_request → parse was hit 42 times.\nLouvain/Leiden Algorithm Finding hubs/clusters like that can be done in many ways. Inspecting the degree variance is one such way, and libraries like igraph typically keep the graph structured in an adjacency list style, so the degree of a vertice can be calculated in an easy way like\n$$ \\deg(v) = \\operatorname{length}(\\mathrm{adjacency_list}[v]) $$ Another way to get a measure for a graphs clustering would be to find the clustering coefficient. This is often done with triangle counting.\n$$ C_{global} = \\frac{3 \\times \\text{total triangles}}{\\text{number of connected triplets} } $$\nIt’s basically the probability that two neighbors of a node are also connected. Anyways, when doing research on this topic I found the Louvain algorithm and the Leiden algorithm. Both aim at detecting communities in graphs, and the Leiden algorithm is technically a modification of the Louvain method. Leiden was developed by Traag et al.1\nThe goal is to partition the graph into groups of nodes that are more densely connected internally than externally, and then generate heirarchies from that. Both use a measure for this modularity and maximizes this between the groups (lots of edges inside, few edges between). The algorithm has three distinct stages:\nMove nodes: Each node is reassigned to the community where it increases “modularity” the most, basically trying to join the group where it fits best. Refine: Communities are split if they’re not well-connected internally, making sure each group is tightly knit. Aggregate: Communities are collapsed into single “super-nodes,” creating a smaller network, and the process repeats to find bigger-scale structure. Image of Leiden algorithm steps.2\nMetric functions To measure this modularity, different metric functions can be used. The three main ones implemented are listed below.\nModularity Measures how well a graph is split into communities compared to a random network with the same degree distribution. It rewards edges inside communities and penalizes what you’d expect by chance. If most edges are inside communities, $Q$ is high.\n$$Q = \\frac{1}{2m} \\sum_{i,j} \\Big[ A_{ij} - \\frac{k_i k_j}{2m} \\Big] \\delta(c_i, c_j)$$\nwhere:\n$A_{ij}$ = weight of the edge between nodes $i$ and $j$ (1 if unweighted)\n$k_i$ = degree of node $i$\n$m$ = total number of edges\n$c_i$ = community of node $i$\n$\\delta(c_i, c_j) = 1$ if nodes $i$ and $j$ are in the same community, 0 otherwise\nReichardt Bornholdt Potts Model (RB) RB is like modularity but adds a resolution parameter $\\gamma$ to control the size of communities. Larger $\\gamma$ favors smaller communities, smaller $\\gamma$ favors bigger ones. More or less it’s modularity but scalled by $\\gamma$. $$Q = \\sum_{i j} \\left( A_{ij} - \\gamma \\frac{k_i k_j}{2m} \\right) \\delta(c_i, c_j) $$\nConstant Potts Model (CPM) CPM also measures community quality with a resolution parameter $\\gamma$, but instead of comparing to expected edges, it penalizes every non-edge in the community. This can make it more stable for very small or very dense communtiies.\n$$H = - \\sum_{i j} \\left( A_{ij} w_{ij} - \\gamma \\right) \\delta(c_i, c_j) $$ Here, $w_{ij}$ is the weight of the edge (or $1$ if unweighted), and $\\gamma$ again the community size.\nHow the implementation works The main algorithm is pretty simple and takes inspiration from the pseudocode on the Leiden Algorithm Wikipedia page.\n1. Parse edge list from file 2. Build the CSR graph representation 3. Leiden loop: - Run Leiden on current graph - Compact partition - Aggregate graph (merge current communities into super nodes) - Repeat until convergence 4. Generate flamegraph data \u0026 create SVG The implementation follows a strategy pattern, there’s a Metric interface so that different metrics can be tried out easily, which makes evaluation of different graphs simpler.\nIn the spirit of no premature optimization, I’ve not done many improvements algorithm-wise yet. An obvious first step would be to tackle the local move phase. I think this is right now the major bottleneck since each delta calculation requires O(E) for a full graph scan to recompute modularity.\nThe main Leiden loop\nCSR Format Up to debate if this format was the right choice. It is memory efficient but is also originally intended for read-heavy algorithms, and moving stuff around is quite expensive (and this algorithm moves stuff around a lot). I think ultimately an adjacency list would probably make a little more sense, but CSR is a reasonable enough choice to begin with.\nThe main bottleneck however is the delta calculation inside local_move\nwhile (nodes_moved) { shuffle(nodes); for (node : nodes) { // O(V) for (neighbor_comm : neighbor_communities) { // O(d_avg) delta = metric.delta(node, old, new); // O(E)! } if (best_delta \u003e 0) move_node(); // O(1) double delta(node, old_comm, new_comm, graph, partition) { new_partition = partition; new_partition[node] = new_comm; return quality(graph, new_partition) - quality(graph, partition); // 2×O(E) } Obviously this is too expensive for large graphs, but focus was to get it done simple and correct first. A straightforward way to adress this would be to keep some sort of community statistics like degree sums and internal edge counts and then recalculate the delta using only the local information about. Theoretically on graphs with much smaller average degree than number of edge this could bring a speedup of 2-3 orders of magnitude.\nEdit: I’ve since implemented an incremental modularity function which takes O(deg(v)) instead of O(E). This approach gets progressively faster because of the built up/maintained state which makes the subsequent calculations cheaper.\nResults \u0026 Improvements Results on the test graphs right now look pretty neat! Takes some postprocessing to “collaps” hierarchy-levels w/o reductions into the same level, but now the output has the desired structure.\nBesides the mentioned algorithmic improvements, there are also some other things that could be done. refine_merge is currently more or less a no-op. Originally, this is an optimization step which finds better internal organization, and preserves global community structure which was found in the first phase. Right now we just renumber the internal node Id’s so that they are contiguous again.\nLoop detection is another thing, sometimes the graph structure can be such that the algorithm keeps shifting around nodes between two communities if the deltas are the same.\nI’m also not sure about the Metric interface. Some of the metrics are stateful, and some stateless. In order to keep it exchangeable I currently make all metrics use the same const interface. So stateful metrics are kind-of hackish to maintain state but they pretend to be immutable. I guess for production code I would separate stateful/stateless metrics into different interfaces, but for this prototype it’s fine as is.\nOther metrics Traag, Vincent A; Waltman, Ludo; van Eck, Nees Jan (26 March 2019). “From Louvain to Leiden: guaranteeing well-connected communities”. Scientific Reports. 9 (1): 5233. arXiv:1810.08473. doi:10.1038/s41598-019-41695-z. PMC 6435756. PMID 30914743. at the university of Leiden, Netherlands. ↩︎\nWikipedia ↩︎\n",
   "wordCount" : "1545",
   "inLanguage": "en",
-  "image": "http://localhost:40499/images/papermod-cover.png","datePublished": "2025-11-28T00:00:00Z",
+  "image": "http://localhost:36335/images/papermod-cover.png","datePublished": "2025-11-28T00:00:00Z",
   "dateModified": "2025-11-28T00:00:00Z",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "http://localhost:40499/posts/leiden-flamegraph/"
+    "@id": "http://localhost:36335/posts/leiden-flamegraph/"
   },
   "publisher": {
     "@type": "Organization",
     "name": "brt.fyi",
     "logo": {
       "@type": "ImageObject",
-      "url": "http://localhost:40499/favicon.ico"
+      "url": "http://localhost:36335/favicon.ico"
     }
   }
 }
@@ -159,7 +159,7 @@
     <header class="header">
     <nav class="nav">
         <div class="logo">
-            <a href="http://localhost:40499/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
+            <a href="http://localhost:36335/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
             <div class="logo-switches">
                 <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
                     <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
@@ -185,12 +185,12 @@
         </div>
         <ul id="menu">
             <li>
-                <a href="http://localhost:40499/about/" title="About">
+                <a href="http://localhost:36335/about/" title="About">
                     <span>About</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:40499/tags/" title="Tags">
+                <a href="http://localhost:36335/tags/" title="Tags">
                     <span>Tags</span>
                 </a>
             </li>
@@ -201,7 +201,7 @@
 
 <article class="post-single">
   <header class="post-header">
-    <div class="breadcrumbs"><a href="http://localhost:40499/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:40499/posts/">Posts</a></div>
+    <div class="breadcrumbs"><a href="http://localhost:36335/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:36335/posts/">Posts</a></div>
     <h1 class="post-title entry-hint-parent">
       leiden-flamegraph
     </h1>
@@ -321,6 +321,7 @@ Here, $w_{ij}$ is the weight of the edge (or $1$ if unweighted), and $\gamma$ ag
 <p>Besides the mentioned algorithmic improvements, there are also some other things that could be done. <code>refine_merge</code> is currently more or less a no-op. Originally, this is an optimization step which finds better internal organization, and preserves global community structure which was found in the first phase. Right now we just renumber the internal node Id&rsquo;s so that they are contiguous again.</p>
 <p>Loop detection is another thing, sometimes the graph structure can be such that the algorithm keeps shifting around nodes between two communities if the deltas are the same.</p>
 <p>I&rsquo;m also not sure about the Metric interface. Some of the metrics are stateful, and some stateless. In order  to keep it exchangeable I currently make all metrics use the same const interface. So stateful metrics are kind-of hackish to maintain state but they pretend to be immutable. I guess for production code I would separate stateful/stateless metrics into different interfaces, but for this prototype it&rsquo;s fine as is.</p>
+<p><a href="https://github.com/brtmax/leiden-flamegraph"><img alt="GitHub Repo" loading="lazy" src="https://img.shields.io/badge/GitHub-Repo-blue?logo=github"></a></p>
 <h3 id="other-metrics">Other metrics<a hidden class="anchor" aria-hidden="true" href="#other-metrics">#</a></h3>
 <div class="footnotes" role="doc-endnotes">
 <hr>
@@ -339,12 +340,12 @@ Here, $w_{ij}$ is the weight of the edge (or $1$ if unweighted), and $\gamma$ ag
 
   <footer class="post-footer">
     <ul class="post-tags">
-      <li><a href="http://localhost:40499/tags/graphs/">Graphs</a></li>
-      <li><a href="http://localhost:40499/tags/algorithms/">Algorithms</a></li>
-      <li><a href="http://localhost:40499/tags/c&#43;&#43;/">C&#43;&#43;</a></li>
+      <li><a href="http://localhost:36335/tags/graphs/">Graphs</a></li>
+      <li><a href="http://localhost:36335/tags/algorithms/">Algorithms</a></li>
+      <li><a href="http://localhost:36335/tags/c&#43;&#43;/">C&#43;&#43;</a></li>
     </ul>
 <nav class="paginav">
-  <a class="next" href="http://localhost:40499/posts/favourites/">
+  <a class="next" href="http://localhost:36335/posts/favourites/">
     <span class="title">Next »</span>
     <br>
     <span>Favourites</span>

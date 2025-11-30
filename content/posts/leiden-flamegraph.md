@@ -145,5 +145,6 @@ Loop detection is another thing, sometimes the graph structure can be such that 
 
 I'm also not sure about the Metric interface. Some of the metrics are stateful, and some stateless. In order  to keep it exchangeable I currently make all metrics use the same const interface. So stateful metrics are kind-of hackish to maintain state but they pretend to be immutable. I guess for production code I would separate stateful/stateless metrics into different interfaces, but for this prototype it's fine as is.
 
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repo-blue?logo=github)](https://github.com/brtmax/leiden-flamegraph)
 ### Other metrics 
 
