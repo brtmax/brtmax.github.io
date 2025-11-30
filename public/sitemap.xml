@@ -2,113 +2,113 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:37931/tags/algorithms/</loc>
+    <loc>http://localhost:37691/tags/algorithms/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/</loc>
+    <loc>http://localhost:37691/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/tags/c&#43;&#43;/</loc>
+    <loc>http://localhost:37691/tags/c&#43;&#43;/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/tags/graphs/</loc>
+    <loc>http://localhost:37691/tags/graphs/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/posts/leiden-flamegraph/</loc>
+    <loc>http://localhost:37691/posts/leiden-flamegraph/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/posts/</loc>
+    <loc>http://localhost:37691/posts/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/tags/</loc>
+    <loc>http://localhost:37691/tags/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/slm/</loc>
+    <loc>http://localhost:37691/slm/</loc>
     <lastmod>2025-11-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/functional-3d-printing/</loc>
+    <loc>http://localhost:37691/functional-3d-printing/</loc>
     <lastmod>2025-11-19T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/ai/</loc>
+    <loc>http://localhost:37691/ai/</loc>
     <lastmod>2025-11-18T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/ides/</loc>
+    <loc>http://localhost:37691/ides/</loc>
     <lastmod>2025-11-15T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/aoostar/</loc>
+    <loc>http://localhost:37691/aoostar/</loc>
     <lastmod>2025-11-14T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/posts/banner/</loc>
+    <loc>http://localhost:37691/posts/banner/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/blog-recommendations/</loc>
+    <loc>http://localhost:37691/blog-recommendations/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/tags/books/</loc>
+    <loc>http://localhost:37691/tags/books/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/posts/favourites/</loc>
+    <loc>http://localhost:37691/posts/favourites/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/tags/movies/</loc>
+    <loc>http://localhost:37691/tags/movies/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/tags/music/</loc>
+    <loc>http://localhost:37691/tags/music/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/about/</loc>
+    <loc>http://localhost:37691/about/</loc>
     <lastmod>2025-11-12T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/anki/</loc>
+    <loc>http://localhost:37691/anki/</loc>
     <lastmod>2025-08-31T12:45:39+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/posts/anki/</loc>
+    <loc>http://localhost:37691/posts/anki/</loc>
     <lastmod>2025-08-31T12:45:39+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/tags/linux/</loc>
+    <loc>http://localhost:37691/tags/linux/</loc>
     <lastmod>2025-08-30T11:54:29+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/tags/open-source/</loc>
+    <loc>http://localhost:37691/tags/open-source/</loc>
     <lastmod>2025-08-30T11:54:29+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/posts/oss/</loc>
+    <loc>http://localhost:37691/posts/oss/</loc>
     <lastmod>2025-08-30T11:54:29+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/posts/books-2025/</loc>
+    <loc>http://localhost:37691/posts/books-2025/</loc>
     <lastmod>2025-06-25T21:21:30+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/categories/</loc>
+    <loc>http://localhost:37691/categories/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/categories/coffee/</loc>
+    <loc>http://localhost:37691/categories/coffee/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/tags/coffee-machine-maintenance/</loc>
+    <loc>http://localhost:37691/tags/coffee-machine-maintenance/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/tags/coffee-maker-repair/</loc>
+    <loc>http://localhost:37691/tags/coffee-maker-repair/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/tags/diy-repair/</loc>
+    <loc>http://localhost:37691/tags/diy-repair/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/tags/kbg-select/</loc>
+    <loc>http://localhost:37691/tags/kbg-select/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/tags/moccamaster/</loc>
+    <loc>http://localhost:37691/tags/moccamaster/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/posts/moccamaster-repair/</loc>
+    <loc>http://localhost:37691/posts/moccamaster-repair/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/categories/repair-guides/</loc>
+    <loc>http://localhost:37691/categories/repair-guides/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/tags/technivorm/</loc>
+    <loc>http://localhost:37691/tags/technivorm/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:37931/dotfiles/</loc>
+    <loc>http://localhost:37691/dotfiles/</loc>
   </url><url>
-    <loc>http://localhost:37931/series/</loc>
+    <loc>http://localhost:37691/series/</loc>
   </url>
 </urlset>

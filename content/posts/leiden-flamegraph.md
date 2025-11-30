@@ -133,7 +133,7 @@ Obviously this is too expensive for large graphs, but focus was to get it done s
 
 Edit: I've since implemented an incremental modularity function which takes `O(deg(v))` instead of `O(E)`. This approach gets progressively faster because of the built up/maintained state which makes the subsequent calculations cheaper. 
 
-### Results
+### Results & Improvements
 Results on the test graphs right now look pretty neat! Takes some postprocessing to "collaps" hierarchy-levels w/o reductions into the same level, but now the output has the desired structure. 
 
 ![Example FlameGraph](/images/leiden-flamegraph/leiden-result.svg)
@@ -141,6 +141,8 @@ Results on the test graphs right now look pretty neat! Takes some postprocessing
 Besides the mentioned algorithmic improvements, there are also some other things that could be done. `refine_merge` is currently more or less a no-op. Originally, this is an optimization step which finds better internal organization, and preserves global community structure which was found in the first phase. Right now we just renumber the internal node Id's so that they are contiguous again. 
 
 Loop detection is another thing, sometimes the graph structure can be such that the algorithm keeps shifting around nodes between two communities if the deltas are the same.
+
+I'm also not sure about the Metric interface. Some of the metrics are stateful, and some stateless. In order  to keep it exchangeable I currently make all metrics use the same const interface. So stateful metrics are kind-of hackish to maintain state but they pretend to be immutable. I guess for production code I would separate stateful/stateless metrics into different interfaces, but for this prototype it's fine as is.
 
 ### Other metrics 
 

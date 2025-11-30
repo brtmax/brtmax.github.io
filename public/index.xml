@@ -2,30 +2,30 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>brt.fyi</title>
-    <link>http://localhost:37931/</link>
+    <link>http://localhost:37691/</link>
     <description>Recent content on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:37931/images/papermod-cover.png</url>
-      <link>http://localhost:37931/images/papermod-cover.png</link>
+      <url>http://localhost:37691/images/papermod-cover.png</url>
+      <link>http://localhost:37691/images/papermod-cover.png</link>
     </image>
     <generator>Hugo -- 0.152.2</generator>
     <language>en</language>
     <copyright>©Max Bretschneider </copyright>
     <lastBuildDate>Fri, 28 Nov 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:37931/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:37691/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>leiden-flamegraph</title>
-      <link>http://localhost:37931/posts/leiden-flamegraph/</link>
+      <link>http://localhost:37691/posts/leiden-flamegraph/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:37931/posts/leiden-flamegraph/</guid>
+      <guid>http://localhost:37691/posts/leiden-flamegraph/</guid>
       <description>&lt;p&gt;I am taking a course right now about algorithms which have a bad worst case runtime in theory, but run suprisingly well on many real world instances if they are structured properly. This can be observed well on different classes of graphs. Road networks for example have a very different structure than social networks, and usually contain many more hubs and somehwat follow the &lt;a href=&#34;https://en.wikipedia.org/wiki/Six_degrees_of_separation&#34;&gt;Six Degrees of Separation&lt;/a&gt; principle. It&amp;rsquo;s the general idea that such structures often follow the &amp;ldquo;law&amp;rdquo;, that any two nodes are always only six or fewer hops away from each other. There are some funny websites implementing this like &lt;a href=&#34;https://www.sixdegreesofwikipedia.com/&#34;&gt;www.sixdegreesofwikipedia.com&lt;/a&gt; which applies it to linking between Wikipedia articles or the &lt;a href=&#34;https://oracleofbacon.org/&#34;&gt;Oracle of Bacon&lt;/a&gt;, which visualizes the connections around Kevin Bacon (or any other actor). In the second case, the number of hops is called the &amp;ldquo;Bacon number&amp;rdquo;. Generally finding a connection with a large difference is very difficult, apparently Sofia Vergara has a Bacon number of infinity (= no connection), but finding the highest number is the real challenge (this if equivalent to finding the diameter of the graph).&lt;/p&gt;</description>
     </item>
     <item>
       <title>Small Language Models</title>
-      <link>http://localhost:37931/slm/</link>
+      <link>http://localhost:37691/slm/</link>
       <pubDate>Thu, 20 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:37931/slm/</guid>
+      <guid>http://localhost:37691/slm/</guid>
       <description>&lt;p&gt;This is part of a series about trying to set up a Small Language  Model locally on inferior hardware.&lt;/p&gt;
 &lt;p&gt;Check PSU
 Check Motherboard, Case dimensions, airflow&lt;/p&gt;
@@ -37,9 +37,9 @@ LLM inference uses:&lt;/p&gt;</description>
     </item>
     <item>
       <title>Functional 3D-prints</title>
-      <link>http://localhost:37931/functional-3d-printing/</link>
+      <link>http://localhost:37691/functional-3d-printing/</link>
       <pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:37931/functional-3d-printing/</guid>
+      <guid>http://localhost:37691/functional-3d-printing/</guid>
       <description>&lt;p&gt;Listing some of my favourite functional 3D prints. Function over form, I am not good at CAD :-)&lt;/p&gt;
 &lt;h3 id=&#34;festool-rs3rs3e-dust-bag-adapter&#34;&gt;Festool RS3/RS3E Dust Bag Adapter&lt;/h3&gt;
 &lt;p&gt;I have an old Festool RS3 sander, which has a slot to attach a paper dustbag.&lt;/p&gt;
@@ -48,17 +48,17 @@ LLM inference uses:&lt;/p&gt;</description>
     </item>
     <item>
       <title></title>
-      <link>http://localhost:37931/ai/</link>
+      <link>http://localhost:37691/ai/</link>
       <pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:37931/ai/</guid>
+      <guid>http://localhost:37691/ai/</guid>
       <description>&lt;p&gt;deepwiki&lt;/p&gt;
 &lt;p&gt;As Sanity Check; one past usecase was when dealing with CLI11, forgot to bind it to a variable&lt;/p&gt;</description>
     </item>
     <item>
       <title></title>
-      <link>http://localhost:37931/ides/</link>
+      <link>http://localhost:37691/ides/</link>
       <pubDate>Sat, 15 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:37931/ides/</guid>
+      <guid>http://localhost:37691/ides/</guid>
       <description>&lt;p&gt;Coming from Nvim, dont want to use Microsofts products for various reasons.&lt;/p&gt;
 &lt;p&gt;Nvim I like but over the years I have come to realize that the Vim keybindings are more important to me than the rest.&lt;/p&gt;
 &lt;p&gt;Especially useful when SSHing onto some server or helping out a coworker, can always rely on vim&lt;/p&gt;
@@ -67,30 +67,30 @@ LLM inference uses:&lt;/p&gt;</description>
     </item>
     <item>
       <title>My Experience using an Aoostar WTR Pro as NAS</title>
-      <link>http://localhost:37931/aoostar/</link>
+      <link>http://localhost:37691/aoostar/</link>
       <pubDate>Fri, 14 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:37931/aoostar/</guid>
+      <guid>http://localhost:37691/aoostar/</guid>
       <description></description>
     </item>
     <item>
       <title></title>
-      <link>http://localhost:37931/posts/banner/</link>
+      <link>http://localhost:37691/posts/banner/</link>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:37931/posts/banner/</guid>
-      <description>&lt;img src=&#34;http://localhost:37931/images/bookshelf2.png&#34; style=&#34;width:100%; height:auto;&#34;&gt;</description>
+      <guid>http://localhost:37691/posts/banner/</guid>
+      <description>&lt;img src=&#34;http://localhost:37691/images/bookshelf2.png&#34; style=&#34;width:100%; height:auto;&#34;&gt;</description>
     </item>
     <item>
       <title>Blog Recommendations</title>
-      <link>http://localhost:37931/blog-recommendations/</link>
+      <link>http://localhost:37691/blog-recommendations/</link>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:37931/blog-recommendations/</guid>
+      <guid>http://localhost:37691/blog-recommendations/</guid>
       <description></description>
     </item>
     <item>
       <title>Favourites</title>
-      <link>http://localhost:37931/posts/favourites/</link>
+      <link>http://localhost:37691/posts/favourites/</link>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:37931/posts/favourites/</guid>
+      <guid>http://localhost:37691/posts/favourites/</guid>
       <description>&lt;p&gt;A page to which I can refer to when being asked about my favourite {Book,Movie,Album} and my memory fails me again.&lt;/p&gt;
 &lt;h3 id=&#34;on-books&#34;&gt;On Books&lt;/h3&gt;
 &lt;p&gt;Some remarks about my favourite books and authors.
@@ -99,62 +99,62 @@ There are many, many other to mention which have influenced me one way or anothe
     </item>
     <item>
       <title></title>
-      <link>http://localhost:37931/about/</link>
+      <link>http://localhost:37691/about/</link>
       <pubDate>Wed, 12 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:37931/about/</guid>
+      <guid>http://localhost:37691/about/</guid>
       <description>&lt;h3 id=&#34;about-me&#34;&gt;About Me&lt;/h3&gt;
-&lt;img src=&#34;http://localhost:37931/images/profile.png&#34; alt=&#34;Hello! Me and our cat.&#34; width=&#34;200&#34; style=&#34;float: right; margin: 0 0 1em 1em; border-radius: 8px;&#34;&gt;
+&lt;img src=&#34;http://localhost:37691/images/profile.png&#34; alt=&#34;Hello! Me and our cat.&#34; width=&#34;200&#34; style=&#34;float: right; margin: 0 0 1em 1em; border-radius: 8px;&#34;&gt;
 Hello! My name is Max Bretschneider, and I am a software engineer from Germany. I am currently pursuing my Master&#39;s Degree in Computer Science with a minor in Math at Karlsruhe Institute of Technology. I work as a student software engineer in Research &amp; Development at Mercedse-Benz AG.&lt;p&gt;&amp;nbsp;&lt;/&gt;
 &lt;br&gt;
-&lt;p&gt;Detailed CV is available &lt;strong&gt;&lt;a href=&#34;http://localhost:37931/cv/cv.pdf&#34;&gt;here&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Detailed CV is available &lt;strong&gt;&lt;a href=&#34;http://localhost:37691/cv/cv.pdf&#34;&gt;here&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;br&gt;
 &lt;p&gt;This blog contains notes on personal projects, mostly engineering related. I mainly code in C++ and have recently been exploring Haskell. I’ve worked on navigation algorithms for autonomous driving, developed embedded systems for industrial cameras, and contributed to the computer vision team of our university’s robotics club KITcar e.V.
 .&lt;/p&gt;</description>
     </item>
     <item>
       <title>Anki Decks</title>
-      <link>http://localhost:37931/anki/</link>
+      <link>http://localhost:37691/anki/</link>
       <pubDate>Sun, 31 Aug 2025 12:45:39 +0200</pubDate>
-      <guid>http://localhost:37931/anki/</guid>
-      <description>&lt;p&gt;&lt;img alt=&#34;Anki&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:37931/images/anki.jpeg&#34; title=&#34;Constraint Chair&#34;&gt;&lt;/p&gt;
+      <guid>http://localhost:37691/anki/</guid>
+      <description>&lt;p&gt;&lt;img alt=&#34;Anki&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:37691/images/anki.jpeg&#34; title=&#34;Constraint Chair&#34;&gt;&lt;/p&gt;
 &lt;p&gt;As I recently finished my BSc and am now pursuing my Masters, I started polishing some of the Anki Decks I created all throughout my undergraduate studies. This will take some time, and I will upload them bit by bit, but I hope they will serve some other student well in the future.&lt;/p&gt;
 &lt;p&gt;Some remarks: Most of the decks use the Image Occlusion Enhanced Add-On. Also: most of the cards include some remarks or some further explanations, which are not strictly part of the learning content of the cards, but serve to gain a broader understanding of the topic. Since the cards are mostly engineering related, just learning the cards by heart is often not possibly and the explanations are necessary.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Anki Decks</title>
-      <link>http://localhost:37931/posts/anki/</link>
+      <link>http://localhost:37691/posts/anki/</link>
       <pubDate>Sun, 31 Aug 2025 12:45:39 +0200</pubDate>
-      <guid>http://localhost:37931/posts/anki/</guid>
-      <description>&lt;p&gt;&lt;img alt=&#34;Anki&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:37931/images/anki.jpeg&#34; title=&#34;Constraint Chair&#34;&gt;&lt;/p&gt;
+      <guid>http://localhost:37691/posts/anki/</guid>
+      <description>&lt;p&gt;&lt;img alt=&#34;Anki&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:37691/images/anki.jpeg&#34; title=&#34;Constraint Chair&#34;&gt;&lt;/p&gt;
 &lt;p&gt;As I recently finished my BSc and am now pursuing my Masters, I started polishing some of the Anki Decks I created all throughout my undergraduate studies. This will take some time, and I will upload them bit by bit, but I hope they will serve some other student well in the future.&lt;/p&gt;
 &lt;p&gt;Some remarks: Most of the decks use the Image Occlusion Enhanced Add-On. Also: most of the cards include some remarks or some further explanations, which are not strictly part of the learning content of the cards, but serve to gain a broader understanding of the topic. Since the cards are mostly engineering related, just learning the cards by heart is often not possibly and the explanations are necessary.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Open Source Summit Europe &amp; Embedded Linux Conference</title>
-      <link>http://localhost:37931/posts/oss/</link>
+      <link>http://localhost:37691/posts/oss/</link>
       <pubDate>Sat, 30 Aug 2025 11:54:29 +0200</pubDate>
-      <guid>http://localhost:37931/posts/oss/</guid>
+      <guid>http://localhost:37691/posts/oss/</guid>
       <description>&lt;p&gt;I was lucky enough to be able to attend the &lt;a href=&#34;https://events.linuxfoundation.org/open-source-summit-europe/about/about-oss/&#34;&gt;Open Source Summit Europe 2025&lt;/a&gt; in Amsterdam last week. The event was hosted by the Linux Foundation and covered all sorts of topics ranging from cloud and containerization to embedded systems and AI (I think it is mandatory to mention &lt;em&gt;AI&lt;/em&gt; at least five times in every article now?). The next couple of posts will be my attempt at summarizing the experience and some of the stuff I learned.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Books read in 2025</title>
-      <link>http://localhost:37931/posts/books-2025/</link>
+      <link>http://localhost:37691/posts/books-2025/</link>
       <pubDate>Wed, 25 Jun 2025 21:21:30 +0100</pubDate>
-      <guid>http://localhost:37931/posts/books-2025/</guid>
+      <guid>http://localhost:37691/posts/books-2025/</guid>
       <description>Keeps track of the books read this year.</description>
     </item>
     <item>
       <title>Moccamaster KBG Select Repair and Cleaning Guide</title>
-      <link>http://localhost:37931/posts/moccamaster-repair/</link>
+      <link>http://localhost:37691/posts/moccamaster-repair/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:37931/posts/moccamaster-repair/</guid>
+      <guid>http://localhost:37691/posts/moccamaster-repair/</guid>
       <description>Complete disassembly, cleaning and repair guide for Moccamaster KBG Select coffee makers. Step-by-step instructions for fixing leaks, cleaning, and maintenance with photos.</description>
     </item>
     <item>
       <title></title>
-      <link>http://localhost:37931/dotfiles/</link>
+      <link>http://localhost:37691/dotfiles/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:37931/dotfiles/</guid>
+      <guid>http://localhost:37691/dotfiles/</guid>
       <description></description>
     </item>
   </channel>
