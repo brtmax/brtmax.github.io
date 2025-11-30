@@ -24,7 +24,7 @@ Textbooks are a little more difficult to categorize. Goedel, Escher, Bach by Hof
 #### Fiction
 I could write many pages here, so let me do the opposite and keep it short for now. Musashi by Eiji Yoshikawawas probably the best piece of fiction I have ever read, and I look forward to start Tales of the Heike soon.I truly never thought any other fiction book could replace Count of Monte Christo as my favourite book in that regard, but Musashi really did so. On that topic, I do love Count of Monte Christo and keep re-discovering something in it on every re-read. Strangely, I could never immerse myself as much in Dumas' other books. 
 
-Also on the topic of immersion, probably no other authors worlds draw me in as much as those painted by Murakami. Kafka on the Shore and Killing Commendatore especially for me. Kafka on the Shore always has a special place in my heart. 
+Also on the topic of immersion, probably no other authors worlds draw me in as much as those painted by Murakami. Kafka on the Shore and Killing Commendatore especially for me. Kafka on the Shore always has a special place in my heart. One thing I read about Murakamis books a while back was that he builds up tension with the inexplicable and unexplained, which opens up to a lot of intentional ambiguity and puzzles left "open". In that sense, I think his books are more about emotions rather than tangible explanations. 
 
 Some of the obvious classics like Don Quixote, Master and Margarita, Lewis Carolls books, Dostoyewskis books (especially Brothers Karamazov), Mishima and Watership Down. 
 

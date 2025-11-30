@@ -39,7 +39,7 @@ Video of one of our victories at the [competition](https://caudri-challenge.de/a
     
 ### Research & Interests 
 
-• Tinkering on Linux (Arch, btw), Neovim & OS development
+• Tinkering and automating on Linux (Arch, btw), Neovim & OS development
 
 • `C++`, `Haskell`, `Python` 
 

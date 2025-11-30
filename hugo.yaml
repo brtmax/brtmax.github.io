@@ -144,8 +144,11 @@ markup:
   goldmark:
     renderer:
       unsafe: true
+    extensions:
+      footnote: true
   highlight:
     noClasses: false
+
     # anchorLineNos: true
     # codeFences: true
     # guessSyntax: true

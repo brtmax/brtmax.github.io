@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="auto">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=38721&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>leiden-flamegraph | brt.fyi</title>
+<meta name="keywords" content="">
+<meta name="description" content="I am taking a course right now about algorithms which have a bad worst case runtime in theory, but run suprisingly well on many real world instances if they are structured properly. This can be observed well on different classes of graphs. Road networks for example have a very different structure than social networks, which usually contain many more hubs and somehwat follow the Six Degrees of Separation principle. It&rsquo;s the general idea that such structures often follow the &ldquo;law&rdquo;, that any two nodes are always only six or fewer hops away from each other. There are some funny websites implementing this like www.sixdegreesofwikipedia.com which applies it to linking between Wikipedia articles or the Oracle of Bacon, which visualizes the connections around Kevin Bacon (or any other actor). In the second case, the number of hops is called the &ldquo;Bacon number&rdquo;. Generally finding a connection with a large difference is very difficult, apparently Sofia Vergara has a Bacon number of infinity (= no connection).">
+<meta name="author" content="">
+<link rel="canonical" href="http://localhost:38721/leiden-flamegraph/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.343cc480b9ffc8f04ccbe5e968ad674880cab773ec19905e93033065c1e7a804.css" integrity="sha256-NDzEgLn/yPBMy&#43;XpaK1nSIDKt3PsGZBekwMwZcHnqAQ=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:38721/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:38721/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:38721/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:38721/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:38721/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="http://localhost:38721/leiden-flamegraph/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+        @media (prefers-color-scheme: light) {
+            .list::-webkit-scrollbar-thumb {
+                border-color: var(--code-bg);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else if (localStorage.getItem("pref-theme") === "light") {
+       document.querySelector("html").dataset.theme = 'light';
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script><meta property="og:url" content="http://localhost:38721/leiden-flamegraph/">
+  <meta property="og:site_name" content="brt.fyi">
+  <meta property="og:title" content="leiden-flamegraph">
+  <meta property="og:description" content="I am taking a course right now about algorithms which have a bad worst case runtime in theory, but run suprisingly well on many real world instances if they are structured properly. This can be observed well on different classes of graphs. Road networks for example have a very different structure than social networks, which usually contain many more hubs and somehwat follow the Six Degrees of Separation principle. It’s the general idea that such structures often follow the “law”, that any two nodes are always only six or fewer hops away from each other. There are some funny websites implementing this like www.sixdegreesofwikipedia.com which applies it to linking between Wikipedia articles or the Oracle of Bacon, which visualizes the connections around Kevin Bacon (or any other actor). In the second case, the number of hops is called the “Bacon number”. Generally finding a connection with a large difference is very difficult, apparently Sofia Vergara has a Bacon number of infinity (= no connection).">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:published_time" content="2025-11-28T00:00:00+00:00">
+    <meta property="article:modified_time" content="2025-11-28T00:00:00+00:00">
+      <meta property="og:image" content="http://localhost:38721/images/papermod-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="http://localhost:38721/images/papermod-cover.png">
+<meta name="twitter:title" content="leiden-flamegraph">
+<meta name="twitter:description" content="I am taking a course right now about algorithms which have a bad worst case runtime in theory, but run suprisingly well on many real world instances if they are structured properly. This can be observed well on different classes of graphs. Road networks for example have a very different structure than social networks, which usually contain many more hubs and somehwat follow the Six Degrees of Separation principle. It&rsquo;s the general idea that such structures often follow the &ldquo;law&rdquo;, that any two nodes are always only six or fewer hops away from each other. There are some funny websites implementing this like www.sixdegreesofwikipedia.com which applies it to linking between Wikipedia articles or the Oracle of Bacon, which visualizes the connections around Kevin Bacon (or any other actor). In the second case, the number of hops is called the &ldquo;Bacon number&rdquo;. Generally finding a connection with a large difference is very difficult, apparently Sofia Vergara has a Bacon number of infinity (= no connection).">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "leiden-flamegraph",
+      "item": "http://localhost:38721/leiden-flamegraph/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "leiden-flamegraph",
+  "name": "leiden-flamegraph",
+  "description": "I am taking a course right now about algorithms which have a bad worst case runtime in theory, but run suprisingly well on many real world instances if they are structured properly. This can be observed well on different classes of graphs. Road networks for example have a very different structure than social networks, which usually contain many more hubs and somehwat follow the Six Degrees of Separation principle. It\u0026rsquo;s the general idea that such structures often follow the \u0026ldquo;law\u0026rdquo;, that any two nodes are always only six or fewer hops away from each other. There are some funny websites implementing this like www.sixdegreesofwikipedia.com which applies it to linking between Wikipedia articles or the Oracle of Bacon, which visualizes the connections around Kevin Bacon (or any other actor). In the second case, the number of hops is called the \u0026ldquo;Bacon number\u0026rdquo;. Generally finding a connection with a large difference is very difficult, apparently Sofia Vergara has a Bacon number of infinity (= no connection).\n",
+  "keywords": [
+    
+  ],
+  "articleBody": "I am taking a course right now about algorithms which have a bad worst case runtime in theory, but run suprisingly well on many real world instances if they are structured properly. This can be observed well on different classes of graphs. Road networks for example have a very different structure than social networks, which usually contain many more hubs and somehwat follow the Six Degrees of Separation principle. It’s the general idea that such structures often follow the “law”, that any two nodes are always only six or fewer hops away from each other. There are some funny websites implementing this like www.sixdegreesofwikipedia.com which applies it to linking between Wikipedia articles or the Oracle of Bacon, which visualizes the connections around Kevin Bacon (or any other actor). In the second case, the number of hops is called the “Bacon number”. Generally finding a connection with a large difference is very difficult, apparently Sofia Vergara has a Bacon number of infinity (= no connection).\nHubs like those that can be found in social networks can speed up certain algorithms a lot. For example, Bi-Directional BFS is much faster than traditional when it can use such hubs as compared to graphs with a different structure.\nWe were handed a dataset of different graphs and told to inspect them for different properties. There are many easy ways to do this, and many libraries already implementing tools to work with graphs on that level. When trying those out I had the idea to combine a certain algorithm, namely the Leiden Algorithm with a tool for visualizing hierarchical data that I like called Flame Graphs.\nFlamegraph This visualization was originally created by Brendan Gregg to visualize stack traces of profiled software (which is what I normally use it for). With it, it’s easy to identify resource flow like frequent code-paths. It also looks very pretty:\nLouvain/Leiden Algorithm Both Louvain and Leiden are algorithms used to detect communities (clusters) in large networks. Their goal is to partition the graph into groups of nodes that are more densely connected internally than externally, and then generate heirarchies from that. Both use some modularity measure and maximizes this between the groups (lots of edges inside, few edges between).\nAdd image from wikipedia\nMetric functions Modularity Reichardt Bornholdt Potts Model (RB) Constant Potts Model (CPM) How the implementation works The main algorithm is pretty simple and takes inspiration from the pseudocode on the Leiden Algorithm Wikipedia page.\n1. Parse edge list from file 2. Build the CSR graph representation 3. Leiden loop: - Run Leiden on current graph - Compact partition - Aggregate graph (merge current communities into super nodes) - Repeat until convergence 4. Generate flamegraph data \u0026 create SVG CSR Format Up to debate if this format was the right choice. It’s originally intended for read-heavy algorithms, and moving stuff around is quite expensive (and this algorithm moves stuff around a lot)\nEdit: I’ve since implemented an incremental modularity function which takes O(deg(v)) instead of O(E)\nAggregate and refine/merge match the Leiden structure but are for now written in a way which is not fully mathematically complete to the original Leiden implementation.\nMy own metric Found the Leiden algorithm\nalso flamegraphs really cool and useful\nImprovements In the spirit of premature optimization is the root of all evil: this is a very early implementation and I am sure many improvements could be done.\nSome of them are ….\nReally just a fun side project to play around with and visualize graph properties\n",
+  "wordCount" : "585",
+  "inLanguage": "en",
+  "image": "http://localhost:38721/images/papermod-cover.png","datePublished": "2025-11-28T00:00:00Z",
+  "dateModified": "2025-11-28T00:00:00Z",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "http://localhost:38721/leiden-flamegraph/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "brt.fyi",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "http://localhost:38721/favicon.ico"
+    }
+  }
+}
+</script>
+</head>
+<body id="top">
+    <header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="http://localhost:38721/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu">
+            <li>
+                <a href="http://localhost:38721/about/" title="About">
+                    <span>About</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:38721/tags/" title="Tags">
+                    <span>Tags</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    <div class="breadcrumbs"><a href="http://localhost:38721/">Home</a></div>
+    <h1 class="post-title entry-hint-parent">
+      leiden-flamegraph
+    </h1>
+    <div class="post-meta"><span title='2025-11-28 00:00:00 +0000 UTC'>November 28, 2025</span>&nbsp;·&nbsp;<span>3 min</span>
+
+</div>
+  </header> <div class="toc">
+    <details  open>
+        <summary accesskey="c" title="(Alt + C)">
+            <span class="details">Table of Contents</span>
+        </summary>
+
+        <div class="inner"><nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#flamegraph">Flamegraph</a></li>
+        <li><a href="#louvainleiden-algorithm">Louvain/Leiden Algorithm</a></li>
+        <li><a href="#metric-functions">Metric functions</a></li>
+        <li><a href="#how-the-implementation-works">How the implementation works</a></li>
+        <li><a href="#my-own-metric">My own metric</a></li>
+        <li><a href="#improvements">Improvements</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+        </div>
+    </details>
+</div>
+
+  <div class="post-content"><p>I am taking a course right now about algorithms which have a bad worst case runtime in theory, but run suprisingly well on many real world instances if they are structured properly. This can be observed well on different classes of graphs. Road networks for example have a very different structure than social networks, which usually contain many more hubs and somehwat follow the <a href="https://en.wikipedia.org/wiki/Six_degrees_of_separation">Six Degrees of Separation</a> principle. It&rsquo;s the general idea that such structures often follow the &ldquo;law&rdquo;, that any two nodes are always only six or fewer hops away from each other. There are some funny websites implementing this like <a href="https://www.sixdegreesofwikipedia.com/">www.sixdegreesofwikipedia.com</a> which applies it to linking between Wikipedia articles or the <a href="https://oracleofbacon.org/">Oracle of Bacon</a>, which visualizes the connections around Kevin Bacon (or any other actor). In the second case, the number of hops is called the &ldquo;Bacon number&rdquo;. Generally finding a connection with a large difference is very difficult, apparently Sofia Vergara has a Bacon number of infinity (= no connection).</p>
+<p>Hubs like those that can be found in social networks can speed up certain algorithms a lot. For example, Bi-Directional BFS is much faster than traditional when it can use such hubs as compared to graphs with a different structure.</p>
+<p>We were handed a dataset of different graphs and told to inspect them for different properties. There are many easy ways to do this, and many libraries already implementing tools to work with graphs on that level. When trying those out I had the idea to combine a certain algorithm, namely the <a href="https://en.wikipedia.org/wiki/Leiden_algorithm">Leiden Algorithm</a> with a tool for visualizing hierarchical data  that I like called <a href="https://www.brendangregg.com/flamegraphs.html">Flame Graphs</a>.</p>
+<h3 id="flamegraph">Flamegraph<a hidden class="anchor" aria-hidden="true" href="#flamegraph">#</a></h3>
+<p>This visualization was originally created by <a href="https://www.brendangregg.com/flamegraphs.html">Brendan Gregg</a> to visualize stack traces of profiled software (which is what I normally use it for). With it, it&rsquo;s easy to identify resource flow like frequent code-paths. It also looks very pretty:</p>
+<p><img alt="Image taken from https://github.com/brendangregg/FlameGraph" loading="lazy" src="/images/leiden-flamegraph/flamegraph-example.svg"></p>
+<h3 id="louvainleiden-algorithm">Louvain/Leiden Algorithm<a hidden class="anchor" aria-hidden="true" href="#louvainleiden-algorithm">#</a></h3>
+<p>Both Louvain and Leiden are algorithms used to detect communities (clusters) in large networks. Their goal is to partition the graph into groups of nodes that are more densely connected internally than externally, and then generate heirarchies from that. Both use some modularity measure and maximizes this between the groups (lots of edges inside, few edges between).</p>
+<p>Add image from wikipedia</p>
+<h3 id="metric-functions">Metric functions<a hidden class="anchor" aria-hidden="true" href="#metric-functions">#</a></h3>
+<h4 id="modularity">Modularity<a hidden class="anchor" aria-hidden="true" href="#modularity">#</a></h4>
+<h4 id="reichardt-bornholdt-potts-model-rb">Reichardt Bornholdt Potts Model (RB)<a hidden class="anchor" aria-hidden="true" href="#reichardt-bornholdt-potts-model-rb">#</a></h4>
+<h4 id="constant-potts-model-cpm">Constant Potts Model (CPM)<a hidden class="anchor" aria-hidden="true" href="#constant-potts-model-cpm">#</a></h4>
+<h3 id="how-the-implementation-works">How the implementation works<a hidden class="anchor" aria-hidden="true" href="#how-the-implementation-works">#</a></h3>
+<p>The main algorithm is pretty simple and takes inspiration from the pseudocode on the <a href="https://en.wikipedia.org/wiki/Leiden_algorithm">Leiden Algorithm Wikipedia page</a>.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">1. Parse edge list from file 
+</span></span><span class="line"><span class="cl">2. Build the CSR graph representation
+</span></span><span class="line"><span class="cl">3. Leiden loop:
+</span></span><span class="line"><span class="cl">    - Run Leiden on current graph
+</span></span><span class="line"><span class="cl">    - Compact partition
+</span></span><span class="line"><span class="cl">    - Aggregate graph <span class="o">(</span>merge current communities into super nodes<span class="o">)</span>
+</span></span><span class="line"><span class="cl">    - Repeat <span class="k">until</span> convergence
+</span></span><span class="line"><span class="cl">4. Generate flamegraph data <span class="p">&amp;</span> create SVG
+</span></span></code></pre></div><h5 id="csr-format">CSR Format<a hidden class="anchor" aria-hidden="true" href="#csr-format">#</a></h5>
+<p>Up to debate if this format was the right choice. It&rsquo;s originally intended for read-heavy algorithms, and moving stuff around is quite expensive (and this algorithm moves stuff around a lot)</p>
+<p>Edit: I&rsquo;ve since implemented an incremental modularity function which takes <code>O(deg(v))</code> instead of <code>O(E)</code></p>
+<p>Aggregate and refine/merge match the Leiden structure but are for now written in a way which is not fully mathematically complete to the original Leiden implementation.</p>
+<h3 id="my-own-metric">My own metric<a hidden class="anchor" aria-hidden="true" href="#my-own-metric">#</a></h3>
+<p>Found the <em>Leiden</em> algorithm</p>
+<p>also flamegraphs really cool and useful</p>
+<h3 id="improvements">Improvements<a hidden class="anchor" aria-hidden="true" href="#improvements">#</a></h3>
+<p>In the spirit of <em>premature optimization is the root of all evil</em>: this is a very early implementation and I am sure many improvements could be done.</p>
+<p>Some of them are &hellip;.</p>
+<p>Really just a fun side project to play around with and visualize graph properties</p>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+    </ul>
+
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>©Max Bretschneider <img src="/images/bookshelf2.png" style="width:100%; height:auto; display:block; margin-top:1em;"></span>  
+
+    <span>
+        <a href="https://github.com/adityatelange/hugo-PaperMod/graphs/contributors" rel="noopener noreferrer" target="_blank">PaperMod Contributors</a>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+<script>
+    document.querySelectorAll('pre > code').forEach((codeblock) => {
+        const container = codeblock.parentNode.parentNode;
+
+        const copybutton = document.createElement('button');
+        copybutton.classList.add('copy-code');
+        copybutton.innerHTML = 'copy';
+
+        function copyingDone() {
+            copybutton.innerHTML = 'copied!';
+            setTimeout(() => {
+                copybutton.innerHTML = 'copy';
+            }, 2000);
+        }
+
+        copybutton.addEventListener('click', (cb) => {
+            if ('clipboard' in navigator) {
+                navigator.clipboard.writeText(codeblock.textContent);
+                copyingDone();
+                return;
+            }
+
+            const range = document.createRange();
+            range.selectNodeContents(codeblock);
+            const selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            try {
+                document.execCommand('copy');
+                copyingDone();
+            } catch (e) { };
+            selection.removeRange(range);
+        });
+
+        if (container.classList.contains("highlight")) {
+            container.appendChild(copybutton);
+        } else if (container.parentNode.firstChild == container) {
+            
+        } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
+            
+            codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.appendChild(copybutton);
+        } else {
+            
+            codeblock.parentNode.appendChild(copybutton);
+        }
+    });
+</script>
+</body>
+
+</html>
