@@ -103,6 +103,8 @@ params:
     - name: email
       title: Contact me
       url: "maxbretschneider@protonmail.com"
+    - name: rss
+      url: "/index.xml"
 
   editPost:
     Text: "Suggest Changes" # edit text

@@ -2,23 +2,23 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Books on brt.fyi</title>
-    <link>http://localhost:37693/tags/books/</link>
+    <link>http://localhost:1313/tags/books/</link>
     <description>Recent content in Books on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:37693/images/papermod-cover.png</url>
-      <link>http://localhost:37693/images/papermod-cover.png</link>
+      <url>http://localhost:1313/images/papermod-cover.png</url>
+      <link>http://localhost:1313/images/papermod-cover.png</link>
     </image>
     <generator>Hugo -- 0.152.2</generator>
     <language>en</language>
     <copyright>©Max Bretschneider </copyright>
     <lastBuildDate>Thu, 13 Nov 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:37693/tags/books/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/books/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Favourites</title>
-      <link>http://localhost:37693/posts/favourites/</link>
+      <link>http://localhost:1313/posts/favourites/</link>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:37693/posts/favourites/</guid>
+      <guid>http://localhost:1313/posts/favourites/</guid>
       <description>A page to which I can refer to when being asked about my favourite {Book,Movie,Album} and my memory fails me again.</description>
     </item>
   </channel>
