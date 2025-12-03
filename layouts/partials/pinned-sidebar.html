@@ -1,0 +1,10 @@
+{{ $pinned := where .Site.RegularPages "Params.pinned" true }} {{ if $pinned }}
+<aside class="pinned-sidebar">
+    <h3>Pinned Posts</h3>
+    <ul>
+        {{ range $pinned }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{ end }}
+    </ul>
+</aside>
+{{ end }}

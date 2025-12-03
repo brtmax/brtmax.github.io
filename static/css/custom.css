@@ -1,0 +1,52 @@
+.pinned-sidebar-overlay {
+    position: fixed;
+    top: 120px;
+    right: 14.5rem;
+    width: 320px;
+    background: var(--entry);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+    font-size: 0.95rem;
+    transition:
+        transform 0.3s ease,
+        opacity 0.3s ease;
+}
+
+.pinned-sidebar-overlay h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    border-bottom: 1px solid var(--divider);
+    padding-bottom: 5px;
+}
+
+.pinned-sidebar-overlay ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.pinned-sidebar-overlay ul li {
+    margin-bottom: 10px;
+}
+
+.pinned-sidebar-overlay ul li a {
+    color: var(--content);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.pinned-sidebar-overlay ul li a:hover {
+    color: var(--link);
+    text-decoration: underline;
+}
+
+/* Responsive: hide sidebar on mobile */
+@media screen and (max-width: 1024px) {
+    .pinned-sidebar-overlay {
+        display: none;
+    }
+}

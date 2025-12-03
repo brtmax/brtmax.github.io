@@ -1,6 +1,7 @@
 ---
 date: '2025-08-30T11:54:29+02:00'
 draft: false 
+pinned: true
 tags: [Linux, Open Source]
 title: 'Open Source Summit Europe & Embedded Linux Conference'
 summary: "Summary of my time at the Embedded Linux Conference 2025"

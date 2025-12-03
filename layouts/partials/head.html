@@ -213,6 +213,37 @@
     });
   });
 </script>
+
+
+{{ if .Params.background }}
+<style>
+  body {
+    background: url('{{ .Params.background }}') center/cover fixed no-repeat;
+    position: relative;
+  }
+
+  /* Side-only fade */
+  body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+
+    /* Gradient: transparent center → darker edges */
+    background: linear-gradient(
+      to right,
+      rgba(0,0,0,0.9) 0%,    /* left fade */
+      rgba(0,0,0,0.6)   20%,   /* start clear center */
+      rgba(0,0,0,0.6)   80%,   /* end clear center */
+      rgba(0,0,0,0.9) 100%   /* right fade */
+    );
+  }
+</style>
+{{ end }}
 {{- /* Misc */}}
 {{- if hugo.IsProduction | or (eq site.Params.env "production") }}
 {{- partial "google_analytics.html" . }}

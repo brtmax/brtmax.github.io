@@ -2,9 +2,13 @@
 date: '2025-06-25T21:21:30+01:00'
 draft: false
 title: 'Books read in 2025'
+pinned: true
 summary: "Keeps track of the books read this year."
 ---
 
+- The Long Voyage Home - Christian Williams
+- A Knigh of the Seven Kingdoms - George R.R. Martin
+- The Road - Cormac McCarthy
 - Blood Meridian - Cormac McCarthy
 - The Wind-Up Bird Chronicles - Murakami
 - Musashi again
