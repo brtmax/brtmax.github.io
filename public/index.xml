@@ -22,13 +22,6 @@
       <description>A C++ implementation of the Leiden algorithm</description>
     </item>
     <item>
-      <title>ros2-coder-template</title>
-      <link>http://localhost:1313/ros2-coder-template/</link>
-      <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/ros2-coder-template/</guid>
-      <description>A Coder remote workspace template for robotics development in ROS2</description>
-    </item>
-    <item>
       <title>git-committi</title>
       <link>http://localhost:1313/posts/git-committi/</link>
       <pubDate>Thu, 20 Nov 2025 00:00:00 +0000</pubDate>
