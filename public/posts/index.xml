@@ -22,6 +22,13 @@
       <description>A C++ implementation of the Leiden algorithm</description>
     </item>
     <item>
+      <title>ros2-coder-template</title>
+      <link>http://localhost:1313/posts/ros2-coder-template/</link>
+      <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/ros2-coder-template/</guid>
+      <description>A Coder remote workspace template for robotics development in ROS2</description>
+    </item>
+    <item>
       <title>git-committi</title>
       <link>http://localhost:1313/posts/git-committi/</link>
       <pubDate>Thu, 20 Nov 2025 00:00:00 +0000</pubDate>
@@ -62,6 +69,13 @@
       <pubDate>Mon, 11 Aug 2025 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/posts/blog-recommendations/</guid>
       <description>RSS &amp;lt;3</description>
+    </item>
+    <item>
+      <title>Actual Spotify Release Radar</title>
+      <link>http://localhost:1313/posts/actual-release-radar/</link>
+      <pubDate>Mon, 28 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/actual-release-radar/</guid>
+      <description>Using Spotifys API to recreate real release radar functionality.</description>
     </item>
     <item>
       <title>Books read in 2025</title>

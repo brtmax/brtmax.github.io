@@ -16,9 +16,9 @@
     <atom:link href="http://localhost:1313/tags/ros2/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>ros2-coder-template</title>
-      <link>http://localhost:1313/ros2-coder-template/</link>
+      <link>http://localhost:1313/posts/ros2-coder-template/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/ros2-coder-template/</guid>
+      <guid>http://localhost:1313/posts/ros2-coder-template/</guid>
       <description>A Coder remote workspace template for robotics development in ROS2</description>
     </item>
   </channel>

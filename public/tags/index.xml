@@ -29,10 +29,38 @@
       <description></description>
     </item>
     <item>
+      <title>Cloud</title>
+      <link>http://localhost:1313/tags/cloud/</link>
+      <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/cloud/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Coder</title>
+      <link>http://localhost:1313/tags/coder/</link>
+      <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/coder/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Graphs</title>
       <link>http://localhost:1313/tags/graphs/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/tags/graphs/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Robotics</title>
+      <link>http://localhost:1313/tags/robotics/</link>
+      <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/robotics/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ros2</title>
+      <link>http://localhost:1313/tags/ros2/</link>
+      <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/ros2/</guid>
       <description></description>
     </item>
     <item>
@@ -75,6 +103,20 @@
       <link>http://localhost:1313/tags/open-source/</link>
       <pubDate>Sat, 30 Aug 2025 11:54:29 +0200</pubDate>
       <guid>http://localhost:1313/tags/open-source/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Python</title>
+      <link>http://localhost:1313/tags/python/</link>
+      <pubDate>Mon, 28 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/python/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Spotify</title>
+      <link>http://localhost:1313/tags/spotify/</link>
+      <pubDate>Mon, 28 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/spotify/</guid>
       <description></description>
     </item>
     <item>
