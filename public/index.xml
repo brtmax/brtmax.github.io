@@ -115,6 +115,13 @@ Hello! My name is Max Bretschneider, and I am a software engineer from Germany. 
 .&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Apples Dumb Phone</title>
+      <link>http://localhost:1313/posts/dumb-phone/</link>
+      <pubDate>Thu, 06 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/dumb-phone/</guid>
+      <description>Using an Apple Watch as a dumb phone, part 1.</description>
+    </item>
+    <item>
       <title>Anki Decks</title>
       <link>http://localhost:1313/anki/</link>
       <pubDate>Sun, 31 Aug 2025 12:45:39 +0200</pubDate>

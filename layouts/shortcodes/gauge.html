@@ -1,0 +1,13 @@
+<div id="{{ .Get "id" }}" class="gauge-container"></div>
+
+<script src="https://unpkg.com/svg-gauge/dist/gauge.min.js"></script>
+
+<script>
+  const gauge = Gauge(document.getElementById("{{ .Get "id" }}"), {
+    max: {{ .Get "max" | default 100 }},
+    value: {{ .Get "value" | default 0 }},
+    showValue: true
+  });
+
+  gauge.setValueAnimated({{ .Get "value" | default 0 }}, 1);
+</script>

@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="auto">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>Apples Dumb Phone | brt.fyi</title>
+<meta name="keywords" content="">
+<meta name="description" content="Using an Apple Watch as a dumb phone, part 1.">
+<meta name="author" content="">
+<link rel="canonical" href="http://localhost:1313/posts/dumb-phone/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.343cc480b9ffc8f04ccbe5e968ad674880cab773ec19905e93033065c1e7a804.css" integrity="sha256-NDzEgLn/yPBMy&#43;XpaK1nSIDKt3PsGZBekwMwZcHnqAQ=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:1313/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="http://localhost:1313/posts/dumb-phone/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+        @media (prefers-color-scheme: light) {
+            .list::-webkit-scrollbar-thumb {
+                border-color: var(--code-bg);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else if (localStorage.getItem("pref-theme") === "light") {
+       document.querySelector("html").dataset.theme = 'light';
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script><link rel="stylesheet" href="/css/custom.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    renderMathInElement(document.body, {
+      
+      delimiters: [
+        {left: "$$", right: "$$", display: true},   
+        {left: "\\[", right: "\\]", display: true}, 
+        {left: "$", right: "$", display: false},    
+        {left: "\\(", right: "\\)", display: false} 
+      ],
+      throwOnError: false
+    });
+  });
+</script>
+
+
+<meta property="og:url" content="http://localhost:1313/posts/dumb-phone/">
+  <meta property="og:site_name" content="brt.fyi">
+  <meta property="og:title" content="Apples Dumb Phone">
+  <meta property="og:description" content="Using an Apple Watch as a dumb phone, part 1.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2025-11-06T00:00:00+00:00">
+    <meta property="article:modified_time" content="2025-11-06T00:00:00+00:00">
+      <meta property="og:image" content="http://localhost:1313/images/papermod-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="http://localhost:1313/images/papermod-cover.png">
+<meta name="twitter:title" content="Apples Dumb Phone">
+<meta name="twitter:description" content="Using an Apple Watch as a dumb phone, part 1.">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Posts",
+      "item": "http://localhost:1313/posts/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "Apples Dumb Phone",
+      "item": "http://localhost:1313/posts/dumb-phone/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Apples Dumb Phone",
+  "name": "Apples Dumb Phone",
+  "description": "Using an Apple Watch as a dumb phone, part 1.",
+  "keywords": [
+    
+  ],
+  "articleBody": "I’ve been toying around with the idea of using an Apple Watch as a dumb phone for a while. The main thing that kept me back is that until recently, there existed no WhatsApp version for watchOS. In December it has finally been released, so hopefully now I can get it to work and tick this off of my list.\nFor those that just want a quick: \"Does it work in 2026 yet?\" without me rambling on. Small sample size and trial period yet, I’d consider \u003e65 to be usable. State of the Device Factor Value Weight Weights must sum to 1, value /100 The Why’s … why? It’s a fun project. Besides that, I am not really a big phone user, and haven’t been on social media for years now. At this point, the phone just seems impractical. On the occasion that I do open stuff like Reddit or more recently, Vinted, it takes up way too much time. If I can get by with one less thing in my pocket to care about, I’d be very happy about it.\nI also don’t write anything on my phone. To answer messages, most of the time, I either just use the pre-generated answers {“OK”, “On my way!”, “Thanks”} or dictate it. I just really can’t stand typing on my phone, if it’s anything larger than one sentence I usually just switch to my laptop.\nWhy an Apple Watch? In general but also coming from a Linux background, there are many points to be made against Apple overall. But as a non-power user with minimal requirements when it comes to phones I have to say I don’t care about configuring my phone and enjoy the “just works” part of the Apple Ecosystem. The products are very robust up to a point where I also just don’t care if I drop them with or without a case. Of course it’s not that simple but I also think they are the best of the bunch when it comes to data protection and product support. They also have come down significantly in price over the years. While I wouldn’t use MacOS, I’ve been overall very happy with Apple Hardware. I do love my Thinkpad but a Silicon MacBook with Asahi Linux is definitly tempting. And on that note, besides my Thinkpad I believe Apple’s Airpods are probably the best bang-for-buck product I’ve ever used, and I want to continue using them.\nBut that’s not to say that this could not be done with other products. I am sure at this point there are many other manufacturers that have something that could work just as well. I’ve looked into them, but at the end of the day I really just want to make what I have laying around work. Also, de-googlyfying is too much of a headache as well.\nAlso at least objectively to me it seems that Apple’s Software Quality Crisis has not yet affected watchOS much. I guess there’s just overall less points to screw up.\nWhy not use the better [insert Apple Watch Model X]? The overall goal of this is to consume less, not more. I have an old-ish Apple Watch series 7 laying around that I mostly use for sports. I bought it 2nd hand and “broken” for 80 Euros I think, fixed it up and it has worked fine ever since. Even has pretty good battery health still (83%). Luckily, it has 4G LTE as well so it’s the perfect thing to test it on. It does have a relatively old chip (S5 vs. S10 on the newest ones) though, and I’m not sure how the five year old battery will actually hold up under bluetooth and network usage. If there comes a point during this evaluation where I find that it’s insufficient, I’d probably get a refurbished AW 9/10.\nSame argument goes for other “dumb phones”. There’s dumb phones, and there are dumb phones which kind of seem like another excuse to spend more money. Filtering by top on r/dumbphones just proves this point really. There’s nothing gained if I replace my smartphone with a slightly dumber phone, a Kindle, a PSP, and a DSLR camera.\nWhy not just wear it on the wrist? Good question.\nI’ll have to see about that. I don’t want it on the wrist because I wear other wristwatches and I don’t like my wrist vibrating every time I get an e-mail. It’s nice to be able to put the device into the bag and forget about it for a while. I also always loved the form factor of older, smaller phones. Maybe that’s just me getting older though.\nRequirements \u0026 Constraints The basics need to be covered. Hardware needs to be robust enough, reception and phone quality needs to be well (especially in the case/enclosure), and the battery should hold through at least one day even with frequent network \u0026 bluetooth usage. I thought memory would be a bigger issue (it only has 32/64GB), until I noticed that my iPhone currently has just as much. A nice to have would be quick “mounting” in and out of the case.\nIt should also work seamlessly with airpods.\nI don’t have many apps that I rely on, but those that I do should work very well. I’ve tracked and analyzed the apps that I open most on my phone, and this is the list of apps I need. For any missing functionality, I’d also like to try out to just create an app for that specific purpose via Testflight. Doesn’t have to be fancy.\nAudible I’ve tried this out in the past (~2 years ago) and the Audible watchOS app was terrible. It kept going out of sync or got stuck on audiobook downloads. If it hasn’t improved, I’d consider switching to some other app and converting the .aax files. I spend enough time listening to audiobooks that some sort of own archiving/playback mechanism is warranted.\nSpotify Same as above, but has worked for me in the past.\nWhatsApp \u0026 Matrix This one is new. Needs to be able to preview images, reply to messages in same way as done on iMessage (answer suggestions). There are some matrix clients out there, so I’ll just try to test them all out.\nMail \u0026 Calendar Mainly just need to read them and for emergencies it should also have the option to reply. Then also the functionality to add appointments to the calendar.\nNextcloud, HomeAssistant Most of the home assistant stuff works well with the installed AppleHome module. Nextcloud is another thing, I’m not sure how much this will tip the scale. Recently I’ve mostly been accessing it from non-phone devices, so theoretically it shouldn’t be an issue.\nMaps, DHL, Bahn General utility apps and navigation. Should be able to look up train connections (or disconnections @DB?), find nearest _store, and generate QR codes to send/receive packages for DHL.\nEvaluation I It will probably take some time, to test it out as a main device over the coming weeks, so this will be part one in the “series”. I’ll make the overall post a two-parter, this one covers a short term look, and the next one will cover a long term review. It also won’t cover anything minimalism\nSoftware This is only the initial review after almost one week. Most of the apps I’ve listed work suprisingly well. I was hesitant, since the chip of the S7 Apple watch has started to age significantly. On that point though, once you no longer have the opportunity to access certain apps, the actual usage drops a lot, which helps with battery. Calls, mails and calendar were no problem (nor have they been a problem before). Audible and Spotify still take some getting used to. Spotify usually requires a lot of space since I download all the playlists, so I had to slim down in that regard. Besides that, playback has made no issues so far, although it does sometimes take a little longer to switch between songs than it does on the phone. Audible still feels like a hit and miss to me. I don’t think this has much to do with the older chip, the app is just bad. Once(if) an audiobook has been downloaded however, it works better than I remembered from the time before.\nWhatsApp also worked well for the most part. Actually extremely well, I am suprised by the performance. I guess my replies are more structured if they are short, in other cases dictation has worked well enough to not cause major headaches. The OG microphone on the watch isn’t sufficient though, so without AirPods this might be different. Same goes for calls.\nOne thing I do notice is the battery on days where I try to use the Apple watch as phone and then use it during my workouts in the evening. Battery usually just does not hold up well enough. After a full day (08:00 - 20:00) a two hour workout empties the battery, although I am suprised it even lasts that long.\nThis first week had me combining the phone sometimes too, and adapting things like battery profile, usage profile and other stuff on the watch. The long term review will probably bring some more issue and a more honest review as a daily driver.\nHardware First hurdle was to figure out which form factor was best. To start, I used the dimensions of the first phone I had, a Motorola C139. The idea was to leave some room underneath where the keyboard would be, so that there would be a secret compartment where the wristband could go.\nI sketched an initial prototype and printed it on my Prusa MK4s.\nPrinting in draft mode gave some good results, and I’ve used this prototype for a couple of days now. Even though the watch itself is light, the main issue right now is the weight distribution. It just feels like it wants to tip over. It was also a little to chonky. I tried to model the next iteration on an iPod Nano, although now there’s no space for the secret compartment anymore. I like the “rugged” look so I added some screws to hold it together.\n",
+  "wordCount" : "1705",
+  "inLanguage": "en",
+  "image": "http://localhost:1313/images/papermod-cover.png","datePublished": "2025-11-06T00:00:00Z",
+  "dateModified": "2025-11-06T00:00:00Z",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "http://localhost:1313/posts/dumb-phone/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "brt.fyi",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "http://localhost:1313/favicon.ico"
+    }
+  }
+}
+</script>
+</head>
+<body id="top">
+    <header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="http://localhost:1313/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu">
+            <li>
+                <a href="http://localhost:1313/about/" title="About">
+                    <span>About</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/tags/" title="Tags">
+                    <span>Tags</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    <div class="breadcrumbs"><a href="http://localhost:1313/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:1313/posts/">Posts</a></div>
+    <h1 class="post-title entry-hint-parent">
+      Apples Dumb Phone
+    </h1>
+    <div class="post-meta"><span title='2025-11-06 00:00:00 +0000 UTC'>November 6, 2025</span>&nbsp;·&nbsp;<span>9 min</span>
+
+</div>
+  </header> <div class="toc">
+    <details  open>
+        <summary accesskey="c" title="(Alt + C)">
+            <span class="details">Table of Contents</span>
+        </summary>
+
+        <div class="inner"><nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#the-whys">The Why&rsquo;s</a></li>
+        <li><a href="#requirements--constraints">Requirements &amp; Constraints</a></li>
+        <li><a href="#evaluation-i">Evaluation I</a></li>
+        <li><a href="#other-improvements">Other improvements</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+        </div>
+    </details>
+</div>
+
+  <div class="post-content"><p>I&rsquo;ve been toying around with the idea of using an Apple Watch as a dumb phone for a while. The main thing that kept me back is that until recently, there existed no WhatsApp version for watchOS. In December it has finally been <a href="https://faq.whatsapp.com/864470801642897">released</a>, so hopefully now I can get it to work and tick this off of my list.</p>
+<details> 
+<summary>For those that just want a quick: "Does it work in 2026 yet?" without me rambling on. </summary>
+<p>Small sample size and trial period yet, I&rsquo;d consider &gt;65 to be usable.
+
+
+
+
+<style>
+.wg-container {
+  margin: 1.5rem 0;
+}
+
+.wg-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: .5rem;
+  color: var(--primary);
+}
+
+.wg-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.wg-table th {
+  text-align: left;
+  padding: .6rem;
+  background: var(--tertiary-bg);
+  border-bottom: 1px solid var(--border);
+  font-weight: 600;
+}
+
+.wg-table td {
+  padding: .6rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.wg-table input[type="number"] {
+  width: 70px;
+  padding: .3rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--entry-bg);
+  color: var(--primary);
+}
+
+.wg-gauge {
+  width: 140px;
+  height: 140px;
+  margin: auto;
+}
+</style>
+
+<div class="wg-container">
+  <div class="wg-title">State of the Device</div>
+
+  <div id="scoreGauge" class="wg-gauge gauge-container"></div>
+
+  <table class="wg-table">
+    <thead>
+      <tr>
+        <th>Factor</th>
+        <th>Value</th>
+        <th>Weight</th>
+      </tr>
+    </thead>
+    <tbody id="scoreGauge-rows"></tbody>
+  </table>
+  <small>Weights must sum to 1, value /100</small>
+</div>
+
+<script src="https://unpkg.com/svg-gauge/dist/gauge.min.js"></script>
+<script>
+(function() {
+  const id = "scoreGauge";
+  const factors = JSON.parse(`\n[\n  \u007b \u0022label\u0022: \u0022Battery\u0022, \u0022value\u0022: 50, \u0022weight\u0022: 0.3 \u007d,\n  \u007b \u0022label\u0022: \u0022Listening Apps\u0022,   \u0022value\u0022: 40, \u0022weight\u0022: 0.2 \u007d,\n  \u007b \u0022label\u0022: \u0022Texting \u0026 Communication\u0022,    \u0022value\u0022: 85, \u0022weight\u0022: 0.2 \u007d,\n  \u007b \u0022label\u0022: \u0022Display\u0022,    \u0022value\u0022: 90, \u0022weight\u0022: 0.1 \u007d,\n  \u007b \u0022label\u0022: \u0022Portability\u0022,    \u0022value\u0022: 90, \u0022weight\u0022: 0.2 \u007d\n]\n`);
+
+  const tbody = document.getElementById(id + "-rows");
+
+  
+  factors.forEach((row, i) => {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `
+      <td>${row.label}</td>
+      <td>${row.value}</td>
+      <td><input type="number" min="0" max="1" step="0.01" id="${id}-w-${i}" value="${row.weight}"></td>
+    `;
+    tbody.appendChild(tr);
+  });
+
+  
+  const gauge = Gauge(document.getElementById(id), {
+    max: 100,
+    value: 0,
+    label: v => Math.round(v) + "/100"
+  });
+
+  function recalc() {
+    let totalWeight = 0;
+    let totalScore = 0;
+
+    factors.forEach((row, i) => {
+      const weight = Number(document.getElementById(`${id}-w-${i}`).value);
+      totalWeight += weight;
+      totalScore += row.value * weight;
+    });
+
+    
+    if(totalWeight > 0) totalScore = totalScore / totalWeight;
+
+    
+    totalScore = Math.min(100, Math.max(0, totalScore));
+
+    gauge.setValueAnimated(totalScore, 0.6);
+  }
+
+  
+  document.querySelectorAll(`#${id}-rows input`).forEach(input =>
+    input.addEventListener("input", recalc)
+  );
+
+  recalc(); 
+})();
+</script>
+</p>
+</details>
+<h3 id="the-whys">The Why&rsquo;s<a hidden class="anchor" aria-hidden="true" href="#the-whys">#</a></h3>
+<h4 id="-why">&hellip; why?<a hidden class="anchor" aria-hidden="true" href="#-why">#</a></h4>
+<p>It&rsquo;s a fun project. Besides that, I am not really a <em>big</em> phone user, and haven&rsquo;t been on social media for years now. At this point, the phone just seems impractical. On the occasion that I do open stuff like Reddit or more recently, <em>Vinted</em>, it takes up way too much time. If I can get by with one less thing in my pocket to care about, I&rsquo;d be very happy about it.</p>
+<img src="/images/dumb-phone/cat.jpg" alt="Motorola C139." width="150" style="float: right; margin: 0 0 1em 1em; border-radius: 8px;">
+<p>I also don&rsquo;t <em>write</em> anything on my phone. To answer messages, most of the time, I either just use the pre-generated answers {&ldquo;OK&rdquo;, &ldquo;On my way!&rdquo;, &ldquo;Thanks&rdquo;} or dictate it. I just really can&rsquo;t stand typing on my phone, if it&rsquo;s anything larger than one sentence I usually just switch to my laptop.</p>
+<br>
+<br>
+<h4 id="why-an-apple-watch">Why an Apple Watch?<a hidden class="anchor" aria-hidden="true" href="#why-an-apple-watch">#</a></h4>
+<p>In general but also coming from a Linux background, there are many points to be made against Apple overall. But as a non-power user with minimal requirements when it comes to phones I have to say I don&rsquo;t care about configuring my phone and enjoy the &ldquo;just works&rdquo; part of the Apple Ecosystem. The products are very robust up to a point where I also just don&rsquo;t care if I drop them with or without a case. Of course it&rsquo;s not that simple but I also think they are the best of the bunch when it comes to data protection and product support. They also have come down significantly in price over the years. While I wouldn&rsquo;t use MacOS, I&rsquo;ve been overall very happy with Apple Hardware. I do love my Thinkpad but a Silicon MacBook with <a href="https://asahilinux.org/">Asahi Linux</a> is definitly tempting. And on that note, besides my Thinkpad I believe Apple&rsquo;s Airpods are probably the best bang-for-buck product I&rsquo;ve ever used, and I want to continue using them.</p>
+<p>But that&rsquo;s not to say that this could not be done with other products. I am sure at this point there are many other manufacturers that have something that could work just as well. I&rsquo;ve looked into them, but at the end of the day I really just want to make what I have laying around work. Also, de-googlyfying is too much of a headache as well.</p>
+<p>Also at least objectively to me it seems that <a href="https://news.ycombinator.com/item?id=43243075">Apple&rsquo;s Software Quality Crisis</a> has not yet affected watchOS much. I guess there&rsquo;s just overall less points to screw up.</p>
+<br>
+<h4 id="why-not-use-the-better-insert-apple-watch-model-x">Why not use the better [insert Apple Watch Model X]?<a hidden class="anchor" aria-hidden="true" href="#why-not-use-the-better-insert-apple-watch-model-x">#</a></h4>
+<p>The overall goal of this is to consume <em>less</em>, not <em>more</em>. I have an old-ish Apple Watch series 7 laying around that I mostly use for sports. I bought it 2nd hand and &ldquo;broken&rdquo; for 80 Euros I think, fixed it up and it has worked fine ever since. Even has pretty good battery health still (83%). Luckily, it has 4G LTE as well so it&rsquo;s the perfect thing to test it on. It does have a relatively old chip (S5 vs. S10 on the newest ones) though, and I&rsquo;m not sure how the five year old battery will actually hold up under bluetooth and network usage. If there comes a point during this evaluation where I find that it&rsquo;s insufficient, I&rsquo;d probably get a refurbished AW 9/10.</p>
+<p>Same argument goes for other &ldquo;dumb phones&rdquo;. There&rsquo;s dumb phones, and there are <em>dumb phones</em> which kind of seem like another excuse to spend more money. Filtering by top on <a href="https://www.reddit.com/r/dumbphones/top/?t=all">r/dumbphones</a> just proves this point really. There&rsquo;s nothing gained if I replace my smartphone with a slightly dumber phone, a Kindle, a PSP, and a DSLR camera.</p>
+<br>
+<h4 id="why-not-just-wear-it-on-the-wrist">Why not just wear it on the wrist?<a hidden class="anchor" aria-hidden="true" href="#why-not-just-wear-it-on-the-wrist">#</a></h4>
+<p>Good question.</p>
+<p>I&rsquo;ll have to see about that. I don&rsquo;t want it on the wrist because I wear other wristwatches and I don&rsquo;t like my wrist vibrating every time I get an e-mail. It&rsquo;s nice to be able to put the device into the bag and forget about it for a while. I also always loved the form factor of older, smaller phones. Maybe that&rsquo;s just me getting older though.</p>
+<br>
+<br>
+<h3 id="requirements--constraints">Requirements &amp; Constraints<a hidden class="anchor" aria-hidden="true" href="#requirements--constraints">#</a></h3>
+<p>The basics need to be covered. Hardware needs to be robust enough, reception and phone quality needs to be well (especially in the case/enclosure), and the battery should hold through at least one day even with frequent network &amp; bluetooth usage. I thought memory would be a bigger issue (it only has 32/64GB), until I noticed that my iPhone currently has just as much. A nice to have would be quick &ldquo;mounting&rdquo; in and out of the case.</p>
+<p>It should also work seamlessly with airpods.</p>
+<p>I don&rsquo;t have many apps that I rely on, but those that I do should work very well. I&rsquo;ve tracked and analyzed the apps that I open most on my phone, and this is the list of apps I need. For any missing functionality, I&rsquo;d also like to try out to just create an app for <em>that</em> specific purpose via Testflight. Doesn&rsquo;t have to be fancy.</p>
+<h4 id="audible">Audible<a hidden class="anchor" aria-hidden="true" href="#audible">#</a></h4>
+<p>I&rsquo;ve tried this out in the past (~2 years ago) and the Audible watchOS app was terrible. It kept going out of sync or got stuck on audiobook downloads. If it hasn&rsquo;t improved, I&rsquo;d consider switching to some other app and converting the .aax files. I spend enough time listening to audiobooks that some sort of own archiving/playback mechanism is warranted.</p>
+<h4 id="spotify">Spotify<a hidden class="anchor" aria-hidden="true" href="#spotify">#</a></h4>
+<p>Same as above, but has worked for me in the past.</p>
+<h4 id="whatsapp--matrix">WhatsApp &amp; Matrix<a hidden class="anchor" aria-hidden="true" href="#whatsapp--matrix">#</a></h4>
+<p>This one is new. Needs to be able to preview images, reply to messages in same way as done on iMessage (answer suggestions). There are some matrix clients out there, so I&rsquo;ll just try to test them all out.</p>
+<h4 id="mail--calendar">Mail &amp; Calendar<a hidden class="anchor" aria-hidden="true" href="#mail--calendar">#</a></h4>
+<p>Mainly just need to read them and for emergencies it should also have the option to reply. Then also the functionality to add appointments to the calendar.</p>
+<h4 id="nextcloud-homeassistant">Nextcloud, HomeAssistant<a hidden class="anchor" aria-hidden="true" href="#nextcloud-homeassistant">#</a></h4>
+<p>Most of the home assistant stuff works well with the installed AppleHome module. Nextcloud is another thing, I&rsquo;m not sure how much this will tip the scale. Recently I&rsquo;ve mostly been accessing it from non-phone devices, so theoretically it shouldn&rsquo;t be an issue.</p>
+<h4 id="maps-dhl-bahn">Maps, DHL, Bahn<a hidden class="anchor" aria-hidden="true" href="#maps-dhl-bahn">#</a></h4>
+<p>General utility apps and navigation. Should be able to look up train connections (or <a href="https://verspaetung.net/">disconnections</a> @DB?), find nearest _store, and generate QR codes to send/receive packages for DHL.</p>
+<br>
+<br>
+<h3 id="evaluation-i">Evaluation I<a hidden class="anchor" aria-hidden="true" href="#evaluation-i">#</a></h3>
+<p>It will probably take some time, to test it out as a main device over the coming weeks, so this will be part one in the &ldquo;series&rdquo;. I&rsquo;ll make the overall post a two-parter, this one covers a short term look, and the next one will cover a long term review. It also won&rsquo;t cover anything minimalism</p>
+<h4 id="software">Software<a hidden class="anchor" aria-hidden="true" href="#software">#</a></h4>
+<p>This is only the initial review after almost one week. Most of the apps I&rsquo;ve listed work suprisingly well. I was hesitant, since the chip of the S7 Apple watch has started to age significantly. On that point though, once you no longer have the opportunity to access certain apps, the actual usage drops a lot, which helps with battery. Calls, mails and calendar were no problem (nor have they been a problem before). Audible and Spotify still take some getting used to. Spotify usually requires a lot of space since I download all the playlists, so I had to slim down in that regard. Besides that, playback has made no issues so far, although it does sometimes take a little longer to switch between songs than it does on the phone. Audible still feels like a hit and miss to me. I don&rsquo;t think this has much to do with the older chip, the app is just bad. Once(if) an audiobook has been downloaded however, it works better than I remembered from the time before.</p>
+<p>WhatsApp also worked well for the most part. Actually extremely well, I am suprised by the performance. I guess my replies are more structured if they are short, in other cases dictation has worked well enough to not cause major headaches. The OG microphone on the watch isn&rsquo;t sufficient though, so without AirPods this might be different. Same goes for calls.</p>
+<p>One thing I do notice is the battery on days where I try to use the Apple watch as phone and then use it during my workouts in the evening. Battery usually just does not hold up well enough. After a full day (08:00 - 20:00) a two hour workout empties the battery, although I am suprised it even lasts that long.</p>
+<p>This first week had me combining the phone sometimes too, and adapting things like battery profile, usage profile and other stuff on the watch. The long term review will probably bring some more issue and a more honest review as a daily driver.</p>
+<h4 id="hardware">Hardware<a hidden class="anchor" aria-hidden="true" href="#hardware">#</a></h4>
+<img src="/images/dumb-phone/Motorola_C139.jpg" alt="Motorola C139." width="200" style="float: right; margin: 0 0 1em 1em; border-radius: 8px;">
+<p>First hurdle was to figure out which form factor was best. To start, I used the dimensions of the first phone I had, a <a href="https://en.wikipedia.org/wiki/Motorola_C139">Motorola C139</a>. The idea was to leave some room underneath where the keyboard would be, so that there would be a secret compartment where the wristband could go.</p>
+<p>I sketched an initial prototype and printed it on my Prusa MK4s.</p>
+<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+<p><model-viewer src="/images/dumb-phone/dumb-phone-v1.glb"
+alt="3D model"
+auto-rotate
+camera-controls
+style="width: 600px; height: 400px;">
+</model-viewer></p>
+<p>Printing in draft mode gave some good results, and I&rsquo;ve used this prototype for a couple of days now. Even though the watch itself is light, the main issue right now is the weight distribution. It just feels like it wants to tip over. It was also a little to chonky. I tried to model the next iteration on an iPod Nano, although now there&rsquo;s no space for the secret compartment anymore. I like the &ldquo;rugged&rdquo; look so I added some screws to hold it together.</p>
+<div style="display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap;">
+  <figure style="text-align: center;">
+    <img src="/images/dumb-phone/ipod_nano.jpg"Ego vehicle view" width="350">
+    <figcaption>iPod Nano 4th gen</figcaption>
+  </figure>
+ </div>
+<p><model-viewer src="/images/dumb-phone/dumb-phone-v2.glb"
+alt="3D model"
+auto-rotate
+camera-controls
+style="width: 600px; height: 400px;">
+</model-viewer></p>
+<p>I liked this form factor a lot better, the weight distribution was less noticable, although the screws were probably a bit overkill. While I think they do look cool, they add some additional complications in terms of usability (having to unscrew to put the watch on the wrist, getting the caps caught on seams etc.), and if the watch vibrates and some screw has come undone, it rattles noticeably.</p>
+<figure style="display: flex; gap: 1em; margin-bottom: 1em;">
+  <img src="/images/dumb-phone/print1.jpeg" 
+       style="width: 300px; border-radius: 8px;">
+  <img src="/images/dumb-phone/print2.jpeg" 
+       style="width: 300px; border-radius: 8px;">
+</figure>
+<p>Ultimately, I would like to have some sort of metal case since PLA is probably too light to fix it alltogether. I&rsquo;ve talked about this with some people, and got suggested that you can now get <strong>fully CNC&rsquo;d aluminium</strong> cases that resemble an iPod Nano, and it even has a working flywheel on the front. I like shiny things and it sounded promising so I&rsquo;ve ordered one to test out. There&rsquo;s enough demand about this right now that I might review it separately once I&rsquo;ve had a couple of weeks to test it.</p>
+<p>I&rsquo;m hesitant to link to the shop&rsquo;s on Aliexpress until I&rsquo;ve done a review but you can find it easily enough on Google. Of course, I&rsquo;ll keep testing out different ideas as CAD designs myself. Its easy enough to print them and adapt them on the go depending on the needs, although there are astonishingly few models on Thingyverse. The current designs are a work in progress, but I&rsquo;ll upload them after some rounds of improvement.</p>
+<br>
+<br>
+<h3 id="other-improvements">Other improvements<a hidden class="anchor" aria-hidden="true" href="#other-improvements">#</a></h3>
+<p>Some accessibility features make it easier, as well as setting up gestures and different profiles
+depending on if you are wearing it on the wrist or in the enclosure. I&rsquo;ll summarize them in the future once I&rsquo;ve narrowed them down a bit more.</p>
+<p>Keyboard shortcuts pre-saved, like with special whatsapp answers, are also a great help. Of course this also applies to phones in general as well. For example, my name, and therefore my E-Mail address, is quite long. So I&rsquo;ve set &ldquo;@@&rdquo; to auto-replace with my mail address when typing.</p>
+<p><img src="/images/dumb-phone/dog.jpeg"
+alt="Doggo."
+width="200"
+style="display: block; margin: 1em auto; border-radius: 8px;"></p>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+    </ul>
+<nav class="paginav">
+  <a class="prev" href="http://localhost:1313/posts/favourites/">
+    <span class="title">« Prev</span>
+    <br>
+    <span>Favourites</span>
+  </a>
+  <a class="next" href="http://localhost:1313/posts/anki/">
+    <span class="title">Next »</span>
+    <br>
+    <span>Anki Decks</span>
+  </a>
+</nav>
+
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>©Max Bretschneider <img src="/images/bookshelf2.png" style="width:100%; height:auto; display:block; margin-top:1em;"></span>  
+
+    <span>
+        <a href="https://github.com/adityatelange/hugo-PaperMod/graphs/contributors" rel="noopener noreferrer" target="_blank">PaperMod Contributors</a>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+<script>
+    document.querySelectorAll('pre > code').forEach((codeblock) => {
+        const container = codeblock.parentNode.parentNode;
+
+        const copybutton = document.createElement('button');
+        copybutton.classList.add('copy-code');
+        copybutton.innerHTML = 'copy';
+
+        function copyingDone() {
+            copybutton.innerHTML = 'copied!';
+            setTimeout(() => {
+                copybutton.innerHTML = 'copy';
+            }, 2000);
+        }
+
+        copybutton.addEventListener('click', (cb) => {
+            if ('clipboard' in navigator) {
+                navigator.clipboard.writeText(codeblock.textContent);
+                copyingDone();
+                return;
+            }
+
+            const range = document.createRange();
+            range.selectNodeContents(codeblock);
+            const selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            try {
+                document.execCommand('copy');
+                copyingDone();
+            } catch (e) { };
+            selection.removeRange(range);
+        });
+
+        if (container.classList.contains("highlight")) {
+            container.appendChild(copybutton);
+        } else if (container.parentNode.firstChild == container) {
+            
+        } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
+            
+            codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.appendChild(copybutton);
+        } else {
+            
+            codeblock.parentNode.appendChild(copybutton);
+        }
+    });
+</script>
+</body>
+
+</html>
