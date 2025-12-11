@@ -118,6 +118,8 @@ $paginator := .Paginate $pages }}
         {{- end }}
     </main>
 
+    {{ partial "sidebar-left.html" . }}
+
     {{/* Pinned Sidebar Overlay */}} {{ $pinned := where .Site.RegularPages
     "Params.pinned" true }} {{ if $pinned }}
     <aside class="pinned-sidebar-overlay">
