@@ -17,6 +17,7 @@
 main[style] {
     flex-grow: 1;
     min-width: 0;
+    font-family: "Crimson Text", serif !important;
 }
 
 .pinned-sidebar-overlay h3 {
@@ -60,6 +61,7 @@ main[style] {
     transform: none !important;
     opacity: 1 !important;
     transition: none !important;
+    font-family: "Crimson Text", serif !important;
 }
 
 .layout-2col {
@@ -84,9 +86,26 @@ main[style] {
 }
 
 .pinned-sidebar-overlay h3 {
-    font-size: 1rem; /* slightly smaller headings */
+    font-size: 1.2rem; /* slightly smaller headings */
 }
 
 .pinned-sidebar-overlay ul li {
     font-size: 0.85rem; /* adjust list items */
+}
+
+.logo a {
+    font-size: 24px;
+    font-weight: 700;
+    font-family: "Crimson Text", serif !important;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: calc(var(--nav-width) + var(--gap) * 2);
+    margin-inline-start: auto;
+    margin-inline-end: auto;
+    line-height: var(--header-height);
+    font-family: "Crimson Text", serif !important;
 }

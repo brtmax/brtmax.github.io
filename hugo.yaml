@@ -37,12 +37,15 @@ languages:
           weight: 5
         # custom params for each language should be under [langcode].parms - hugo v0.120.0
     outputs:
+      - HTML
+      - RSS
+      - JSON
 
 params:
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
   # author: ["Me", "You"] # multiple authors
 
-  defaultTheme: auto
+  defaultTheme: light
   disableShare: true
   # disableThemeToggle: true
   ShowShareButtons: false
@@ -124,6 +127,7 @@ params:
     disableHLJS: true
     customCSS:
       - css/snow.css
+      - css/main.css
   #     favicon: "<link / abs url>"
   #     favicon16x16: "<link / abs url>"
   #     favicon32x32: "<link / abs url>"
