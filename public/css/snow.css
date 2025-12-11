@@ -1,0 +1,32 @@
+#snow-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+}
+
+
+.snowflake {
+    position: absolute;
+    display: inline-block;
+    top: -2rem;
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 0.8rem;
+    animation-name: fall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(-2rem) rotate(0deg); }
+    100% { transform: translateY(110vh) rotate(360deg); }
+}
+
+html, body {
+    height: 100%;
+    overflow-x: hidden;
+}
