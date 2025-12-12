@@ -116,7 +116,7 @@ main[style] {
     position: fixed;
     top: 120px;
     width: 120px;
-    left: 175px;
+    left: calc((100vw - var(--main-width)) / 2 - 150px);
     pointer-events: auto;  /* allow clicks */
     background: var(--entry);
     padding: 2px;
