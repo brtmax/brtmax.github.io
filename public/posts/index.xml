@@ -2,107 +2,100 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Posts on brt.fyi</title>
-    <link>http://localhost:1313/posts/</link>
+    <link>https://brt.fyi/posts/</link>
     <description>Recent content in Posts on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:1313/images/papermod-cover.png</url>
-      <link>http://localhost:1313/images/papermod-cover.png</link>
+      <url>https://brt.fyi/images/papermod-cover.png</url>
+      <link>https://brt.fyi/images/papermod-cover.png</link>
     </image>
     <generator>Hugo -- 0.152.2</generator>
     <language>en</language>
     <copyright>©Max Bretschneider </copyright>
     <lastBuildDate>Fri, 28 Nov 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://brt.fyi/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>leiden-flamegraph</title>
-      <link>http://localhost:1313/posts/leiden-flamegraph/</link>
+      <link>https://brt.fyi/posts/leiden-flamegraph/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/leiden-flamegraph/</guid>
+      <guid>https://brt.fyi/posts/leiden-flamegraph/</guid>
       <description>A C++ implementation of the Leiden algorithm</description>
     </item>
     <item>
       <title>ros2-coder-template</title>
-      <link>http://localhost:1313/posts/ros2-coder-template/</link>
+      <link>https://brt.fyi/posts/ros2-coder-template/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/ros2-coder-template/</guid>
+      <guid>https://brt.fyi/posts/ros2-coder-template/</guid>
       <description>A Coder remote workspace template for robotics development in ROS2</description>
     </item>
     <item>
       <title>git-committi</title>
-      <link>http://localhost:1313/posts/git-committi/</link>
+      <link>https://brt.fyi/posts/git-committi/</link>
       <pubDate>Thu, 20 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/git-committi/</guid>
+      <guid>https://brt.fyi/posts/git-committi/</guid>
       <description>A Resetti inspired insult engine in the form of a git hook.</description>
     </item>
     <item>
       <title></title>
-      <link>http://localhost:1313/posts/banner/</link>
+      <link>https://brt.fyi/posts/banner/</link>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/banner/</guid>
-      <description>&lt;img src=&#34;http://localhost:1313/images/bookshelf2.png&#34; style=&#34;width:100%; height:auto;&#34;&gt;</description>
+      <guid>https://brt.fyi/posts/banner/</guid>
+      <description>&lt;img src=&#34;https://brt.fyi/images/bookshelf2.png&#34; style=&#34;width:100%; height:auto;&#34;&gt;</description>
     </item>
     <item>
       <title>Favourites</title>
-      <link>http://localhost:1313/posts/favourites/</link>
+      <link>https://brt.fyi/posts/favourites/</link>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/favourites/</guid>
+      <guid>https://brt.fyi/posts/favourites/</guid>
       <description>A page to which I can refer to when being asked about my favourite {Book,Movie,Album} and my memory fails me again.</description>
     </item>
     <item>
-      <title>Maps of my Childhood</title>
-      <link>http://localhost:1313/posts/maps-of-my-childhood/</link>
-      <pubDate>Tue, 11 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/maps-of-my-childhood/</guid>
-      <description>An Ode to Cartography</description>
-    </item>
-    <item>
       <title>Apples Dumb Phone</title>
-      <link>http://localhost:1313/posts/dumb-phone/</link>
+      <link>https://brt.fyi/posts/dumb-phone/</link>
       <pubDate>Thu, 06 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/dumb-phone/</guid>
+      <guid>https://brt.fyi/posts/dumb-phone/</guid>
       <description>Using an Apple Watch as a dumb phone, part 1.</description>
     </item>
     <item>
       <title>Anki Decks</title>
-      <link>http://localhost:1313/posts/anki/</link>
+      <link>https://brt.fyi/posts/anki/</link>
       <pubDate>Sun, 31 Aug 2025 12:45:39 +0200</pubDate>
-      <guid>http://localhost:1313/posts/anki/</guid>
+      <guid>https://brt.fyi/posts/anki/</guid>
       <description>Anki Decks and Lecture notes</description>
     </item>
     <item>
       <title>Open Source Summit Europe &amp; Embedded Linux Conference</title>
-      <link>http://localhost:1313/posts/oss/</link>
+      <link>https://brt.fyi/posts/oss/</link>
       <pubDate>Sat, 30 Aug 2025 11:54:29 +0200</pubDate>
-      <guid>http://localhost:1313/posts/oss/</guid>
+      <guid>https://brt.fyi/posts/oss/</guid>
       <description>Summary of my time at the Embedded Linux Conference 2025</description>
     </item>
     <item>
       <title>Blog Recommendations</title>
-      <link>http://localhost:1313/posts/blog-recommendations/</link>
+      <link>https://brt.fyi/posts/blog-recommendations/</link>
       <pubDate>Mon, 11 Aug 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/blog-recommendations/</guid>
+      <guid>https://brt.fyi/posts/blog-recommendations/</guid>
       <description>RSS &amp;lt;3</description>
     </item>
     <item>
       <title>Actual Spotify Release Radar</title>
-      <link>http://localhost:1313/posts/actual-release-radar/</link>
+      <link>https://brt.fyi/posts/actual-release-radar/</link>
       <pubDate>Mon, 28 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/actual-release-radar/</guid>
+      <guid>https://brt.fyi/posts/actual-release-radar/</guid>
       <description>Using Spotifys API to recreate real release radar functionality.</description>
     </item>
     <item>
       <title>Books read in 2025</title>
-      <link>http://localhost:1313/posts/books-2025/</link>
+      <link>https://brt.fyi/posts/books-2025/</link>
       <pubDate>Wed, 25 Jun 2025 21:21:30 +0100</pubDate>
-      <guid>http://localhost:1313/posts/books-2025/</guid>
+      <guid>https://brt.fyi/posts/books-2025/</guid>
       <description>Keeps track of the books read this year.</description>
     </item>
     <item>
       <title>Moccamaster KBG Select Repair and Cleaning Guide</title>
-      <link>http://localhost:1313/posts/moccamaster-repair/</link>
+      <link>https://brt.fyi/posts/moccamaster-repair/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/moccamaster-repair/</guid>
+      <guid>https://brt.fyi/posts/moccamaster-repair/</guid>
       <description>Complete disassembly, cleaning and repair guide for Moccamaster KBG Select coffee makers. Step-by-step instructions for fixing leaks, cleaning, and maintenance with photos.</description>
     </item>
   </channel>
