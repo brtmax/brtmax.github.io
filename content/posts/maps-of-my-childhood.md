@@ -8,6 +8,8 @@ summary: An Ode to Cartography
 I've had a lot of fun recently looking over different maps. For example Heinz Vielkind or...
 I have been wondering where this interest is coming from, until I've noticed that I looked at a lot of maps my whole life 
 
+Spend hundreds of hours in some of these games, but in some also just a couple of hours. Still interesting how much some these maps remain in memory either way
+
 Here’s my gallery:
 {{< load-photoswipe >}}
 {{< gallery >}}
@@ -42,6 +44,15 @@ Here’s my gallery:
 {{< figure link="/images/maps-of-my-childhood/nuketown.webp" caption="Tarkov Shoreline" >}}
 {{< figure link="/images/maps-of-my-childhood/fallout4.png" caption="Tarkov Shoreline" >}}
 {{< /gallery >}}
+
+legoisland
+minecraft2
+kanto
+carpet
+bully
+botw
+just cause 2
+amongus
 
 These should be treated as the artworks they are. MENTION ARTISTS NAME
 Microvolts
