@@ -1,0 +1,42 @@
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.gallery__item {
+  position: relative;
+}
+
+.gallery__img {
+  display: block;
+  width: 600px;
+  height: 400px;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.gallery__img:hover {
+  transform: scale(1.02);
+}
+
+.gallery__thumb {
+  display: inline-block;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.gallery__thumb img {
+  width: 150px;
+  height: 100px;
+  border-radius: 5px;
+  transition: transform 0.2s ease;
+}
+
+.gallery__thumb img:hover {
+  transform: scale(1.05);
+}
+
+.gallery__selector {
+  display: none;
+}
