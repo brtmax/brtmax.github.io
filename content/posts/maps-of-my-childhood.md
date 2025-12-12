@@ -51,3 +51,5 @@ Toy Fleet Screen has small map
 optimize loading optimize
 sometimes there are interactive versions on the web, link to them
 To Do: Replace with highest res possible plus zooming feature
+https://medium.com/@EightyLevel/the-art-of-game-world-maps-b41c18633bf7
+https://www.autostraddle.com/video-game-maps-an-ode-to-overworld-cartography-35399/

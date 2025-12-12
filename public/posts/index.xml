@@ -50,6 +50,13 @@
       <description>A page to which I can refer to when being asked about my favourite {Book,Movie,Album} and my memory fails me again.</description>
     </item>
     <item>
+      <title>Maps of my Childhood</title>
+      <link>http://localhost:1313/posts/maps-of-my-childhood/</link>
+      <pubDate>Tue, 11 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/maps-of-my-childhood/</guid>
+      <description>An Ode to Cartography</description>
+    </item>
+    <item>
       <title>Apples Dumb Phone</title>
       <link>http://localhost:1313/posts/dumb-phone/</link>
       <pubDate>Thu, 06 Nov 2025 00:00:00 +0000</pubDate>
