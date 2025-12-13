@@ -10,7 +10,7 @@ A page to which I can refer to when being asked about my favourite {Book,Movie,A
 
 ### On Books
 Some remarks about my favourite books and authors. 
-To name my all time favourites (in no-order); Musashi by Eiji Yoshikawa, The Count of Monte Christo by Alexandre Dumas, Surely you're joking Mr.Feynman, My Early Life by Sir Winston Churchill, Kafka on the Shore by Murakami and Adrian Neweys: How To Build a Car. 
+To name my all time favourites (in no-order); Musashi by Eiji Yoshikawa, The Count of Monte Christo by Alexandre Dumas, Surely you're joking Mr.Feynman, My Early Life by Sir Winston Churchill, Kafka on the Shore by Murakami Arnold Schwarzeneggers Total Recall and Adrian Neweys: How To Build a Car. 
 There are many, many other to mention which have influenced me one way or another. I had a lot of fun trying to digitally recreate the section of my bookshelves containing my favourite books in the banners on these pages. 
 
 I read mostly fiction, some non-fiction. 

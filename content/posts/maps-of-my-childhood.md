@@ -1,7 +1,7 @@
 ---
 title: "Maps of my Childhood"
 date: 2025-11-11
-draft: true
+draft: false
 summary: An Ode to Cartography
 ---
 
@@ -11,8 +11,8 @@ I have been wondering where this interest is coming from, until I've noticed tha
 Spend hundreds of hours in some of these games, but in some also just a couple of hours. Still interesting how much some these maps remain in memory either way
 
 Here’s my gallery:
-{{< load-photoswipe >}}
 {{< gallery >}}
+{{< load-photoswipe >}}
 {{< figure link="/images/maps-of-my-childhood/dust2.png" caption="DE_Dust2" >}}
 {{< figure link="/images/maps-of-my-childhood/tarkov-customs.jpeg" caption="Tarkov Customs" >}}
 {{< figure link="/images/maps-of-my-childhood/tarkov-shoreline.jpeg" caption="Tarkov Shoreline" >}}
