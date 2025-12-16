@@ -168,3 +168,7 @@ services:
     disableInlineCSS: true
   x:
     disableInlineCSS: true
+
+module:
+  imports:
+    - path: github.com/mfg92/hugo-shortcode-gallery

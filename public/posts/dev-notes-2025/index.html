@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="light">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>2025 Dev Notes | brt.fyi</title>
+<meta name="keywords" content="">
+<meta name="description" content="A review of the software and dev tools I used this year">
+<meta name="author" content="">
+<link rel="canonical" href="http://localhost:1313/posts/dev-notes-2025/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.3d32d057bed38f81b19ec2106ebdaf6bc59564464f6408997391fc0ccc6c872b.css" integrity="sha256-PTLQV77Tj4GxnsIQbr2va8WVZEZPZAiZc5H8DMxshys=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:1313/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="http://localhost:1313/posts/dev-notes-2025/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    }
+
+</script><link rel="stylesheet" href="/css/custom.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    renderMathInElement(document.body, {
+      
+      delimiters: [
+        {left: "$$", right: "$$", display: true},   
+        {left: "\\[", right: "\\]", display: true}, 
+        {left: "$", right: "$", display: false},    
+        {left: "\\(", right: "\\)", display: false} 
+      ],
+      throwOnError: false
+    });
+  });
+</script>
+
+
+<meta property="og:url" content="http://localhost:1313/posts/dev-notes-2025/">
+  <meta property="og:site_name" content="brt.fyi">
+  <meta property="og:title" content="2025 Dev Notes">
+  <meta property="og:description" content="A review of the software and dev tools I used this year">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2025-11-11T00:00:00+00:00">
+    <meta property="article:modified_time" content="2025-11-11T00:00:00+00:00">
+      <meta property="og:image" content="http://localhost:1313/images/papermod-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="http://localhost:1313/images/papermod-cover.png">
+<meta name="twitter:title" content="2025 Dev Notes">
+<meta name="twitter:description" content="A review of the software and dev tools I used this year">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Posts",
+      "item": "http://localhost:1313/posts/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "2025 Dev Notes",
+      "item": "http://localhost:1313/posts/dev-notes-2025/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "2025 Dev Notes",
+  "name": "2025 Dev Notes",
+  "description": "A review of the software and dev tools I used this year",
+  "keywords": [
+    
+  ],
+  "articleBody": "I am trying to track my changes in workspace setup and dev toosl over the years. This is the first time I’m doing this, so I’m going to include some stuff that I’ve been using before that as well.\nNeovim Including LazyVim, but my installation has gotten thinner over the years.\nZed Sway Ghostty Tmux Engineering Daybook, Markdown \u0026 Obsidian Years ago I was recommended to keep a “Engineering Daybook” by a former mentor of mine. I think the original concept is from the book The Pragmatic Programmer by David Thomas and Andrew Hunt. The idea is to take meticulous notes of the problems you are working on throughout each day, because the writing process can help clear and structure your thoughts about these problems, but also because the notes can (and will) come in handy later on. This has been very much true for me and while I originally started out doing this in a handwritten form, I have since transferred to a Markdown-based format using Obsidian.\nConceptually it’s not very far away from the whole Zettelkasten/Second Brain thing, although it’s not quite the same for me. I like the general structure of my notes and the ability to centralize everything around a single Canvas markdown file. I’ve written some scripts to integrate my calendar and my reading in this, which helps me a lot to focus. I don’t really like using many plugins, but the Git plugin, Vim mode and things like PDF export work great in Obsidian. And although Obsidian isn’t Open Source, the fact that all my files included are in Markdown means I can transfer easily if one day I don’t like it anymore (or vice versa).\nThis is what the “main” page layout looks like. All textblocks are embedded markdown files, with a week view in the middle, overall personal notes on the left, and project related notes (work, uni, …) on the right. I wrote some scripts to rotate things like reminders based on certain tags which keep blocks up to date. These are only the “most important” notes and generally reference some other notes. The rest of it is structured very much like an adapted Zettelkasten based on my preferences, with Ideas, Projects, Resource, and Archive. Also a folder called “Kochrezepte” which is like a cookbook for personal dev things like programming patterns I like to re-use in certain languages, best practices for different tools (test frameworks, gitlab CICDs, for example). Most of the work happens in the Projects folder. I keep all my University notes there, but also everything on personal projects and work related things.\nThis has worked very well for me so far, and is a bliss in combination with the Git plugin and some small scripting to work on multiple devices. I also just love markdown, I can write all my math stuff in Latex and it just renders inline.\nArch \u0026 CachyOS Switched to CachyOS out of curiosity\nAI Not much, see below. One thing that actually saved me a lot of work was DeepWiki. RAG based Code documentation is a very nice thing, especially when you are new to a (larger) project and want to figure out common patterns used and stuff like that.\nWeb Kagi!\nArxiv, Detexify, PapersWithCode (RIP!)\nFreshRSS\nWhat hasn’t worked for me Cursor and AI-Code editors in general. Worked well in the beginning for me, but not for long-term “out-of-distribution” projects. The point where it created more work than it saved approached quicker than expected during my tests, although it worked great for smaller scripting and things like that.\nWhile I can’t say that I haven’t used it, I’m still kind of sceptical overall and see more promise in small-ish local models or even tiny ones for specific tasks.\nProxMox But not because of the tool itself, but because of my Aoostar. Separate post\nAnki\nWhat I want to try out in 2026 starship https://starship.rs/\nTypst\nSomething like QWen3 8B. I have enough “old” hardware laying around that it should be possible to run a quantized model with relatively good performance on it. Some Small Language Model which serves as a sort of DeepWiki like “sparring partner” based on my personal notes is a project I’d very much like to tackle soon, if things go well even during the Christmas break.\nMochi, SFRS but my own implementation\nHappy Holidays! ",
+  "wordCount" : "727",
+  "inLanguage": "en",
+  "image": "http://localhost:1313/images/papermod-cover.png","datePublished": "2025-11-11T00:00:00Z",
+  "dateModified": "2025-11-11T00:00:00Z",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "http://localhost:1313/posts/dev-notes-2025/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "brt.fyi",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "http://localhost:1313/favicon.ico"
+    }
+  }
+}
+</script>
+</head>
+<body id="top">
+    <header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="http://localhost:1313/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu">
+            <li>
+                <a href="http://localhost:1313/about/" title="About">
+                    <span>About</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/tags/" title="Tags">
+                    <span>Tags</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    <div class="breadcrumbs"><a href="http://localhost:1313/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:1313/posts/">Posts</a></div>
+    <h1 class="post-title entry-hint-parent">
+      2025 Dev Notes
+    </h1>
+    <div class="post-meta"><span title='2025-11-11 00:00:00 +0000 UTC'>November 11, 2025</span>&nbsp;·&nbsp;<span>4 min</span>
+
+</div>
+  </header> <div class="toc">
+    <details  open>
+        <summary accesskey="c" title="(Alt + C)">
+            <span class="details">Table of Contents</span>
+        </summary>
+
+        <div class="inner"><nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#neovim">Neovim</a></li>
+        <li><a href="#sway">Sway</a></li>
+        <li><a href="#ghostty">Ghostty</a></li>
+        <li><a href="#tmux">Tmux</a></li>
+        <li><a href="#engineering-daybook-markdown--obsidian">Engineering Daybook, Markdown &amp; Obsidian</a></li>
+        <li><a href="#arch--cachyos">Arch &amp; CachyOS</a></li>
+        <li><a href="#ai">AI</a></li>
+        <li><a href="#web">Web</a></li>
+      </ul>
+    </li>
+    <li><a href="#what-hasnt-worked-for-me">What hasn&rsquo;t worked for me</a></li>
+    <li><a href="#what-i-want-to-try-out-in-2026">What I want to try out in 2026</a></li>
+  </ul>
+</nav>
+        </div>
+    </details>
+</div>
+
+  <div class="post-content"><p>I am trying to track my changes in workspace setup and dev toosl over the years. This is the first time I&rsquo;m doing this, so I&rsquo;m going to include some stuff that I&rsquo;ve been using before that as well.</p>
+<h3 id="neovim">Neovim<a hidden class="anchor" aria-hidden="true" href="#neovim">#</a></h3>
+<p>Including LazyVim, but my installation has gotten thinner over the years.</p>
+<h4 id="zed">Zed<a hidden class="anchor" aria-hidden="true" href="#zed">#</a></h4>
+<h3 id="sway">Sway<a hidden class="anchor" aria-hidden="true" href="#sway">#</a></h3>
+<h3 id="ghostty">Ghostty<a hidden class="anchor" aria-hidden="true" href="#ghostty">#</a></h3>
+<h3 id="tmux">Tmux<a hidden class="anchor" aria-hidden="true" href="#tmux">#</a></h3>
+<h3 id="engineering-daybook-markdown--obsidian">Engineering Daybook, Markdown &amp; Obsidian<a hidden class="anchor" aria-hidden="true" href="#engineering-daybook-markdown--obsidian">#</a></h3>
+<p>Years ago I was recommended to keep a &ldquo;Engineering Daybook&rdquo; by a former mentor of mine. I think the original concept is from the book <a href="https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/">The Pragmatic Programmer</a> by David Thomas and Andrew Hunt. The idea is to take meticulous notes of the problems you are working on throughout each day, because the writing process can help clear and structure your thoughts about these problems, but also because the notes can (and will) come in handy later on. This has been very much true for me and while I originally started out doing this in a handwritten form, I have since transferred to a Markdown-based format using Obsidian.</p>
+<p>Conceptually it&rsquo;s not very far away from the whole Zettelkasten/Second Brain thing, although it&rsquo;s not quite the same for me. I like the general structure of my notes and the ability to centralize everything around a single Canvas markdown file. I&rsquo;ve written some scripts to integrate my calendar and my reading in this, which helps me a lot to focus. I don&rsquo;t really like using many plugins, but the Git plugin, Vim mode and things like PDF export work great in Obsidian. And although Obsidian isn&rsquo;t Open Source, the fact that all my files included are in Markdown means I can transfer easily if one day I don&rsquo;t like it anymore (or vice versa).</p>
+<p><img alt="Engineering Daybook" loading="lazy" src="/images/dev-notes-2025/Engineering-Daybook.png"></p>
+<p>This is what the &ldquo;main&rdquo; page layout looks like. All textblocks are embedded markdown files, with a week view in the middle, overall personal notes on the left, and project related notes (work, uni, &hellip;) on the right. I wrote some scripts to rotate things like reminders based on certain tags which keep blocks up to date. These are only the &ldquo;most important&rdquo; notes and generally reference some other notes. The rest of it is structured very much like an adapted Zettelkasten based on my preferences, with Ideas, Projects, Resource, and Archive. Also a folder called &ldquo;Kochrezepte&rdquo; which is like a cookbook for personal dev things like programming patterns I like to re-use in certain languages, best practices for different tools (test frameworks, gitlab CICDs, for example). Most of the work happens in the Projects folder. I keep all my University notes there, but also everything on personal projects and work related things.</p>
+<p>This has worked <em>very</em> well for me so far, and is a bliss in combination with the Git plugin and some small scripting to work on multiple devices. I also just love markdown, I can write all my math stuff in Latex and it just renders inline.</p>
+<h3 id="arch--cachyos">Arch &amp; CachyOS<a hidden class="anchor" aria-hidden="true" href="#arch--cachyos">#</a></h3>
+<p>Switched to CachyOS out of curiosity</p>
+<h3 id="ai">AI<a hidden class="anchor" aria-hidden="true" href="#ai">#</a></h3>
+<p>Not much, see below. One thing that actually saved me a lot of work was <a href="https://deepwiki.com/">DeepWiki</a>. RAG based Code documentation is a very nice thing, especially when you are new to a (larger) project and want to figure out common patterns used and stuff like that.</p>
+<h3 id="web">Web<a hidden class="anchor" aria-hidden="true" href="#web">#</a></h3>
+<p>Kagi!</p>
+<p>Arxiv, Detexify, PapersWithCode (RIP!)</p>
+<p>FreshRSS</p>
+<h2 id="what-hasnt-worked-for-me">What hasn&rsquo;t worked for me<a hidden class="anchor" aria-hidden="true" href="#what-hasnt-worked-for-me">#</a></h2>
+<p>Cursor and AI-Code editors in general. Worked well in the beginning for me, but not for long-term &ldquo;out-of-distribution&rdquo; projects. The point where it created more work than it saved approached quicker than expected during my tests, although it worked great for smaller scripting and things like that.</p>
+<p>While I can&rsquo;t say that I haven&rsquo;t used it, I&rsquo;m still kind of sceptical overall and see more promise in small-ish local models or even tiny ones for specific tasks.</p>
+<p>ProxMox
+But not because of the tool itself, but because of my Aoostar. Separate post</p>
+<p>Anki</p>
+<h2 id="what-i-want-to-try-out-in-2026">What I want to try out in 2026<a hidden class="anchor" aria-hidden="true" href="#what-i-want-to-try-out-in-2026">#</a></h2>
+<p>starship <a href="https://starship.rs/">https://starship.rs/</a></p>
+<p>Typst</p>
+<p>Something like QWen3 8B. I have enough &ldquo;old&rdquo; hardware laying around that it should be possible to run a quantized model with relatively good performance on it. Some Small Language Model which serves as a sort of <a href="https://deepwiki.com/">DeepWiki</a> like &ldquo;sparring partner&rdquo; based on my personal notes is a project I&rsquo;d very much like to tackle soon, if things go well even during the Christmas break.</p>
+<p>Mochi, SFRS but my own implementation</p>
+<h1 id="happy-holidays">Happy Holidays!<a hidden class="anchor" aria-hidden="true" href="#happy-holidays">#</a></h1>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+    </ul>
+<nav class="paginav">
+  <a class="prev" href="http://localhost:1313/posts/favourites/">
+    <span class="title">« Prev</span>
+    <br>
+    <span>Favourites</span>
+  </a>
+  <a class="next" href="http://localhost:1313/posts/maps-of-my-childhood/maps-of-my-childhood/">
+    <span class="title">Next »</span>
+    <br>
+    <span>Maps of my Childhood</span>
+  </a>
+</nav>
+
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>©Max Bretschneider <img src="/images/bookshelf2.png" style="width:100%; height:auto; display:block; margin-top:1em;"></span>  
+
+    <span>
+        <a href="https://github.com/adityatelange/hugo-PaperMod/graphs/contributors" rel="noopener noreferrer" target="_blank">PaperMod Contributors</a>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+<script>
+    document.querySelectorAll('pre > code').forEach((codeblock) => {
+        const container = codeblock.parentNode.parentNode;
+
+        const copybutton = document.createElement('button');
+        copybutton.classList.add('copy-code');
+        copybutton.innerHTML = 'copy';
+
+        function copyingDone() {
+            copybutton.innerHTML = 'copied!';
+            setTimeout(() => {
+                copybutton.innerHTML = 'copy';
+            }, 2000);
+        }
+
+        copybutton.addEventListener('click', (cb) => {
+            if ('clipboard' in navigator) {
+                navigator.clipboard.writeText(codeblock.textContent);
+                copyingDone();
+                return;
+            }
+
+            const range = document.createRange();
+            range.selectNodeContents(codeblock);
+            const selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            try {
+                document.execCommand('copy');
+                copyingDone();
+            } catch (e) { };
+            selection.removeRange(range);
+        });
+
+        if (container.classList.contains("highlight")) {
+            container.appendChild(copybutton);
+        } else if (container.parentNode.firstChild == container) {
+            
+        } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
+            
+            codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.appendChild(copybutton);
+        } else {
+            
+            codeblock.parentNode.appendChild(copybutton);
+        }
+    });
+</script>
+</body>
+
+</html>
+
+
+<style>
+.snowflake {
+  color: #fff;
+  font-size: 1em;
+  font-family: Arial, sans-serif;
+  text-shadow: 0 0 5px #000;
+}
+
+.snowflake,.snowflake .inner{animation-iteration-count:infinite;animation-play-state:running}@keyframes snowflakes-fall{0%{transform:translateY(0)}100%{transform:translateY(110vh)}}@keyframes snowflakes-shake{0%,100%{transform:translateX(0)}50%{transform:translateX(80px)}}.snowflake{position:fixed;top:-10%;z-index:9999;-webkit-user-select:none;user-select:none;cursor:default;pointer-events:none;animation-name:snowflakes-shake;animation-duration:3s;animation-timing-function:ease-in-out}.snowflake .inner{animation-duration:10s;animation-name:snowflakes-fall;animation-timing-function:linear}.snowflake:nth-of-type(0){left:1%;animation-delay:0s}.snowflake:nth-of-type(0) .inner{animation-delay:0s}.snowflake:first-of-type{left:10%;animation-delay:1s}.snowflake:first-of-type .inner,.snowflake:nth-of-type(8) .inner{animation-delay:1s}.snowflake:nth-of-type(2){left:20%;animation-delay:.5s}.snowflake:nth-of-type(2) .inner,.snowflake:nth-of-type(6) .inner{animation-delay:6s}.snowflake:nth-of-type(3){left:30%;animation-delay:2s}.snowflake:nth-of-type(11) .inner,.snowflake:nth-of-type(3) .inner{animation-delay:4s}.snowflake:nth-of-type(4){left:40%;animation-delay:2s}.snowflake:nth-of-type(10) .inner,.snowflake:nth-of-type(4) .inner{animation-delay:2s}.snowflake:nth-of-type(5){left:50%;animation-delay:3s}.snowflake:nth-of-type(5) .inner{animation-delay:8s}.snowflake:nth-of-type(6){left:60%;animation-delay:2s}.snowflake:nth-of-type(7){left:70%;animation-delay:1s}.snowflake:nth-of-type(7) .inner{animation-delay:2.5s}.snowflake:nth-of-type(8){left:80%;animation-delay:0s}.snowflake:nth-of-type(9){left:90%;animation-delay:1.5s}.snowflake:nth-of-type(9) .inner{animation-delay:3s}.snowflake:nth-of-type(10){left:25%;animation-delay:0s}.snowflake:nth-of-type(11){left:65%;animation-delay:2.5s}
+</style>
+<div class="snowflakes" aria-hidden="true">
+  <div class="snowflake">
+    <div class="inner">❅</div>
+  </div>
+  <div class="snowflake">
+    <div class="inner">❅</div>
+  </div>
+  <div class="snowflake">
+    <div class="inner">❅</div>
+  </div>
+  <div class="snowflake">
+    <div class="inner">❅</div>
+  </div>
+  <div class="snowflake">
+    <div class="inner">❅</div>
+  </div>
+  <div class="snowflake">
+    <div class="inner">❅</div>
+  </div>
+  <div class="snowflake">
+    <div class="inner">❅</div>
+  </div>
+  <div class="snowflake">
+    <div class="inner">❅</div>
+  </div>
+  <div class="snowflake">
+    <div class="inner">❅</div>
+  </div>
+  <div class="snowflake">
+    <div class="inner">❅</div>
+  </div>
+  <div class="snowflake">
+    <div class="inner">❅</div>
+  </div>
+  <div class="snowflake">
+    <div class="inner">❅</div>
+  </div>
+</div>
