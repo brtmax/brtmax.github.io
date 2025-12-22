@@ -7,7 +7,7 @@ summary: "Keeps track of the books read this year."
 ---
 
 - The Long Voyage Home - Christian Williams
-- A Knigh of the Seven Kingdoms - George R.R. Martin
+- A Knight of the Seven Kingdoms - George R.R. Martin
 - The Road - Cormac McCarthy
 - Blood Meridian - Cormac McCarthy
 - The Wind-Up Bird Chronicles - Murakami

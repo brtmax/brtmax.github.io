@@ -1,7 +1,7 @@
 ---
 title: "Altis - ArmA 3"
 date: 2025-11-11
-draft: false
+draft: true
 _build:
   list: false
   render: true
