@@ -39,18 +39,18 @@ This post took way too long. My want-to-read list keeps growing as well, I never
 
 ### On Movies
 Maybe it's easier to go by directors. Fincher, Scorcese, Tarantino, Villeneuve, Sam Mendes
-Kill Bill (2>1)
-Heat
-Leon
-Battle Royale
-The Duellists
-American Beauty
-Lawrence of Arabia
-Dune (2>1)
-Goodfellas
-Zodiac
-The Shining
-In Bruges
+Kill Bill (2>1)  
+Heat  
+Leon  
+Battle Royale  
+The Duellists  
+American Beauty  
+Lawrence of Arabia  
+Dune (2>1)  
+Goodfellas  
+Zodiac  
+The Shining  
+In Bruges  
 
 
 ### On Music

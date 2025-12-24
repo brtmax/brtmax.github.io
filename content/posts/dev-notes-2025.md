@@ -2,6 +2,7 @@
 title: 2025 dev notes
 date: 2025-12-20
 draft: false
+pinned: true
 summary: "A review of the software and dev tools I used this year"
 ShowToc: false
 ---

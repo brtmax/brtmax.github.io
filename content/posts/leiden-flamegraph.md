@@ -2,7 +2,7 @@
 title: leiden-flamegraph
 date: 2025-11-28
 draft: false
-pinned: true
+pinned: false 
 tags: [graphs, algorithms, c++]
 links: []
 summary: "A C++ implementation of the Leiden algorithm" 
