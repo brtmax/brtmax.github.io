@@ -9,7 +9,7 @@ summary: "An Ode to Cartography."
 disableAnchoredHeadings: true
 ---
 
-I've always been interested in [Cartography](/posts/Cartography.md) and this interest has hit a new peak lately. Looking back, the earliest maps that I really studied in detail where those of many different videogames. There's a high degree of sophistication and artistry involved in creating them, and at least to me it seems that their creators don't get their fair share of praise. I've tried to collect some of the most memorable ones to me here. 
+I've been interested in [Cartography](/posts/Cartography.md) and this interest has hit a new peak lately. Looking back, the earliest maps that I really studied in detail where those of many different videogames. There's a high degree of sophistication and artistry involved in creating them, and at least to me it seems that their creators don't get their fair share of praise. I've tried to collect some of the most memorable ones to me here. 
 
 {{< gallery >}}
   {{< figure src="images/maps-of-my-childhood/dust2.png" link="/posts/maps-of-my-childhood/dust2/" caption="DE_Dust2" >}}
