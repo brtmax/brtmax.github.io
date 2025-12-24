@@ -1,7 +1,7 @@
 ---
-title: Cartography
-date: 2025-11-13
-draft: true
+title: cartography
+date: 2025-09-13
+draft: false
 tags: [Maps, Cartography]
 links: []
 summary: "Cool Maps"
@@ -13,6 +13,7 @@ Last year I did my sailing license (SBF Binnen & See, Sportbootführerschein), b
 
 The map itself is called "Übungskarte D49" and it contains estuaries of the three rivers Jade, Weser and Elbe on the German part of the North Sea. It's in 1:50,000 scale and a "frozen snapshot" more or less, meaning it hasn't changed since 2011 due to educational purposes. You can see many different and interesting things on it that you depend on when navigating these waters. Of course, the topography and the coastline are visible. Buoys, navigation aids and major shipping channels are pictured, and relevant for this region also the regions of the *Wattenmeer* that dry out during low tide. Besides latitude, longitude, and things like depth contours, it also features landmarks for easier navigation like churches that are visible even from the sea. 
 
+WIP
 
 <img src="/images/Cartography/Kartenbesteck.jpg" alt="Kartenbesteck" width="150" style="float: right; margin: 0 0 1em 1em; border-radius: 8px;"> <sup>[1](#ref1)</sup>
 https://education.nationalgeographic.org/resource/mapping-a-london-epidemic/

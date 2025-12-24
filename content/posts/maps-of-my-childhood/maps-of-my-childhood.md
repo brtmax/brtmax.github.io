@@ -1,5 +1,5 @@
 ---
-title: Maps of my Childhood
+title: maps of my childhood
 date: 2025-12-19
 ShowToc: false
 draft: false
