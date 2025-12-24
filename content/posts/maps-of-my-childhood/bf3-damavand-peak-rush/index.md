@@ -1,21 +1,21 @@
 ---
-title: "Dust2"
+title: "Damavand Peak"
 date: 2025-11-11
-draft: true
+draft: false 
 _build:
   list: false
 disableToc: true
 ---
-Dust2 was created by Dave Johnston. He's a Software Engineer living in the UK and also has a very cool [blog](https://www.johnsto.co.uk/). In many ways you can probably call Dust & Dust2 the most successfull FPS maps in the world, and I am sure I am not the only one that has some very fond memories of it. 
+Damavand Peak from Battlefield 3 by [EA](https://www.ea.com/games/battlefield/battlefield-3), based on Iran's Mount Damavan. It had the cool 500m basejump during rush. 
 
-Dave has done multiple great write-ups about [The Making of:Dust](https://www.johnsto.co.uk/design/), but also about many of the other maps he has created.
+Also [this](https://www.youtube.com/watch?v=2uP10tEb8VE) memorable video guide by Fabian Siegismund. 
 
 {{< load-photoswipe >}}
 
-{{< figure src="/images/maps-of-my-childhood/dust2.png" alt="Dust II map layout" >}}<sup>[1](#ref1)</sup>
+{{< figure src="/images/maps-of-my-childhood/damavand-peak.jpg" alt="Damavand Peak" >}}<sup>[1](#ref1)</sup>
 
 
 **References**
 
 <a id="ref1"></a>
-1. Dust II map – [Counter-Strike Wiki](https://counterstrike.fandom.com/wiki/Dust_II?file=Cs2_dust2_overview.png)
+1. x.com Niklas Åstrand– [Damavand Peak Rush](https://x.com/NiklasAstrand/status/1322449132926181376/photo/1)

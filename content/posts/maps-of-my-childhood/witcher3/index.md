@@ -1,21 +1,19 @@
 ---
-title: "Dust2"
+title: "Witcher 3, White Orchard"
 date: 2025-11-11
-draft: true
+draft: false
 _build:
   list: false
 disableToc: true
 ---
-Dust2 was created by Dave Johnston. He's a Software Engineer living in the UK and also has a very cool [blog](https://www.johnsto.co.uk/). In many ways you can probably call Dust & Dust2 the most successfull FPS maps in the world, and I am sure I am not the only one that has some very fond memories of it. 
-
-Dave has done multiple great write-ups about [The Making of:Dust](https://www.johnsto.co.uk/design/), but also about many of the other maps he has created.
+[The Witcher 3](https://www.thewitcher.com/us/en/witcher3) was developed by CD Projekt Red. This is one of the many maps inside the game and pictures the White Orchard village 
 
 {{< load-photoswipe >}}
 
-{{< figure src="/images/maps-of-my-childhood/dust2.png" alt="Dust II map layout" >}}<sup>[1](#ref1)</sup>
+{{< figure src="/images/maps-of-my-childhood/witcher3.png" alt="Witcher 3 White Orchard Map" >}}<sup>[1](#ref1)</sup>
 
 
 **References**
 
 <a id="ref1"></a>
-1. Dust II map – [Counter-Strike Wiki](https://counterstrike.fandom.com/wiki/Dust_II?file=Cs2_dust2_overview.png)
+1. Witcher 3 White Orchard – [Witcher 3 Fandom](https://witcher.fandom.com/wiki/White_Orchard)

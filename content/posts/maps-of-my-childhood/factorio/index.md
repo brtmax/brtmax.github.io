@@ -1,21 +1,27 @@
 ---
-title: "Dust2"
+title: "Factorio"
 date: 2025-11-11
-draft: true
+draft: false
 _build:
   list: false
 disableToc: true
 ---
-Dust2 was created by Dave Johnston. He's a Software Engineer living in the UK and also has a very cool [blog](https://www.johnsto.co.uk/). In many ways you can probably call Dust & Dust2 the most successfull FPS maps in the world, and I am sure I am not the only one that has some very fond memories of it. 
-
-Dave has done multiple great write-ups about [The Making of:Dust](https://www.johnsto.co.uk/design/), but also about many of the other maps he has created.
-
+The factory must grow. Made by [Wube Software](https://factorio.com/).
 {{< load-photoswipe >}}
+{{< figure src="/images/maps-of-my-childhood/factorio.png" alt="Factorio" >}}
+<sup>[1](#ref1)</sup>
+Very nice and very addictive. *why am I so hungry? Its only 10 oclock... wait, of WHICH DAY?!?* - Factorio Forums. 
 
-{{< figure src="/images/maps-of-my-childhood/dust2.png" alt="Dust II map layout" >}}<sup>[1](#ref1)</sup>
+Also a nice game to learn about [hierarchical pathfinding algorithms](https://factorio.com/blog/post/fff-317), automation, and spaghetti code :-)
 
+<video autoplay loop muted playsinline preload="auto" width="100%" controls="false">
+  <source src="https://cdn.factorio.com/assets/img/blog/fff-317-long-pf-after.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+<sup>[2](#ref1)</sup>
 
 **References**
 
 <a id="ref1"></a>
-1. Dust II map – [Counter-Strike Wiki](https://counterstrike.fandom.com/wiki/Dust_II?file=Cs2_dust2_overview.png)
+1. Factorio Map – [Friday Facts #401](https://factorio.com/blog/post/fff-401)
+2. Factorio Abstract Pathfinder– [Friday Facts #317](https://factorio.com/blog/post/fff-317)
