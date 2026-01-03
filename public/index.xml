@@ -2,51 +2,75 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>brt.fyi</title>
-    <link>https://brt.fyi/</link>
+    <link>http://localhost:1313/</link>
     <description>Recent content on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>https://brt.fyi/images/papermod-cover.png</url>
-      <link>https://brt.fyi/images/papermod-cover.png</link>
+      <url>http://localhost:1313/images/papermod-cover.png</url>
+      <link>http://localhost:1313/images/papermod-cover.png</link>
     </image>
-    <generator>Hugo -- 0.152.2</generator>
+    <generator>Hugo -- 0.153.1</generator>
     <language>en</language>
     <copyright>©Max Bretschneider </copyright>
-    <lastBuildDate>Sat, 20 Dec 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://brt.fyi/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Books read in 2026</title>
+      <link>http://localhost:1313/posts/books-2026/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/books-2026/</guid>
+      <description>Keeps track of the books read this year.</description>
+    </item>
+    <item>
+      <title>Using an Apple Watch as a Dumb Phone</title>
+      <link>http://localhost:1313/posts/dumb-phone-2/</link>
+      <pubDate>Wed, 31 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/dumb-phone-2/</guid>
+      <description>&lt;p&gt;No feedback, many error messages that don&amp;rsquo;t really say anything at all.
+Insert screenshot&lt;/p&gt;
+&lt;p&gt;Issues unanswered for 5+ years on Apple forum, sometimes they are answered in a different thread but its not linked.&lt;/p&gt;
+&lt;p&gt;Setup issues, Apple setup guide not complete with information missing. For example, to setup mobile on AW you have to have the iPhone on the same plan nearby. What the setup guide does not say is that BOTH devices (sometimes? not sure if this happens for every user) have to be disconnected from wifi in order for it to work. If that is not met, we get the very uninformative error server connection failed (insert screenshot)&lt;/p&gt;</description>
+    </item>
     <item>
       <title>2025 dev notes</title>
-      <link>https://brt.fyi/posts/dev-notes-2025/</link>
+      <link>http://localhost:1313/posts/dev-notes-2025/</link>
       <pubDate>Sat, 20 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/posts/dev-notes-2025/</guid>
+      <guid>http://localhost:1313/posts/dev-notes-2025/</guid>
       <description>A review of the software and dev tools I used this year</description>
     </item>
     <item>
+      <title>maps of my childhood</title>
+      <link>http://localhost:1313/posts/maps-of-my-childhood/maps-of-my-childhood/</link>
+      <pubDate>Fri, 19 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/maps-of-my-childhood/maps-of-my-childhood/</guid>
+      <description>An Ode to Cartography.</description>
+    </item>
+    <item>
       <title>leiden-flamegraph</title>
-      <link>https://brt.fyi/posts/leiden-flamegraph/</link>
+      <link>http://localhost:1313/posts/leiden-flamegraph/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/posts/leiden-flamegraph/</guid>
+      <guid>http://localhost:1313/posts/leiden-flamegraph/</guid>
       <description>A C++ implementation of the Leiden algorithm</description>
     </item>
     <item>
       <title>ros2-coder-template</title>
-      <link>https://brt.fyi/posts/ros2-coder-template/</link>
+      <link>http://localhost:1313/posts/ros2-coder-template/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/posts/ros2-coder-template/</guid>
+      <guid>http://localhost:1313/posts/ros2-coder-template/</guid>
       <description>A Coder remote workspace template for robotics development in ROS2</description>
     </item>
     <item>
       <title>git-committi</title>
-      <link>https://brt.fyi/posts/git-committi/</link>
+      <link>http://localhost:1313/posts/git-committi/</link>
       <pubDate>Thu, 20 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/posts/git-committi/</guid>
+      <guid>http://localhost:1313/posts/git-committi/</guid>
       <description>A Resetti inspired insult engine in the form of a git hook.</description>
     </item>
     <item>
       <title>Small Language Models</title>
-      <link>https://brt.fyi/slm/</link>
+      <link>http://localhost:1313/slm/</link>
       <pubDate>Thu, 20 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/slm/</guid>
+      <guid>http://localhost:1313/slm/</guid>
       <description>&lt;p&gt;This is part of a series about trying to set up a Small Language  Model locally on inferior hardware.&lt;/p&gt;
 &lt;p&gt;Check PSU
 Check Motherboard, Case dimensions, airflow&lt;/p&gt;
@@ -58,9 +82,9 @@ LLM inference uses:&lt;/p&gt;</description>
     </item>
     <item>
       <title>Functional 3D-prints</title>
-      <link>https://brt.fyi/functional-3d-printing/</link>
+      <link>http://localhost:1313/functional-3d-printing/</link>
       <pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/functional-3d-printing/</guid>
+      <guid>http://localhost:1313/functional-3d-printing/</guid>
       <description>&lt;p&gt;Listing some of my favourite functional 3D prints. Function over form, I am not good at CAD :-)&lt;/p&gt;
 &lt;h3 id=&#34;festool-rs3rs3e-dust-bag-adapter&#34;&gt;Festool RS3/RS3E Dust Bag Adapter&lt;/h3&gt;
 &lt;p&gt;I have an old Festool RS3 sander, which has a slot to attach a paper dustbag.&lt;/p&gt;
@@ -69,17 +93,17 @@ LLM inference uses:&lt;/p&gt;</description>
     </item>
     <item>
       <title></title>
-      <link>https://brt.fyi/ai/</link>
+      <link>http://localhost:1313/ai/</link>
       <pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/ai/</guid>
+      <guid>http://localhost:1313/ai/</guid>
       <description>&lt;p&gt;deepwiki&lt;/p&gt;
 &lt;p&gt;As Sanity Check; one past usecase was when dealing with CLI11, forgot to bind it to a variable&lt;/p&gt;</description>
     </item>
     <item>
       <title></title>
-      <link>https://brt.fyi/ides/</link>
+      <link>http://localhost:1313/ides/</link>
       <pubDate>Sat, 15 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/ides/</guid>
+      <guid>http://localhost:1313/ides/</guid>
       <description>&lt;p&gt;Coming from Nvim, dont want to use Microsofts products for various reasons.&lt;/p&gt;
 &lt;p&gt;Nvim I like but over the years I have come to realize that the Vim keybindings are more important to me than the rest.&lt;/p&gt;
 &lt;p&gt;Especially useful when SSHing onto some server or helping out a coworker, can always rely on vim&lt;/p&gt;
@@ -88,109 +112,109 @@ LLM inference uses:&lt;/p&gt;</description>
     </item>
     <item>
       <title>My Experience using an Aoostar WTR Pro as NAS</title>
-      <link>https://brt.fyi/aoostar/</link>
+      <link>http://localhost:1313/aoostar/</link>
       <pubDate>Fri, 14 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/aoostar/</guid>
+      <guid>http://localhost:1313/aoostar/</guid>
       <description></description>
     </item>
     <item>
       <title></title>
-      <link>https://brt.fyi/posts/banner/</link>
+      <link>http://localhost:1313/posts/banner/</link>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/posts/banner/</guid>
-      <description>&lt;img src=&#34;https://brt.fyi/images/bookshelf2.png&#34; style=&#34;width:100%; height:auto;&#34;&gt;</description>
+      <guid>http://localhost:1313/posts/banner/</guid>
+      <description>&lt;img src=&#34;http://localhost:1313/images/bookshelf2.png&#34; style=&#34;width:100%; height:auto;&#34;&gt;</description>
     </item>
     <item>
       <title>Favourites</title>
-      <link>https://brt.fyi/posts/favourites/</link>
+      <link>http://localhost:1313/posts/favourites/</link>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/posts/favourites/</guid>
+      <guid>http://localhost:1313/posts/favourites/</guid>
       <description>A page to which I can refer to when being asked about my favourite {Book,Movie,Album} and my memory fails me again.</description>
     </item>
     <item>
       <title></title>
-      <link>https://brt.fyi/about/</link>
+      <link>http://localhost:1313/about/</link>
       <pubDate>Wed, 12 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/about/</guid>
+      <guid>http://localhost:1313/about/</guid>
       <description>&lt;h3 id=&#34;about-me&#34;&gt;About Me&lt;/h3&gt;
-&lt;img src=&#34;https://brt.fyi/images/profile.png&#34; alt=&#34;Hello! Me and our cat.&#34; width=&#34;200&#34; style=&#34;float: right; margin: 0 0 1em 1em; border-radius: 8px;&#34;&gt;
+&lt;img src=&#34;http://localhost:1313/images/profile.png&#34; alt=&#34;Hello! Me and our cat.&#34; width=&#34;200&#34; style=&#34;float: right; margin: 0 0 1em 1em; border-radius: 8px;&#34;&gt;
 Hello! My name is Max Bretschneider, and I am a software engineer from Germany. I am currently pursuing my Master&#39;s Degree in Computer Science with a minor in Math at Karlsruhe Institute of Technology. I work as a student software engineer in Research &amp; Development at Mercedse-Benz AG.&lt;p&gt;&amp;nbsp;&lt;/&gt;
 &lt;br&gt;
-&lt;p&gt;Detailed CV is available &lt;strong&gt;&lt;a href=&#34;https://brt.fyi/cv/cv.pdf&#34;&gt;here&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Detailed CV is available &lt;strong&gt;&lt;a href=&#34;http://localhost:1313/cv/cv.pdf&#34;&gt;here&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;br&gt;
 &lt;p&gt;This blog contains notes on personal projects, mostly engineering related. I mainly code in C++ and have recently been exploring Haskell. I’ve worked on navigation algorithms for autonomous driving, developed embedded systems for industrial cameras, and contributed to the computer vision team of our university’s robotics club KITcar e.V.
 .&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Maps of my Childhood</title>
-      <link>https://brt.fyi/posts/maps-of-my-childhood/maps-of-my-childhood/</link>
-      <pubDate>Tue, 11 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/posts/maps-of-my-childhood/maps-of-my-childhood/</guid>
-      <description>An Ode to Cartography.</description>
-    </item>
-    <item>
       <title>Apples Dumb Phone</title>
-      <link>https://brt.fyi/posts/dumb-phone/</link>
+      <link>http://localhost:1313/posts/dumb-phone/</link>
       <pubDate>Thu, 06 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/posts/dumb-phone/</guid>
+      <guid>http://localhost:1313/posts/dumb-phone/</guid>
       <description>Using an Apple Watch as a dumb phone, part 1.</description>
     </item>
     <item>
+      <title>cartography</title>
+      <link>http://localhost:1313/posts/cartography/</link>
+      <pubDate>Sat, 13 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/cartography/</guid>
+      <description>Cool Maps</description>
+    </item>
+    <item>
       <title>Anki Decks</title>
-      <link>https://brt.fyi/anki/</link>
+      <link>http://localhost:1313/anki/</link>
       <pubDate>Sun, 31 Aug 2025 12:45:39 +0200</pubDate>
-      <guid>https://brt.fyi/anki/</guid>
-      <description>&lt;p&gt;&lt;img alt=&#34;Anki&#34; loading=&#34;lazy&#34; src=&#34;https://brt.fyi/images/anki.jpeg&#34; title=&#34;Constraint Chair&#34;&gt;&lt;/p&gt;
+      <guid>http://localhost:1313/anki/</guid>
+      <description>&lt;p&gt;&lt;img alt=&#34;Anki&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/anki.jpeg&#34; title=&#34;Constraint Chair&#34;&gt;&lt;/p&gt;
 &lt;p&gt;As I recently finished my BSc and am now pursuing my Masters, I started polishing some of the Anki Decks I created all throughout my undergraduate studies. This will take some time, and I will upload them bit by bit, but I hope they will serve some other student well in the future.&lt;/p&gt;
 &lt;p&gt;Some remarks: Most of the decks use the Image Occlusion Enhanced Add-On. Also: most of the cards include some remarks or some further explanations, which are not strictly part of the learning content of the cards, but serve to gain a broader understanding of the topic. Since the cards are mostly engineering related, just learning the cards by heart is often not possibly and the explanations are necessary.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Anki Decks</title>
-      <link>https://brt.fyi/posts/anki/</link>
+      <link>http://localhost:1313/posts/anki/</link>
       <pubDate>Sun, 31 Aug 2025 12:45:39 +0200</pubDate>
-      <guid>https://brt.fyi/posts/anki/</guid>
+      <guid>http://localhost:1313/posts/anki/</guid>
       <description>Anki Decks and Lecture notes</description>
     </item>
     <item>
       <title>Open Source Summit Europe &amp; Embedded Linux Conference</title>
-      <link>https://brt.fyi/posts/oss/</link>
+      <link>http://localhost:1313/posts/oss/</link>
       <pubDate>Sat, 30 Aug 2025 11:54:29 +0200</pubDate>
-      <guid>https://brt.fyi/posts/oss/</guid>
+      <guid>http://localhost:1313/posts/oss/</guid>
       <description>Summary of my time at the Embedded Linux Conference 2025</description>
     </item>
     <item>
       <title>Blog Recommendations</title>
-      <link>https://brt.fyi/posts/blog-recommendations/</link>
+      <link>http://localhost:1313/posts/blog-recommendations/</link>
       <pubDate>Mon, 11 Aug 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/posts/blog-recommendations/</guid>
+      <guid>http://localhost:1313/posts/blog-recommendations/</guid>
       <description>RSS &amp;lt;3</description>
     </item>
     <item>
       <title>Actual Spotify Release Radar</title>
-      <link>https://brt.fyi/posts/actual-release-radar/</link>
+      <link>http://localhost:1313/posts/actual-release-radar/</link>
       <pubDate>Mon, 28 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/posts/actual-release-radar/</guid>
+      <guid>http://localhost:1313/posts/actual-release-radar/</guid>
       <description>Using Spotifys API to recreate real release radar functionality.</description>
     </item>
     <item>
       <title>Books read in 2025</title>
-      <link>https://brt.fyi/posts/books-2025/</link>
+      <link>http://localhost:1313/posts/books-2025/</link>
       <pubDate>Wed, 25 Jun 2025 21:21:30 +0100</pubDate>
-      <guid>https://brt.fyi/posts/books-2025/</guid>
+      <guid>http://localhost:1313/posts/books-2025/</guid>
       <description>Keeps track of the books read this year.</description>
     </item>
     <item>
       <title>Moccamaster KBG Select Repair and Cleaning Guide</title>
-      <link>https://brt.fyi/posts/moccamaster-repair/</link>
+      <link>http://localhost:1313/posts/moccamaster-repair/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/posts/moccamaster-repair/</guid>
+      <guid>http://localhost:1313/posts/moccamaster-repair/</guid>
       <description>Complete disassembly, cleaning and repair guide for Moccamaster KBG Select coffee makers. Step-by-step instructions for fixing leaks, cleaning, and maintenance with photos.</description>
     </item>
     <item>
       <title></title>
-      <link>https://brt.fyi/dotfiles/</link>
+      <link>http://localhost:1313/dotfiles/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://brt.fyi/dotfiles/</guid>
+      <guid>http://localhost:1313/dotfiles/</guid>
       <description></description>
     </item>
   </channel>

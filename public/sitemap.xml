@@ -2,154 +2,169 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://brt.fyi/posts/dev-notes-2025/</loc>
+    <loc>http://localhost:1313/posts/books-2026/</loc>
+    <lastmod>2026-01-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-01-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-01-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/dumb-phone-2/</loc>
+    <lastmod>2025-12-31T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/dev-notes-2025/</loc>
     <lastmod>2025-12-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/</loc>
-    <lastmod>2025-12-20T00:00:00+00:00</lastmod>
+    <loc>http://localhost:1313/posts/maps-of-my-childhood/maps-of-my-childhood/</loc>
+    <lastmod>2025-12-19T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/posts/</loc>
-    <lastmod>2025-12-20T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://brt.fyi/tags/algorithms/</loc>
+    <loc>http://localhost:1313/tags/algorithms/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/c&#43;&#43;/</loc>
+    <loc>http://localhost:1313/tags/c&#43;&#43;/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/cloud/</loc>
+    <loc>http://localhost:1313/tags/cloud/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/coder/</loc>
+    <loc>http://localhost:1313/tags/coder/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/graphs/</loc>
+    <loc>http://localhost:1313/tags/graphs/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/posts/leiden-flamegraph/</loc>
+    <loc>http://localhost:1313/posts/leiden-flamegraph/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/robotics/</loc>
+    <loc>http://localhost:1313/tags/robotics/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/ros2/</loc>
+    <loc>http://localhost:1313/tags/ros2/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/posts/ros2-coder-template/</loc>
+    <loc>http://localhost:1313/posts/ros2-coder-template/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/</loc>
+    <loc>http://localhost:1313/tags/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/git/</loc>
+    <loc>http://localhost:1313/tags/git/</loc>
     <lastmod>2025-11-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/posts/git-committi/</loc>
+    <loc>http://localhost:1313/posts/git-committi/</loc>
     <lastmod>2025-11-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/slm/</loc>
+    <loc>http://localhost:1313/slm/</loc>
     <lastmod>2025-11-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/functional-3d-printing/</loc>
+    <loc>http://localhost:1313/functional-3d-printing/</loc>
     <lastmod>2025-11-19T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/ai/</loc>
+    <loc>http://localhost:1313/ai/</loc>
     <lastmod>2025-11-18T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/ides/</loc>
+    <loc>http://localhost:1313/ides/</loc>
     <lastmod>2025-11-15T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/aoostar/</loc>
+    <loc>http://localhost:1313/aoostar/</loc>
     <lastmod>2025-11-14T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/posts/banner/</loc>
+    <loc>http://localhost:1313/posts/banner/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/books/</loc>
+    <loc>http://localhost:1313/tags/books/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/posts/favourites/</loc>
+    <loc>http://localhost:1313/posts/favourites/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/movies/</loc>
+    <loc>http://localhost:1313/tags/movies/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/music/</loc>
+    <loc>http://localhost:1313/tags/music/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/about/</loc>
+    <loc>http://localhost:1313/about/</loc>
     <lastmod>2025-11-12T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/posts/maps-of-my-childhood/maps-of-my-childhood/</loc>
-    <lastmod>2025-11-11T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://brt.fyi/posts/dumb-phone/</loc>
+    <loc>http://localhost:1313/posts/dumb-phone/</loc>
     <lastmod>2025-11-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/anki/</loc>
+    <loc>http://localhost:1313/posts/cartography/</loc>
+    <lastmod>2025-09-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/cartography/</loc>
+    <lastmod>2025-09-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/maps/</loc>
+    <lastmod>2025-09-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/anki/</loc>
     <lastmod>2025-08-31T12:45:39+02:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/posts/anki/</loc>
+    <loc>http://localhost:1313/posts/anki/</loc>
     <lastmod>2025-08-31T12:45:39+02:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/linux/</loc>
+    <loc>http://localhost:1313/tags/linux/</loc>
     <lastmod>2025-08-30T11:54:29+02:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/open-source/</loc>
+    <loc>http://localhost:1313/tags/open-source/</loc>
     <lastmod>2025-08-30T11:54:29+02:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/posts/oss/</loc>
+    <loc>http://localhost:1313/posts/oss/</loc>
     <lastmod>2025-08-30T11:54:29+02:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/posts/blog-recommendations/</loc>
+    <loc>http://localhost:1313/posts/blog-recommendations/</loc>
     <lastmod>2025-08-11T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/posts/actual-release-radar/</loc>
+    <loc>http://localhost:1313/posts/actual-release-radar/</loc>
     <lastmod>2025-07-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/python/</loc>
+    <loc>http://localhost:1313/tags/python/</loc>
     <lastmod>2025-07-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/spotify/</loc>
+    <loc>http://localhost:1313/tags/spotify/</loc>
     <lastmod>2025-07-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/posts/books-2025/</loc>
+    <loc>http://localhost:1313/posts/books-2025/</loc>
     <lastmod>2025-06-25T21:21:30+01:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/categories/</loc>
+    <loc>http://localhost:1313/categories/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/categories/coffee/</loc>
+    <loc>http://localhost:1313/categories/coffee/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/coffee-machine-maintenance/</loc>
+    <loc>http://localhost:1313/tags/coffee-machine-maintenance/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/coffee-maker-repair/</loc>
+    <loc>http://localhost:1313/tags/coffee-maker-repair/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/diy-repair/</loc>
+    <loc>http://localhost:1313/tags/diy-repair/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/kbg-select/</loc>
+    <loc>http://localhost:1313/tags/kbg-select/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/moccamaster/</loc>
+    <loc>http://localhost:1313/tags/moccamaster/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/posts/moccamaster-repair/</loc>
+    <loc>http://localhost:1313/posts/moccamaster-repair/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/categories/repair-guides/</loc>
+    <loc>http://localhost:1313/categories/repair-guides/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/tags/technivorm/</loc>
+    <loc>http://localhost:1313/tags/technivorm/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://brt.fyi/dotfiles/</loc>
+    <loc>http://localhost:1313/dotfiles/</loc>
   </url><url>
-    <loc>https://brt.fyi/search/</loc>
+    <loc>http://localhost:1313/search/</loc>
   </url><url>
-    <loc>https://brt.fyi/series/</loc>
+    <loc>http://localhost:1313/series/</loc>
   </url>
 </urlset>
