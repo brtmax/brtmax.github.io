@@ -23,6 +23,17 @@ summary: "Keeps track of the books read this year."
 <br>
 <br>
 
+<a href="../books-2025/"
+   style="display:inline-block;
+          padding:0.6em 1em;
+          background-color:#221f1f;
+          color:#ffffff;
+          text-decoration:none;
+          border-radius:6px;
+          font-weight:500;">
+  Books read in 2025 →
+</a>
+
 **Sources**  
 [^1]: *Our Man in Havana*. Wikipedia. https://en.wikipedia.org/wiki/Our_Man_in_Havana
 [^2]: *The Long Voyage Home: An Autobiography with 20 Sailboats*. Amazon. https://www.amazon.com/Long-Voyage-Home-Autobiography-Sailboats/dp/0997253169
