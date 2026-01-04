@@ -1,6 +1,7 @@
 ---
 title: Using an Apple Watch as a Dumb Phone
 date: 2025-12-31
+draft: true
 tags: []
 links: []
 ---
