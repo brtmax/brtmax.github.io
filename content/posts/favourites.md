@@ -54,3 +54,10 @@ In Bruges
 
 
 ### On Music
+<img src="/images/fus.jpg"
+             style="float:center; width:220px; margin:0 0 1em 1em; border-radius:8px;">
+
+<br>
+<br>
+<br>
+<br>
