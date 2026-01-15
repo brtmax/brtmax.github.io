@@ -47,6 +47,9 @@ Maybe a sidenote on music in general: When listening to music, I often find myse
 TODO copium pepe
 ### Setup
 
+#### Cost
+You need an iPhone on the same mobile contract as the Apple Watch, even if you are going to leave the iPhone in the drawer. Since this phone also requires an eSim, you usually have to pay extra for the additional one. This sucks, but I couldn't find a network provider that doesn't charge for this. In Germany, it's 5 Euro per month extra.
+
 ### RePod
 I talked about using the Apple Watch not on the wrist but as an actual smaller form-factor phone. In the [first part](../dumb-phone/) I 3D-printed some cases and used those for a while, and now found a CNC'd aluminium case from AliExpress, often referred to as RePod. I don't want to do any advertisement here, this is just a personal review. I believe you can find plenty of different manufacturers online that produce a variation of this case, but I won't link to them here. 
 
