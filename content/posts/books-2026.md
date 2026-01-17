@@ -46,4 +46,4 @@ summary: "Keeps track of the books read this year."
 [^1]: *Our Man in Havana*. [Wikipedia](https://en.wikipedia.org/wiki/Our_Man_in_Havana)
 [^2]: *The Long Voyage Home: An Autobiography with 20 Sailboats*. [Amazon](https://www.amazon.com/Long-Voyage-Home-Autobiography-Sailboats/dp/0997253169)
 [^3]: *Norwegian Wood*. [Amazon](https://www.amazon.com/Norwegian-Vintage-International-Haruki-Murakami/dp/0307744663)
-[^4]:
+[^4]: *What I talk about when I talk about running*, [Wikipedia](https://en.wikipedia.org/wiki/What_I_Talk_About_When_I_Talk_About_Running)
