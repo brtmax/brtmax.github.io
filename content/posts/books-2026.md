@@ -6,12 +6,42 @@ pinned: true
 showToc: false
 summary: "Keeps track of the books read this year."
 ---
+
+<img src="/images/books-2026/novelist-as-a-vocation.jpg"
+             style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
+**Novelist As A Vocation**, by Haruki Murakami[^7]. In this book, Murakami draws a line between the craftsman-like and the artistic components of being a novelist. Murakami is a very honest writer, and, and I repeat myself here, reading his non-fiction makes me want to re-read his fiction even more so. His books are ones that always make me want to read them again because I could always discover something new about it and change (or add to) my understanding and interpretation of it. Him providing a picture of how he came to writing, how his routines and every-day life look like, and how he thinks about certain aspects of being a novelist, just makes these discoveries that much more frequent.
+
+
+
+<img src="/images/books-2026/the-wall.jpg"
+             style="float:right; width:160px; margin:0 0 1em 1em; border-radius:8px;">
+**The Wall**, by Marlen Haushofer[^6]. This year has started of *very* strong, and not least because of this book. I was astonished that I have never heard of this before. I found it through [RSbookclub](https://www.reddit.com/r/RSbookclub/), a great forum for literature discussion. Marlen was Austrian so it was also nice to discover a book in German. The story is about a middle aged woman who stays at a *hunting lodge* with some relatives. She woke up one morning to find that her relatives hadn't returned after going out the night prior. In a large perimeter around the alm an invisible, see-through wall had appeared, leaving every living thing outside sort stuck in place. The story goes very deep into her emotional state and the trauma that this experience carries with it. These aspects of the character are written so well you could almost call it Dostoyevsky-ish. Some parts gave me such an eery feeling that I had to put the book down and do something else for a while. The dystopian theme is carried out in a very original way, and at least in my perception this book does not fit the category "dystopian novel" in the way people expect. If I were to place it on an imaginary plane I would put it orthogonal to McCarthys writing,  perhaps that's the best way to explain it. It feels less sensational, more *European*, more immersed, in such a way that the setting almost drops into the background. My favourite book of this kind. 
+*Although as a sidenote I do have to say the "green meadows and snow-capped mountain" setting setting does sound very nice.*
+
+
+<img src="/images/books-2026/and-on-that-bombshell.jpg"
+             style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
+**An On That Bombshell**, by Richard Porter[^5]. Richard Porter was the script editor of Top Gear for all 22 series. Before that he was a sales clerk, and one day applied to be a writer for the BBC. Provides a lot of background for the show, and some personal anecdotes about Richard, James and Jeremy. But it's also worth reading just for Richard (Porter)'s writing, humor and storytelling. Come to think of it, that does make a lot of sense.  
+
+<br>
 <img src="/images/books-2026/what-i-talk-about-when-i-talk-about-running.jpg"
              style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
+                 
 **What I talk about when I talk about running**, by Haruki Murakami[^4]. My first time reading non-fiction by Murakami, and I have to say (and that is *very* high praise) it comes very close to his fiction writing, although in a different style of course. It's about how his long-distance running and marathon preparations intertwine with him being a novelist. You could almost call it a memoire, although it contains a lot of philosophy in a typical, Murakami-like playful manner. I really loved it, instantly wanted to re-read it and it's a contender for one of my all-time favourites, since it's content is a distillation of what I like most about his other novels. The beautiful and routinely descriptions of not simple, but every-day occurences and internal routines that he does so well and draws such a graceful picture of.   
 
+             
+<br>
+<br>
+
+<img src="/images/books-2026/super-frog-saves-tokyo.jpg"
+             style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
+**Super-Frog Saves Tokyo**, by Haruki Murakami[^8]. ... and illustrated by Seb Agresti and Suzanne Dean. One of Murakami's best known short stories, put together in a beautifully illustrated art edition. Touches aspects of [Japan's 1995 Kobe earthquake](https://en.wikipedia.org/wiki/Kobe_earthquake). It reads a lot like the conversations between the Tortoise and Achilles in [Gödel, Escher, Bach](https://en.wikipedia.org/wiki/G%C3%B6del%2C_Escher%2C_Bach) and in general has a Lewis Carroll feeling to it. 
+Also I now have *two* books about frogs!
+
+<br>
 <img src="/images/books-2026/our-man-in-havana.jpg"
              style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
+                 
 **Our Man in Havana**, by Graham Greene[^1]. Set in Cuba during the 1950s, where a british vacuum cleaner retailer gets recruited into the MI6, and feeds them made-up information. It contains a lot of dark humour which I like, and mocks the willingness of the intelligent services to believe reports from their local informants. What makes it even better is that Graham Greene was an actual MI6 agent for 2 years, so his experience is woven into the novel, at least in some capacity.
 
 #### Re-reads
@@ -47,3 +77,8 @@ summary: "Keeps track of the books read this year."
 [^2]: *The Long Voyage Home: An Autobiography with 20 Sailboats*. [Amazon](https://www.amazon.com/Long-Voyage-Home-Autobiography-Sailboats/dp/0997253169)
 [^3]: *Norwegian Wood*. [Amazon](https://www.amazon.com/Norwegian-Vintage-International-Haruki-Murakami/dp/0307744663)
 [^4]: *What I talk about when I talk about running*, [Wikipedia](https://en.wikipedia.org/wiki/What_I_Talk_About_When_I_Talk_About_Running)
+[^5]: *And On That Bombshell*, [Amazon](https://www.amazon.com/And-on-That-Bombshell-audiobook/dp/B016V57ZHS)
+[^6]: *The Wall*, [carturesti.ro](https://carturesti.ro/carte/the-wall-1740589585)
+[^7]: *Novelist as a Vocation*, [Readings.com](https://www.readings.com.au/product/9781529918359/novelist-as-a-vocation--haruki-murakami--2024--9781529918359)
+[^8]: *Super-Frog Saves Tokyo*, [Penguin Books](https://www.penguin.com.au/books/super-frog-saves-tokyo-9781787304710
+)
