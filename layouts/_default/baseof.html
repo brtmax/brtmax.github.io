@@ -14,23 +14,23 @@
 
 <head>
     {{- partial "head.html" . }}
+    <link rel="stylesheet" href="{{ "css/background.css" | relURL }}">
 </head>
 
-{{- if (or (ne .Kind `page` ) (eq .Layout `archives`) (eq .Layout `search`)) }}
 <body class="list" id="top">
-{{- else }}
+<canvas id="bgCanvas"></canvas>
 <body id="top">
-{{- end }}
+<canvas id="bgCanvas"></canvas>
     {{ partialCached "header.html" . .Page -}}
     <main class="main">
         {{- block "main" . }}{{ end }}
     </main>
     {{ partialCached "footer.html" . .Layout .Kind (.Param "hideFooter") (.Param "ShowCodeCopyButtons") -}}
 
+    <script src="{{ "js/background.js" | relURL }}"></script>
 </body>
 
 </html>
-
 
 <style>
 .snowflake {

@@ -1,0 +1,10 @@
+
+/* Light mode content blocks */
+:root {
+    --entry: rgba(255, 255, 255, 0.85); /* semi-transparent white */
+}
+
+/* Dark mode content blocks */
+[data-theme="dark"] {
+    --entry: rgba(20, 20, 20, 0.85); /* semi-transparent dark */
+}

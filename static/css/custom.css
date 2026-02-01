@@ -1,6 +1,6 @@
 .pinned-sidebar-overlay {
     position: fixed;
-    top: 120px;
+    top: 85px;
 
     width: 260px;
     flex: 0 0 260px;
@@ -15,9 +15,14 @@
 
 .main > main,
 main[style] {
+    background: var(--entry);
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
     flex-grow: 1;
     min-width: 0;
     font-family: "Crimson Text", serif !important;
+    border: 1px solid rgba(0, 0, 0, 0.2); 
 }
 
 .pinned-sidebar-overlay h3 {
@@ -81,16 +86,16 @@ main[style] {
     min-width: 0;
 }
 .pinned-sidebar-overlay {
-    font-size: 0.85rem; /* smaller overall text */
-    line-height: 1.4; /* optional for readability */
+    font-size: 0.85rem; 
+    line-height: 1.4; 
 }
 
 .pinned-sidebar-overlay h3 {
-    font-size: 1.2rem; /* slightly smaller headings */
+    font-size: 1.2rem; 
 }
 
 .pinned-sidebar-overlay ul li {
-    font-size: 0.85rem; /* adjust list items */
+    font-size: 0.85rem; 
 }
 
 .logo a {
@@ -114,7 +119,7 @@ main[style] {
 .sidebar-left-overlay {
     display: none;  /* hide initially */
     position: fixed;
-    top: 120px;
+    top: 85px;
     width: 120px;
     left: calc((100vw - var(--main-width)) / 2 - 150px);
     pointer-events: auto;  /* allow clicks */
@@ -143,7 +148,7 @@ main[style] {
     width: 100%;
     height: auto;
     display: block;
-    border-radius: 12px; /* round the gif itself */
+    border-radius: 12px; 
 }
 
 .gif-caption {
