@@ -5,6 +5,7 @@ tags: [chess]
 links: [https://github.com/brtmax/pix2fen]
 summary: "CNN to perform OCR for Chessboard -> FEN"
 ---
+[Link to repo](https://github.com/brtmax/pix2fen)
 
 This mainly solves a problem I had when reading chess books and wanting to replay the puzzles myself. I had to open someboard editor, drag & drop the pieces to get the board state I wanted which took some time. Most of these books don't have a public FEN list since they are under copyright as well. 
 
