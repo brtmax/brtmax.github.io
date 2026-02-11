@@ -2,13 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://brt.fyi/posts/books-2026/</loc>
-    <lastmod>2026-01-01T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://brt.fyi/</loc>
-    <lastmod>2026-01-01T00:00:00+00:00</lastmod>
+    <lastmod>2026-02-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://brt.fyi/tags/chess/</loc>
+    <lastmod>2026-02-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://brt.fyi/posts/pix2fen/</loc>
+    <lastmod>2026-02-10T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://brt.fyi/posts/</loc>
+    <lastmod>2026-02-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://brt.fyi/tags/</loc>
+    <lastmod>2026-02-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://brt.fyi/posts/books-2026/</loc>
     <lastmod>2026-01-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://brt.fyi/posts/dev-notes-2025/</loc>
@@ -42,9 +51,6 @@
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://brt.fyi/posts/ros2-coder-template/</loc>
-    <lastmod>2025-11-28T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://brt.fyi/tags/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://brt.fyi/tags/git/</loc>
