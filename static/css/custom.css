@@ -1,3 +1,12 @@
+:root {
+  --font-family-sans: -apple-system, "BlinkMacSystemFont", "Segoe UI", "Helvetica", "Arial", sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  --font-family-monospace: ui-monospace, "SFMono-Regular", "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", monospace;
+  --font-family-default: var(--font-family-sans);
+}
+
+body {
+  font-family: var(--font-family-default);
+}
 .pinned-sidebar-overlay {
     position: fixed;
     top: 85px;
@@ -21,7 +30,7 @@ main[style] {
     box-shadow: 0 4px 20px rgba(0,0,0,0.1);
     flex-grow: 1;
     min-width: 0;
-    font-family: "Crimson Text", serif !important;
+    font-family: var(--font-family-default);
     border: 1px solid rgba(0, 0, 0, 0.2); 
 }
 
@@ -66,7 +75,7 @@ main[style] {
     transform: none !important;
     opacity: 1 !important;
     transition: none !important;
-    font-family: "Crimson Text", serif !important;
+    font-family: var(--font-family-default);
 }
 
 .layout-2col {
@@ -101,7 +110,7 @@ main[style] {
 .logo a {
     font-size: 24px;
     font-weight: 700;
-    font-family: "Crimson Text", serif !important;
+    font-family: var(--font-family-default);
 }
 
 .nav {
@@ -112,7 +121,7 @@ main[style] {
     margin-inline-start: auto;
     margin-inline-end: auto;
     line-height: var(--header-height);
-    font-family: "Crimson Text", serif !important;
+    font-family: var(--font-family-default);
 }
 
 /* Hide by default on smaller screens */
