@@ -6,6 +6,13 @@ pinned: true
 showToc: false
 summary: "Keeps track of the books read this year."
 ---
+<img src="/images/books-2026/the-anthony-bourdain-reader.jpg"
+             style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
+**The Anthony Bourdain Reader**, by Anthony Bourdain / Kimberly Witherspoon[^9]. This was a difficult one to read. Apparently it came out end of last year which I completely missed, and just now stumbled upon it. It's a mixture of his previous writing, excerpts from novels like *Kitchen Confidential* or *A Cooks Tour* among others, but also some previously unreleased essays. I don't think I have to comment on Bourdains writing, superb as always. Some of the other books released after his death felt a bit (I don't want to say sell-outish) unpassionate? This one instead does feel like original Bourdain and the editing is great. It was a little difficult because it was really the first book of him I read *after* his passing. I read most of his other books almost a decade ago in a flurry for which I don't even remember what started it. Now obviously, he was a distant, famous person and it goes without saying that this is not on the same level of affections as others, and I don't want to express that it is. The feeling is difficult to put into words, but it's a similar feeling to grievance. Maybe partly because he was so relatable, and partly because Anthony belonged to a more optimistic time which very much reflects in his writing. RIP
+
+Sidenote: His (and Nabokovs, and Murakamis, and ...) essays have gotten me to (finally) get a New Yorker subscription as well
+
+
 
 <img src="/images/books-2026/novelist-as-a-vocation.jpg"
              style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
@@ -80,5 +87,6 @@ Also I now have *two* books about frogs!
 [^5]: *And On That Bombshell*, [Amazon](https://www.amazon.com/And-on-That-Bombshell-audiobook/dp/B016V57ZHS)
 [^6]: *The Wall*, [carturesti.ro](https://carturesti.ro/carte/the-wall-1740589585)
 [^7]: *Novelist as a Vocation*, [Readings.com](https://www.readings.com.au/product/9781529918359/novelist-as-a-vocation--haruki-murakami--2024--9781529918359)
-[^8]: *Super-Frog Saves Tokyo*, [Penguin Books](https://www.penguin.com.au/books/super-frog-saves-tokyo-9781787304710
-)
+[^8]: *Super-Frog Saves Tokyo*, [Penguin Books](https://www.penguin.com.au/books/super-frog-saves-tokyo-9781787304710)
+[^9]: *The Anthony Bourdain Reader*, [Amazon.com](https://www.amazon.com/Anthony-Bourdain-Reader/dp/0062863959)
+
