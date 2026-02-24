@@ -6,6 +6,42 @@ pinned: true
 showToc: false
 summary: "Keeps track of the books read this year."
 ---
+<img src="/images/books-2026/the-great-gatsby.jpg"
+             style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
+                 
+**The Great Gatsby**, by F. Scott Fitzgerald[^13]. I feel like I've been *circling around* this book for a long time. Fitzgerald said himself that he had to read “Ode on a Grecian Urn” over a hundred times to really, really get it, and there are many parts that I do not understand yet. "Deceptively simple, or deceptively complex". I really, really like it and look forward to re-reading this over and over again. The writing is unbelievably good, but in such a refined (or cohesive?) way that it seems so fluid and to an extent, even easy. Like when you are watching a Tennis match on TV and the motions flow so effortlessly you'd almost think you could do it yourself (you'd be wrong, of course). Truly a masterpiece. I like this quote about it from the [newstatesman](https://www.newstatesman.com/culture/books/2025/01/how-we-misread-the-great-gatsby) "*If Robert Browning described Heaven as the desire to reach beyond our grasp, Fitzgerald went further, implying that aspiration can remake us, that our capability can be surpassed – and that the measure of art is how far it transcends the limits of its creator.*"
+
+    
+<br>    
+<br>    
+<img src="/images/books-2026/the-defense.jpg"
+             style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
+                 
+**The Luzhin Defense**, by Vladimir Nabokov[^12]. My first book by Nabokov. Superb writing, not that much about actual Chess but that's OK. I was hoping for something uplifting after re-reading some Bourdain, but unfortunately he kills himself at the end too. 
+
+<br>
+<br>
+<br>
+<br>    
+    
+<img src="/images/books-2026/rarotonga.jpg"
+             style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
+                 
+**Rarotonga**, by Christian Williams[^11]. Another one by Christian Williams, and a novel at that. Was a very enjoyable read and very comfortig. I should have saved this one for a vacation read though. I also own this as an Audiobook and I've read some reviews saying that the narrating is bad. While objectively there is an argument to be made about that, in the sense that his narrating is very distinctive, I think most people reading this came from his many other books and his sailing documentaries. And in that case, his narrating just adds to the enjoyment because of the originality of it.  
+
+
+<br>    
+<img src="/images/books-2026/first-person-singular.jpg"
+             style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
+                 
+**First Person Singular**, by Haruki Murakami[^10]. I'd just be repeating myself at this point with all the remakrs about Murakamis writing. I especially liked the part about Baseball.   
+
+
+<br>
+<br>
+<br>
+<br>    
+    
 <img src="/images/books-2026/the-anthony-bourdain-reader.jpg"
              style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
 **The Anthony Bourdain Reader**, by Anthony Bourdain / Kimberly Witherspoon[^9]. This was a difficult one to read. Apparently it came out end of last year which I completely missed, and just now stumbled upon it. It's a mixture of his previous writing, excerpts from novels like *Kitchen Confidential* or *A Cooks Tour* among others, but also some previously unreleased essays. I don't think I have to comment on Bourdains writing, superb as always. Some of the other books released after his death felt a bit (I don't want to say sell-outish) unpassionate? This one instead does feel like original Bourdain and the editing is great. It was a little difficult because it was really the first book of him I read *after* his passing. I read most of his other books almost a decade ago in a flurry for which I don't even remember what started it. Now obviously, he was a distant, famous person and it goes without saying that this is not on the same level of affections as others, and I don't want to express that it is. The feeling is difficult to put into words, but it's a similar feeling to grievance. Maybe partly because he was so relatable, and partly because Anthony belonged to a more optimistic time which very much reflects in his writing. RIP
@@ -89,4 +125,7 @@ Also I now have *two* books about frogs!
 [^7]: *Novelist as a Vocation*, [Readings.com](https://www.readings.com.au/product/9781529918359/novelist-as-a-vocation--haruki-murakami--2024--9781529918359)
 [^8]: *Super-Frog Saves Tokyo*, [Penguin Books](https://www.penguin.com.au/books/super-frog-saves-tokyo-9781787304710)
 [^9]: *The Anthony Bourdain Reader*, [Amazon.com](https://www.amazon.com/Anthony-Bourdain-Reader/dp/0062863959)
-
+[^10]: *First Person Singular*, [Goodreads](https://www.goodreads.com/book/show/54614599-first-person-singular)
+[^11]: *Rarotonga*, [Amazon](https://www.amazon.com/Rarotonga-Novel-Christian-Williams/dp/0997253134)
+[^12]: *The Luzhin Defense*, [Amazon](https://www.amazon.com/Defense-Vladimir-Nabokov/dp/0679727221)
+[^13]: *The Great Gatsby*, [Wikipedia](https://en.wikipedia.org/wiki/The_Great_Gatsby)

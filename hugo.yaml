@@ -6,6 +6,10 @@ pagination:
   pagerSize: 5
 theme: [PaperMod]
 
+author:
+  name: "Max Bretschneider"
+  email: "maxbretschneider [at] mailbox [dot] org"
+
 enableInlineShortcodes: true
 enableRobotsTXT: true
 buildDrafts: false

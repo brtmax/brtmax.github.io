@@ -2,184 +2,184 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Tags on brt.fyi</title>
-    <link>http://localhost:1313/tags/</link>
+    <link>https://brt.fyi/tags/</link>
     <description>Recent content in Tags on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:1313/images/papermod-cover.png</url>
-      <link>http://localhost:1313/images/papermod-cover.png</link>
+      <url>https://brt.fyi/images/papermod-cover.png</url>
+      <link>https://brt.fyi/images/papermod-cover.png</link>
     </image>
-    <generator>Hugo -- 0.155.2</generator>
+    <generator>Hugo -- 0.156.0</generator>
     <language>en</language>
     <copyright>©Max Bretschneider </copyright>
     <lastBuildDate>Tue, 10 Feb 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://brt.fyi/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Chess</title>
-      <link>http://localhost:1313/tags/chess/</link>
+      <link>https://brt.fyi/tags/chess/</link>
       <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/chess/</guid>
+      <guid>https://brt.fyi/tags/chess/</guid>
       <description></description>
     </item>
     <item>
       <title>Algorithms</title>
-      <link>http://localhost:1313/tags/algorithms/</link>
+      <link>https://brt.fyi/tags/algorithms/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/algorithms/</guid>
+      <guid>https://brt.fyi/tags/algorithms/</guid>
       <description></description>
     </item>
     <item>
       <title>C&#43;&#43;</title>
-      <link>http://localhost:1313/tags/c&#43;&#43;/</link>
+      <link>https://brt.fyi/tags/c&#43;&#43;/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/c&#43;&#43;/</guid>
+      <guid>https://brt.fyi/tags/c&#43;&#43;/</guid>
       <description></description>
     </item>
     <item>
       <title>Cloud</title>
-      <link>http://localhost:1313/tags/cloud/</link>
+      <link>https://brt.fyi/tags/cloud/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/cloud/</guid>
+      <guid>https://brt.fyi/tags/cloud/</guid>
       <description></description>
     </item>
     <item>
       <title>Coder</title>
-      <link>http://localhost:1313/tags/coder/</link>
+      <link>https://brt.fyi/tags/coder/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/coder/</guid>
+      <guid>https://brt.fyi/tags/coder/</guid>
       <description></description>
     </item>
     <item>
       <title>Graphs</title>
-      <link>http://localhost:1313/tags/graphs/</link>
+      <link>https://brt.fyi/tags/graphs/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/graphs/</guid>
+      <guid>https://brt.fyi/tags/graphs/</guid>
       <description></description>
     </item>
     <item>
       <title>Robotics</title>
-      <link>http://localhost:1313/tags/robotics/</link>
+      <link>https://brt.fyi/tags/robotics/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/robotics/</guid>
+      <guid>https://brt.fyi/tags/robotics/</guid>
       <description></description>
     </item>
     <item>
       <title>Ros2</title>
-      <link>http://localhost:1313/tags/ros2/</link>
+      <link>https://brt.fyi/tags/ros2/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/ros2/</guid>
+      <guid>https://brt.fyi/tags/ros2/</guid>
       <description></description>
     </item>
     <item>
       <title>Git</title>
-      <link>http://localhost:1313/tags/git/</link>
+      <link>https://brt.fyi/tags/git/</link>
       <pubDate>Thu, 20 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/git/</guid>
+      <guid>https://brt.fyi/tags/git/</guid>
       <description></description>
     </item>
     <item>
       <title>Books</title>
-      <link>http://localhost:1313/tags/books/</link>
+      <link>https://brt.fyi/tags/books/</link>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/books/</guid>
+      <guid>https://brt.fyi/tags/books/</guid>
       <description></description>
     </item>
     <item>
       <title>Movies</title>
-      <link>http://localhost:1313/tags/movies/</link>
+      <link>https://brt.fyi/tags/movies/</link>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/movies/</guid>
+      <guid>https://brt.fyi/tags/movies/</guid>
       <description></description>
     </item>
     <item>
       <title>Music</title>
-      <link>http://localhost:1313/tags/music/</link>
+      <link>https://brt.fyi/tags/music/</link>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/music/</guid>
+      <guid>https://brt.fyi/tags/music/</guid>
       <description></description>
     </item>
     <item>
       <title>Cartography</title>
-      <link>http://localhost:1313/tags/cartography/</link>
+      <link>https://brt.fyi/tags/cartography/</link>
       <pubDate>Sat, 13 Sep 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/cartography/</guid>
+      <guid>https://brt.fyi/tags/cartography/</guid>
       <description></description>
     </item>
     <item>
       <title>Maps</title>
-      <link>http://localhost:1313/tags/maps/</link>
+      <link>https://brt.fyi/tags/maps/</link>
       <pubDate>Sat, 13 Sep 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/maps/</guid>
+      <guid>https://brt.fyi/tags/maps/</guid>
       <description></description>
     </item>
     <item>
       <title>Linux</title>
-      <link>http://localhost:1313/tags/linux/</link>
+      <link>https://brt.fyi/tags/linux/</link>
       <pubDate>Sat, 30 Aug 2025 11:54:29 +0200</pubDate>
-      <guid>http://localhost:1313/tags/linux/</guid>
+      <guid>https://brt.fyi/tags/linux/</guid>
       <description></description>
     </item>
     <item>
       <title>Open Source</title>
-      <link>http://localhost:1313/tags/open-source/</link>
+      <link>https://brt.fyi/tags/open-source/</link>
       <pubDate>Sat, 30 Aug 2025 11:54:29 +0200</pubDate>
-      <guid>http://localhost:1313/tags/open-source/</guid>
+      <guid>https://brt.fyi/tags/open-source/</guid>
       <description></description>
     </item>
     <item>
       <title>Python</title>
-      <link>http://localhost:1313/tags/python/</link>
+      <link>https://brt.fyi/tags/python/</link>
       <pubDate>Mon, 28 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/python/</guid>
+      <guid>https://brt.fyi/tags/python/</guid>
       <description></description>
     </item>
     <item>
       <title>Spotify</title>
-      <link>http://localhost:1313/tags/spotify/</link>
+      <link>https://brt.fyi/tags/spotify/</link>
       <pubDate>Mon, 28 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/spotify/</guid>
+      <guid>https://brt.fyi/tags/spotify/</guid>
       <description></description>
     </item>
     <item>
       <title>Coffee Machine Maintenance</title>
-      <link>http://localhost:1313/tags/coffee-machine-maintenance/</link>
+      <link>https://brt.fyi/tags/coffee-machine-maintenance/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/coffee-machine-maintenance/</guid>
+      <guid>https://brt.fyi/tags/coffee-machine-maintenance/</guid>
       <description></description>
     </item>
     <item>
       <title>Coffee Maker Repair</title>
-      <link>http://localhost:1313/tags/coffee-maker-repair/</link>
+      <link>https://brt.fyi/tags/coffee-maker-repair/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/coffee-maker-repair/</guid>
+      <guid>https://brt.fyi/tags/coffee-maker-repair/</guid>
       <description></description>
     </item>
     <item>
       <title>DIY Repair</title>
-      <link>http://localhost:1313/tags/diy-repair/</link>
+      <link>https://brt.fyi/tags/diy-repair/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/diy-repair/</guid>
+      <guid>https://brt.fyi/tags/diy-repair/</guid>
       <description></description>
     </item>
     <item>
       <title>KBG Select</title>
-      <link>http://localhost:1313/tags/kbg-select/</link>
+      <link>https://brt.fyi/tags/kbg-select/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/kbg-select/</guid>
+      <guid>https://brt.fyi/tags/kbg-select/</guid>
       <description></description>
     </item>
     <item>
       <title>Moccamaster</title>
-      <link>http://localhost:1313/tags/moccamaster/</link>
+      <link>https://brt.fyi/tags/moccamaster/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/moccamaster/</guid>
+      <guid>https://brt.fyi/tags/moccamaster/</guid>
       <description></description>
     </item>
     <item>
       <title>Technivorm</title>
-      <link>http://localhost:1313/tags/technivorm/</link>
+      <link>https://brt.fyi/tags/technivorm/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/technivorm/</guid>
+      <guid>https://brt.fyi/tags/technivorm/</guid>
       <description></description>
     </item>
   </channel>

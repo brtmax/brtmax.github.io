@@ -1,5 +1,6 @@
+
 :root {
-  --font-family-sans: "Helvetica", Arial, sans-serif;
+  --font-family-sans: "Electra", serif;
   --font-family-monospace: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   --font-family-default: var(--font-family-sans);
 }
