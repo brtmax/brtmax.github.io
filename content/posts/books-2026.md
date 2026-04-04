@@ -6,6 +6,17 @@ pinned: true
 showToc: false
 summary: "Keeps track of the books read this year."
 ---
+
+ <img src="/images/books-2026/claudius-the-god.jpg"
+             style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
+                 
+**Claudius The God**, by Robert Graves[^15]. Continuation of *I, Claudius*. Picks up right were *I, Claudius* left off, namely the crowning (if you can call it that) of Claudius as Emperor. Like I said below, Claudius was reluctant and never really wanted the emperorship at all. After Caligula's assassination he was found hiding behind a curtain in the palace, terrified, and the Praetorian Guard essentially dragged him out and declared him emperor. This second part covers his live from that point on until his death. His wife Agrippinilla (Nero's mother) famously poisons him with mushrooms. And Claudius essentially knows it's coming and lets it happen because of his (at that point) nihilistic acceptance. He knows knows that Nero will be a monster, and almost deliberately lets it unfold as a way of making Rome so sick of autocracy that it will finally restore the Republic. After his death, in a "Return of the Jedi" fashion, his ghost watches the senate declare him a god. A perfect end, making this one just as good as *I, Claudius*. 
+
+<img src="/images/books-2026/i-claudius.png"
+             style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
+                 
+**I, Claudius**, by Robert Graves[^14]. I don't want to keep gushing but this one really blew me away, like *all-time favourites* level blew me away. It's the story of (not yet) Emperor Claudius, and how he grew up during Augustus, then Tiberius and finally Caligulas reign ending in Caligulas death and the resulting crowning of Claudius as emperor. Whilst reading it it's easy to fail to notice that Robert Graves wrote it almost 100 years ago. It's best classified as historical fiction, since he wrote it as Claudius' autobiography. Such a joy to read, with so much history and storytelling tied in about all the intrigues and scheming going on. So many enjoyable characters and colourful descriptions. Claudius came into power almost by accident, since he never actually wanted to be emperor. He was discouraged (to say the least) by his surroundings, mostly due to his physical disability and his speech impediment. Thus, he was mostly drawn to his books and studied to become a historian himself. 10/10, one of those books where you slow down once you are past the middlepoint, since you just don't want it to end. 
+ 
 <img src="/images/books-2026/the-great-gatsby.jpg"
              style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
                  
@@ -131,3 +142,5 @@ Also I now have *two* books about frogs!
 [^11]: *Rarotonga*, [Amazon](https://www.amazon.com/Rarotonga-Novel-Christian-Williams/dp/0997253134)
 [^12]: *The Luzhin Defense*, [Amazon](https://www.amazon.com/Defense-Vladimir-Nabokov/dp/0679727221)
 [^13]: *The Great Gatsby*, [Wikipedia](https://en.wikipedia.org/wiki/The_Great_Gatsby)
+[^14]: *I, Claudius*, [Penguin Books](https://www.penguinrandomhouse.com/books/70667/i-claudius-by-robert-graves/#)
+[^15]: *Claudius The God*, [Amazon](https://www.amazon.com/Claudius-God-His-Wife-Messalina/dp/0679725733)
