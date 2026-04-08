@@ -7,6 +7,16 @@ showToc: false
 summary: "Keeps track of the books read this year."
 ---
 
+ <img src="/images/books-2026/goodbye-to-all-that.jpg"
+             style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
+
+**Goodbye To All That**, by Robert Graves [^16]. Claudius might have kicked off a Robert Graves reading marathon for me. Pretty unbelievable that RG could write as well and still full of humour after all the atrocities that he encountered during World War I. It is by no means a depressing book, although with the backdrop it is rightful to assume so at first. This books is his autobiography, at least until his early thirties. He was in the Welsh Battallion and among many other battles fought in the battle of Sommes. When the war was over, after some successfull and some failed other ventures, RG moved to Majorca. This book very much rightfully deserves the claim to be *the* World War 1 novel. I finished it in a very beautiful spot. Sounds very cheesy, but makes you all the more thankful to be able to live more or less without worries and finish a book a nice as this under the bright sun!
+
+ <img src="/images/books-2026/goodbye-to-all-that.jpg"
+             style="float:center; width:520px; margin:0 0 1em 1em; border-radius:8px;">
+<br>
+Now on to his book on Lawrence of Arabia!
+
  <img src="/images/books-2026/claudius-the-god.jpg"
              style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
                  
