@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" dir="auto" data-theme="light">
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=53236&amp;path=livereload" data-no-instant defer></script>
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,16 +16,16 @@
 <meta name="keywords" content="">
 <meta name="description" content="The Moon is a Harsh Mistress">
 <meta name="author" content="">
-<link rel="canonical" href="http://localhost:53236/posts/mike/">
+<link rel="canonical" href="http://localhost:1313/posts/mike/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.d9419833564d122f2ac29dfa57dd5b5295fac2899c3af8dfb995da7d658afe4d.css" integrity="sha256-2UGYM1ZNEi8qwp36V91bUpX6womcOvjfuZXafWWK/k0=" rel="preload stylesheet" as="style">
-<link rel="icon" href="http://localhost:53236/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:53236/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:53236/favicon-32x32.png">
-<link rel="apple-touch-icon" href="http://localhost:53236/apple-touch-icon.png">
-<link rel="mask-icon" href="http://localhost:53236/safari-pinned-tab.svg">
+<link rel="icon" href="http://localhost:1313/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" hreflang="en" href="http://localhost:53236/posts/mike/">
+<link rel="alternate" hreflang="en" href="http://localhost:1313/posts/mike/">
 <noscript>
     <style>
         #theme-toggle,
@@ -60,7 +60,7 @@
 </script>
 
 
-<meta property="og:url" content="http://localhost:53236/posts/mike/">
+<meta property="og:url" content="http://localhost:1313/posts/mike/">
   <meta property="og:site_name" content="brt.fyi">
   <meta property="og:title" content="Mike">
   <meta property="og:description" content="The Moon is a Harsh Mistress">
@@ -69,9 +69,9 @@
     <meta property="article:section" content="posts">
     <meta property="article:published_time" content="2026-04-11T00:00:00+00:00">
     <meta property="article:modified_time" content="2026-04-11T00:00:00+00:00">
-      <meta property="og:image" content="http://localhost:53236/images/papermod-cover.png">
+      <meta property="og:image" content="http://localhost:1313/images/papermod-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="http://localhost:53236/images/papermod-cover.png">
+<meta name="twitter:image" content="http://localhost:1313/images/papermod-cover.png">
 <meta name="twitter:title" content="Mike">
 <meta name="twitter:description" content="The Moon is a Harsh Mistress">
 
@@ -85,13 +85,13 @@
       "@type": "ListItem",
       "position":  1 ,
       "name": "Posts",
-      "item": "http://localhost:53236/posts/"
+      "item": "http://localhost:1313/posts/"
     }, 
     {
       "@type": "ListItem",
       "position":  2 ,
       "name": "Mike",
-      "item": "http://localhost:53236/posts/mike/"
+      "item": "http://localhost:1313/posts/mike/"
     }
   ]
 }
@@ -106,21 +106,21 @@
   "keywords": [
     
   ],
-  "articleBody": "I’ve been working on a PoC for the better part of 6 months now, and there’s been a recent uptick in discussions about similar ideas, mostly originating from “Andrej Kaparthy’s Idea” 1, mainly that there should be a better way to connect personal knowledge bases with LLMs. I wanted to add to the discussion, and elaborate what I think is still missing. No one reads this anyways so what the heck.\nHaving a language model integrated into your “second brain” seems very natural, and can be achieved in a rudimentary way by simply creating some embeddings of your local vault (talking Obsidian here, but any text-based system with a non-proprietary format should work), plugging it together with any LLM of your choice and have it retrieve or create new .md files based on a conversation. That connection is the obvious first part.\nThe harder part, or the less (or more, depending on how you look at it) intuitive one is rethinking the “Chat window” part in this context. The chat window by itself has several disadvantages, which ultimately leads to lost progress on the user trying to learn.\nI. Asking vs. Writing The first and most important one. Some criticism that I often read is that having an llm create these notes makes us write less, and since writing something in your own words means learning, you thereby also learn less. And there is a lot of truth to that in my opinion. However, Writing isn’t precise enough. What is it about the process of writing something that actually makes us learn something? After all just copying something from a book, even if you paraphrase it, won’t make it stick. And that would essentially be what these naive PKMS-LLMs would be doing, a direct consequence of using chat-based LLMs. What actually makes it stick is thinking about what to write: having a critical discourse, evaluating options, reasoning about them, and ultimately understanding and asking questions (which is a form of writing just by itself), either to yourself, or to your sparring partner2. Write the right questions. This is what these models should be teaching you. They should encourage you, the user, to ask the right questions. Only then will you be doing enough critical thinking about a topic to begin to understand it. This is (mostly) what I’ve been working on. More or less an editor view, and a small LLM chat besides it. Very much like your typical coding LLM. The editor contains files that are either open from the PKMS, or that are being created to it. Now you do not write these files yourself, at least not directly. Just like before, the LLM has embeddings and a view of your PKMS, but it can work with these files indirectly through a diff- and commit based. Ask about a topic, discuss it, visually mark sections of questions. These questions will then be used by the model to make suggestions about adaptions to your notes.\nEvaluating options. Discourse, asking, understanding.\nII. Drowning in Information Chat’s have the disadvantage that they can become very large. At least from my personal experience, the answers from my sparring partner LLM when doing research usually are:\n70% boilerplate, “low-calorie” information that is mostly useless. 20% useful, context-dependent, maybe not explained perfectly well. 10% really good, high-calorie, dense with information. Explained in a way that I personally can understand it well. I often have follow up questions about specific parts of an answer that I am very interested in (the 10%). I’ll ask one such follow-up, get an answer, and the chat gets pushed up, hich immediately also pushes up the other specific parts I was interested in, making me loose context after a while and leaving things on the table. This is where the editor mode shines again. Essentially, through the editor, the document gets refined by the questions as you go deeper and research a topic. The editor has a visual mode similar to vim, which let’s you select certain lines or passages in order to ask follow-up questions, mark sections as well explained for future reference, and emphasize your personal interest. All of this (and the inverse, i.e. what you didn’t select) is used as input to essentially distill an entry into your knowledge base (and indirectly through updated preferences) also future entires.\nThrough selecting lines and again, asking good questions, a high-quality document specifically tailored to your interests and your style of explaining will eb created. The contents of the chat do not matter anymore, ultimately won’t even be an incentive to save it. It becomes secondary and becomes a background task.\nEdit: One thing I want to emphasize: You do not want to automate the chat distillation process. That is precisely the part that is valuable in the greater process of learning: thinking about which information is worth keeping, and what can be discarded.\nIII. Personalization Preferences are updated through line selection, but alto through asking questions, emphasizing certain points or marking passages as well-phrased. This is implemented similar to an Agents.md. Metadata per document also contains things such as timestamps per line, and how many times the document has been brought up for review in the past. A similar config file to save other preferences, like style options for certain note types, references, or even templates (Obsidian again), is in place.\nThe whole thing is really more of a UI concern, a lot of the required components exist by themselves, but are used in the wrong context. For better or for worse, AI is here to stay. And if I may make a very careful prognosis: what will have the largest impact in the coming years might not be the models themselves, but how we interact with them, and I think the human learning part is the most important (and the most fun) in all of this. For that purpose I’ve built a system called “Mike” (in reference to Robert Heinlein 3) which does what I’ve described and then some. I’ve been creating a new dataset to support this kind of discourse, along with a new way to create embeddings for such pkms systems. There’s also support for different protocols, Obsidian plugin support, and flash card creation with FSRS. The dataset and embedding model are still a long way off (and will have their own post), but I’ve been fleshing out the UI more and more and am collecting some feedback right now.\nHere’s a small excerpt of the UI, I’m hoping to post some demo this week.\nAndrej Kaparthy’s Tweet ↩︎\nTerm taken from Binaergewitter podcast, essentially your tutor LLM that you bounce ideas back and forth with. ↩︎\nThe Moon is a Harsh Mistress, Robert Heinlein. ↩︎\n",
-  "wordCount" : "1118",
+  "articleBody": "I’ve been working on a PoC for the better part of 6 months now, and there’s been a recent uptick in discussions about similar ideas, mostly originating from “Andrej Kaparthy’s Idea” 1, mainly that there should be a better way to connect personal knowledge bases with LLMs. I wanted to add to the discussion, and elaborate what I think is still missing. No one reads this anyways so what the heck.\nHaving a language model integrated into your “second brain” seems very natural, and can be achieved in a rudimentary way by simply creating some embeddings of your local vault (talking Obsidian here, but any text-based system with a non-proprietary format should work), plugging it together with any LLM of your choice and have it retrieve or create new .md files based on a conversation. That connection is the obvious first part.\nThe harder part, or the less (or more, depending on how you look at it) intuitive one is rethinking the “Chat window” part in this context. The chat window by itself has several disadvantages, which ultimately leads to lost progress on the user trying to learn.\nI. Asking vs. Writing The first and most important one. Some criticism that I often read is that having an llm create these notes makes us write less, and since writing something in your own words means learning, you thereby also learn less. And there is a lot of truth to that in my opinion. However, Writing isn’t precise enough. What is it about the process of writing something that actually makes us learn something? After all just copying something from a book, even if you paraphrase it, won’t make it stick. And that would essentially be what these naive PKMS-LLMs would be doing, a direct consequence of using chat-based LLMs. What actually makes it stick is thinking about what to write: having a critical discourse, evaluating options, reasoning about them, and ultimately understanding and asking questions (which is a form of writing just by itself), either to yourself, or to your sparring partner2. Write the right questions. This is what these models should be teaching you. They should encourage you, the user, to ask the right questions. Only then will you be doing enough critical thinking about a topic to begin to understand it. This is (mostly) what I’ve been working on. More or less an editor view, and a small LLM chat besides it. Very much like your typical coding LLM. The editor contains files that are either open from the PKMS, or that are being created to it. Now you do not write these files yourself, at least not directly. Just like before, the LLM has embeddings and a view of your PKMS, but it can work with these files indirectly through a diff- and commit based. Ask about a topic, discuss it, visually mark sections of questions. These questions will then be used by the model to make suggestions about adaptions to your notes.\nEvaluating options. Discourse, asking, understanding.\nII. Drowning in Information Chat’s have the disadvantage that they can become very large. At least from my personal experience, the answers from my sparring partner LLM when doing research usually are:\n70% boilerplate, “low-calorie” information that is mostly useless. 20% useful, context-dependent, maybe not explained perfectly well. 10% really good, high-calorie, dense with information. Explained in a way that I personally can understand it well. I often have follow up questions about specific parts of an answer that I am very interested in (the 10%). I’ll ask one such follow-up, get an answer, and the chat gets pushed up, hich immediately also pushes up the other specific parts I was interested in, making me loose context after a while and leaving things on the table. This is where the editor mode shines again. Essentially, through the editor, the document gets refined by the questions as you go deeper and research a topic. The editor has a visual mode similar to vim, which let’s you select certain lines or passages in order to ask follow-up questions, mark sections as well explained for future reference, and emphasize your personal interest. All of this (and the inverse, i.e. what you didn’t select) is used as input to essentially distill an entry into your knowledge base (and indirectly through updated preferences) also future entires.\nThrough selecting lines and again, asking good questions, a high-quality document specifically tailored to your interests and your style of explaining will eb created. The contents of the chat do not matter anymore, ultimately won’t even be an incentive to save it. It becomes secondary and becomes a background task.\nEdit: One thing I want to emphasize: You do not want to automate the chat distillation process. That is precisely the part that is valuable in the greater process of learning: thinking about which information is worth keeping, and what can be discarded.\nIII. Personalization Preferences are updated through line selection, but alto through asking questions, emphasizing certain points or marking passages as well-phrased. This is implemented similar to an Agents.md. Metadata per document also contains things such as timestamps per line, and how many times the document has been brought up for review in the past. A similar config file to save other preferences, like style options for certain note types, references, or even templates (Obsidian again), is in place.\nThe whole thing is really more of a UI concern, a lot of the required components exist by themselves, but are used in the wrong context. For better or for worse, AI is here to stay. And if I may make a very careful prognosis: what will have the largest impact in the coming years might not be the models themselves, but how we interact with them, and I think the human learning part is the most important (and the most fun) in all of this. For that purpose I’ve built a system called “Mike” (in reference to Robert Heinlein 3) which does what I’ve described and then some. I’ve been creating a new dataset to support this kind of discourse, along with a new way to create embeddings for such pkms systems. There’s also support for different protocols, Obsidian plugin support, and flash card creation with FSRS. The dataset and embedding model are still a long way off (and will have their own post), but I’ve been fleshing out the UI more and more and am collecting some feedback right now.\nHere’s a small excerpt of the UI, I’m hoping to post some demo this week.\nEdit: Probably also the flashcard idea is worth expanding in it’s own blog post, but the main line is: where FSRS fails for me is the card rating system, human information retrieval (at least for me) does not map to a 1-4 rating system. But the same Q\u0026A discourse idea can be extended here, just have the user answer the cards by actually typing, and then have a small discourse with a “learning” model that can ask you follow-up questions and give a more accurate rating for FSRS than 1-4 (like in Anki). Obviously, this is not for the typical Medical Student Anki card where you have to actually memorize words, but for questions that fall more on the engineering side of things, something where I always felt there’s a gap anyways.\nAndrej Kaparthy’s Tweet ↩︎\nTerm taken from Binaergewitter podcast, essentially your tutor LLM that you bounce ideas back and forth with. ↩︎\nThe Moon is a Harsh Mistress, Robert Heinlein. ↩︎\n",
+  "wordCount" : "1250",
   "inLanguage": "en",
-  "image": "http://localhost:53236/images/papermod-cover.png","datePublished": "2026-04-11T00:00:00Z",
+  "image": "http://localhost:1313/images/papermod-cover.png","datePublished": "2026-04-11T00:00:00Z",
   "dateModified": "2026-04-11T00:00:00Z",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "http://localhost:53236/posts/mike/"
+    "@id": "http://localhost:1313/posts/mike/"
   },
   "publisher": {
     "@type": "Organization",
     "name": "brt.fyi",
     "logo": {
       "@type": "ImageObject",
-      "url": "http://localhost:53236/favicon.ico"
+      "url": "http://localhost:1313/favicon.ico"
     }
   }
 }
@@ -134,7 +134,7 @@
     <header class="header">
     <nav class="nav">
         <div class="logo">
-            <a href="http://localhost:53236/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
+            <a href="http://localhost:1313/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
             <div class="logo-switches">
                 <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
                     <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
@@ -160,12 +160,12 @@
         </div>
         <ul id="menu">
             <li>
-                <a href="http://localhost:53236/about/" title="About">
+                <a href="http://localhost:1313/about/" title="About">
                     <span>About</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:53236/tags/" title="Tags">
+                <a href="http://localhost:1313/tags/" title="Tags">
                     <span>Tags</span>
                 </a>
             </li>
@@ -176,7 +176,7 @@
 
 <article class="post-single">
   <header class="post-header">
-    <div class="breadcrumbs"><a href="http://localhost:53236/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:53236/posts/">Posts</a></div>
+    <div class="breadcrumbs"><a href="http://localhost:1313/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:1313/posts/">Posts</a></div>
     <h1 class="post-title entry-hint-parent">
       Mike
     </h1>
@@ -211,6 +211,7 @@ Preferences are updated through line selection, but alto through asking question
 <hr>
 <p>The whole thing is really more of a UI concern, a lot of the required components exist by themselves, but are used in the wrong context. For better or for worse, AI is here to stay. And if I may make a very careful prognosis: what will have the largest impact in the coming years might not be the models themselves, but how we interact with them, and I think the human learning part is the most important (and the most fun) in all of this. For that purpose I&rsquo;ve built a system called &ldquo;Mike&rdquo; (in reference to Robert Heinlein <sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup>) which does what I&rsquo;ve described and then some. I&rsquo;ve been creating a new dataset to support this kind of discourse, along with a new way to create embeddings for such pkms systems. There&rsquo;s also support for different protocols, Obsidian plugin support, and flash card creation with FSRS. The dataset and embedding model are still a long way off (and will have their own post), but I&rsquo;ve been fleshing out the UI more and more and am collecting some feedback right now.</p>
 <p>Here&rsquo;s a small excerpt of the UI, I&rsquo;m hoping to post some demo this week.</p>
+<p><em>Edit</em>: Probably also the flashcard idea is worth expanding in it&rsquo;s own blog post, but the main line is: where FSRS fails for me is the card rating system, human information retrieval (at least for me) does not map to a 1-4 rating system. But the same Q&amp;A discourse idea can be extended here, just have the user answer the cards by actually typing, and then have a small discourse with a &ldquo;learning&rdquo; model that can ask you follow-up questions and give a more accurate rating for FSRS than 1-4 (like in Anki). Obviously, this is not for the typical Medical Student Anki card where you have to actually <em>memorize</em> words, but for questions that fall more on the engineering side of things, something where I always felt there&rsquo;s a gap anyways.</p>
 <div class="footnotes" role="doc-endnotes">
 <hr>
 <ol>
@@ -233,7 +234,7 @@ Preferences are updated through line selection, but alto through asking question
     <ul class="post-tags">
     </ul>
 <nav class="paginav">
-  <a class="next" href="http://localhost:53236/posts/bx/">
+  <a class="next" href="http://localhost:1313/posts/bx/">
     <span class="title">Next »</span>
     <br>
     <span>bx</span>
