@@ -7,12 +7,12 @@ showToc: false
 summary: "Keeps track of the books read this year."
 ---
 
- <img src="/images/books-2026/goodbye-to-all-that.jpg"
+ <img src="/images/books-2026/goodbye-to-all-that.png"
              style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
 
 **Goodbye To All That**, by Robert Graves [^16]. Claudius might have kicked off a Robert Graves reading marathon for me. Pretty unbelievable that RG could write as well and still full of humour after all the atrocities that he encountered during World War I. It is by no means a depressing book, although with the backdrop it is rightful to assume so at first. This books is his autobiography, at least until his early thirties. He was in the Welsh Battallion and among many other battles fought in the battle of Sommes. When the war was over, after some successfull and some failed other ventures, RG moved to Majorca. This book very much rightfully deserves the claim to be *the* World War 1 novel. I finished it in a very beautiful spot. Sounds very cheesy, but makes you all the more thankful to be able to live more or less without worries and finish a book a nice as this under the bright sun!
 
- <img src="/images/books-2026/goodbye-to-all-that.jpg"
+ <img src="/images/books-2026/goodbye-to-all-that-leaves.jpg"
              style="float:center; width:520px; margin:0 0 1em 1em; border-radius:8px;">
 <br>
 Now on to his book on Lawrence of Arabia!
@@ -26,6 +26,8 @@ Now on to his book on Lawrence of Arabia!
              style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
                  
 **I, Claudius**, by Robert Graves[^14]. I don't want to keep gushing but this one really blew me away, like *all-time favourites* level blew me away. It's the story of (not yet) Emperor Claudius, and how he grew up during Augustus, then Tiberius and finally Caligulas reign ending in Caligulas death and the resulting crowning of Claudius as emperor. Whilst reading it it's easy to fail to notice that Robert Graves wrote it almost 100 years ago. It's best classified as historical fiction, since he wrote it as Claudius' autobiography. Such a joy to read, with so much history and storytelling tied in about all the intrigues and scheming going on. So many enjoyable characters and colourful descriptions. Claudius came into power almost by accident, since he never actually wanted to be emperor. He was discouraged (to say the least) by his surroundings, mostly due to his physical disability and his speech impediment. Thus, he was mostly drawn to his books and studied to become a historian himself. 10/10, one of those books where you slow down once you are past the middlepoint, since you just don't want it to end. 
+
+*Edit:* Forgot to mention this, but while I read this, I often listened to the TES Oblivion soundtrack by Jeremy Soule. Especially "Through the Valleys". Never had a more fitting book & soundtrack combination, it fits very well together.
  
 <img src="/images/books-2026/the-great-gatsby.jpg"
              style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">

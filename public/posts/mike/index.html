@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="light">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>Mike | brt.fyi</title>
+<meta name="keywords" content="">
+<meta name="description" content="The Moon is a Harsh Mistress">
+<meta name="author" content="">
+<link rel="canonical" href="http://localhost:1313/posts/mike/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.d9419833564d122f2ac29dfa57dd5b5295fac2899c3af8dfb995da7d658afe4d.css" integrity="sha256-2UGYM1ZNEi8qwp36V91bUpX6womcOvjfuZXafWWK/k0=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:1313/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="http://localhost:1313/posts/mike/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    }
+
+</script><link rel="stylesheet" href="/css/custom.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    renderMathInElement(document.body, {
+      
+      delimiters: [
+        {left: "$$", right: "$$", display: true},   
+        {left: "\\[", right: "\\]", display: true}, 
+        {left: "$", right: "$", display: false},    
+        {left: "\\(", right: "\\)", display: false} 
+      ],
+      throwOnError: false
+    });
+  });
+</script>
+
+
+<meta property="og:url" content="http://localhost:1313/posts/mike/">
+  <meta property="og:site_name" content="brt.fyi">
+  <meta property="og:title" content="Mike">
+  <meta property="og:description" content="The Moon is a Harsh Mistress">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-04-11T00:00:00+00:00">
+    <meta property="article:modified_time" content="2026-04-11T00:00:00+00:00">
+      <meta property="og:image" content="http://localhost:1313/images/papermod-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="http://localhost:1313/images/papermod-cover.png">
+<meta name="twitter:title" content="Mike">
+<meta name="twitter:description" content="The Moon is a Harsh Mistress">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Posts",
+      "item": "http://localhost:1313/posts/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "Mike",
+      "item": "http://localhost:1313/posts/mike/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Mike",
+  "name": "Mike",
+  "description": "The Moon is a Harsh Mistress",
+  "keywords": [
+    
+  ],
+  "articleBody": "I’ve been working on a PoC for the better part of 6 months now, and there’s been a recent uptick in discussions about similar ideas, mostly originating from “Andrej Kaparthy’s Idea” 1, mainly that there should be a better way to connect personal knowledge bases with LLMs. I wanted to add to the discussion, and elaborate what I think is still missing. No one reads this anyways so what the heck.\nHaving a language model integrated into your “second brain” seems very natural, and can be achieved in a rudimentary way by simply creating some embeddings of your local vault (talking Obsidian here, but any text-based system with a non-proprietary format should work), plugging it together with any LLM of your choice and have it retrieve or create new .md files based on a conversation. That connection is the obvious first part.\nThe harder part, or the less (or more, depending on how you look at it) intuitive one is rethinking the “Chat window” part in this context. The chat window by itself has several disadvantages, which ultimately leads to lost progress on the user trying to learn.\nI. Asking vs. Writing The first and most important one. Some criticism that I often read is that having an llm create these notes makes us write less, and since writing something in your own words means learning, you thereby also learn less. And there is a lot of truth to that in my opinion. However, Writing isn’t precise enough. What is it about the process of writing something that actually makes us learn something? After all just copying something from a book, even if you paraphrase it, won’t make it stick. And that would essentially be what these naive PKMS-LLMs would be doing, a direct consequence of using chat-based LLMs. What actually makes it stick is thinking about what to write: having a critical discourse, evaluating options, reasoning about them, and ultimately understanding and asking questions (which is a form of writing just by itself), either to yourself, or to your sparring partner2. Write the right questions. This is what these models should be teaching you. They should encourage you, the user, to ask the right questions. Only then will you be doing enough critical thinking about a topic to begin to understand it. This is (mostly) what I’ve been working on. More or less an editor view, and a small LLM chat besides it. Very much like your typical coding LLM. The editor contains files that are either open from the PKMS, or that are being created to it. Now you do not write these files yourself, at least not directly. Just like before, the LLM has embeddings and a view of your PKMS, but it can work with these files indirectly through a diff- and commit based. Ask about a topic, discuss it, visually mark sections of questions. These questions will then be used by the model to make suggestions about adaptions to your notes.\nEvaluating options. Discourse, asking, understanding.\nII. Drowning in Information Chat’s have the disadvantage that they can become very large. At least from my personal experience, the answers from my sparring partner LLM when doing research usually are:\n70% boilerplate, “low-calorie” information that is mostly useless. 20% useful, context-dependent, maybe not explained perfectly well. 10% really good, high-calorie, dense with information. Explained in a way that I personally can understand it well. I often have follow up questions about specific parts of an answer that I am very interested in (the 10%). I’ll ask one such follow-up, get an answer, and the chat gets pushed up, hich immediately also pushes up the other specific parts I was interested in, making me loose context after a while and leaving things on the table. This is where the editor mode shines again. Essentially, through the editor, the document gets refined by the questions as you go deeper and research a topic. The editor has a visual mode similar to vim, which let’s you select certain lines or passages in order to ask follow-up questions, mark sections as well explained for future reference, and emphasize your personal interest. All of this (and the inverse, i.e. what you didn’t select) is used as input to essentially distill an entry into your knowledge base (and indirectly through updated preferences) also future entires.\nThrough selecting lines and again, asking good questions, a high-quality document specifically tailored to your interests and your style of explaining will eb created. The contents of the chat do not matter anymore, ultimately won’t even be an incentive to save it. It becomes secondary and becomes a background task.\nEdit: One thing I want to emphasize: You do not want to automate the chat distillation process. That is precisely the part that is valuable in the greater process of learning: thinking about which information is worth keeping, and what can be discarded.\nIII. Personalization Preferences are updated through line selection, but alto through asking questions, emphasizing certain points or marking passages as well-phrased. This is implemented similar to an Agents.md. Metadata per document also contains things such as timestamps per line, and how many times the document has been brought up for review in the past. A similar config file to save other preferences, like style options for certain note types, references, or even templates (Obsidian again), is in place.\nThe whole thing is really more of a UI concern, a lot of the required components exist by themselves, but are used in the wrong context. For better or for worse, AI is here to stay. And if I may make a very careful prognosis: what will have the largest impact in the coming years might not be the models themselves, but how we interact with them, and I think the human learning part is the most important (and the most fun) in all of this. For that purpose I’ve built a system called “Mike” (in reference to Robert Heinlein 3) which does what I’ve described and then some. I’ve been creating a new dataset to support this kind of discourse, along with a new way to create embeddings for such pkms systems. There’s also support for different protocols, Obsidian plugin support, and flash card creation with FSRS. The dataset and embedding model are still a long way off (and will have their own post), but I’ve been fleshing out the UI more and more and am collecting some feedback right now.\nHere’s a small excerpt of the UI, I’m hoping to post some demo this week.\nAndrej Kaparthy’s Tweet ↩︎\nTerm taken from Binaergewitter podcast, essentially your tutor LLM that you bounce ideas back and forth with. ↩︎\nThe Moon is a Harsh Mistress, Robert Heinlein. ↩︎\n",
+  "wordCount" : "1118",
+  "inLanguage": "en",
+  "image": "http://localhost:1313/images/papermod-cover.png","datePublished": "2026-04-11T00:00:00Z",
+  "dateModified": "2026-04-11T00:00:00Z",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "http://localhost:1313/posts/mike/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "brt.fyi",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "http://localhost:1313/favicon.ico"
+    }
+  }
+}
+</script>
+    <link rel="stylesheet" href="/css/background.css">
+</head>
+<body class="list" id="top">
+<canvas id="bgCanvas"></canvas>
+<body id="top">
+<canvas id="bgCanvas"></canvas>
+    <header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="http://localhost:1313/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu">
+            <li>
+                <a href="http://localhost:1313/about/" title="About">
+                    <span>About</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/tags/" title="Tags">
+                    <span>Tags</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    <div class="breadcrumbs"><a href="http://localhost:1313/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:1313/posts/">Posts</a></div>
+    <h1 class="post-title entry-hint-parent">
+      Mike
+    </h1>
+    <div class="post-meta"><span title='2026-04-11 00:00:00 +0000 UTC'>April 11, 2026</span>&nbsp;·&nbsp;<span>6 min</span>
+
+</div>
+  </header> 
+
+  <div class="post-content"><p>I&rsquo;ve been working on a PoC for the better part of 6 months now, and there&rsquo;s been a recent uptick in discussions about similar ideas, mostly originating from &ldquo;Andrej Kaparthy&rsquo;s Idea&rdquo; <sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>, mainly that there should be a better way to connect personal knowledge bases with LLMs. I wanted to add to the discussion, and elaborate what I think is still missing. No one reads this anyways so what the heck.</p>
+<p><img src="/images/mike/the-moon-is-a-harsh-mistress.png"
+style="float:center; width:520px; margin:0 0 1em 1em; border-radius:8px;"></p>
+<p>Having a language model integrated into your &ldquo;second brain&rdquo; seems very natural, and can be achieved in a rudimentary way by simply creating some embeddings of your local vault (talking Obsidian here, but any text-based system with a non-proprietary format should work), plugging it together with any LLM of your choice and have it retrieve or create new .md files based on a conversation. That connection is the obvious first part.</p>
+<p>The harder part, or the less (or more, depending on how you look at it) intuitive one is rethinking the &ldquo;Chat window&rdquo; part in this context. The chat window by itself has several disadvantages, which ultimately leads to lost progress on the user trying to learn.</p>
+<p>I. <em>Asking vs. Writing</em>
+<br>
+The first and most important one. Some criticism that I often read is that having an llm create these notes makes us write less, and since writing something in your own words means learning, you thereby also learn less. And there is a lot of truth to that in my opinion. However, <em>Writing</em> isn&rsquo;t precise enough. What is it about the process of writing something that actually makes us learn something? After all just copying something from a book, even if you paraphrase it, won&rsquo;t make it stick. And that would essentially be what these naive PKMS-LLMs would be doing, a direct consequence of using chat-based LLMs. What actually makes it stick is <em>thinking about what to write</em>: having a critical discourse, evaluating options, reasoning about them, and ultimately understanding and <em>asking questions</em> (which is a form of writing just by itself), either to yourself, or to your sparring partner<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup>. Write the right questions. This is what these models should be teaching <em>you</em>. They should encourage you, the user, to ask the right questions. Only then will you be doing enough critical thinking about a topic to begin to understand it. This is (mostly) what I&rsquo;ve been working on. More or less an editor view, and a small LLM chat besides it. Very much like your typical coding LLM. The editor contains files that are either open from the PKMS, or that are being created to it. Now you do not write these files yourself, at least not directly. Just like before, the LLM has embeddings and a view of your PKMS, but it can work with these files indirectly through a diff- and commit based. Ask about a topic, discuss it, visually mark sections of questions. These questions will then be used by the model to make suggestions about adaptions to your notes.</p>
+<p>Evaluating options. Discourse, asking, understanding.</p>
+<p>II. <em>Drowning in Information</em>
+<br>
+Chat&rsquo;s have the disadvantage that they can become very large. At least from my personal experience, the answers from my sparring partner LLM when doing research usually are:</p>
+<ul>
+<li>70% boilerplate, &ldquo;low-calorie&rdquo; information that is mostly useless.</li>
+<li>20% useful, context-dependent, maybe not explained perfectly well.</li>
+<li>10% really good, high-calorie, dense with information. Explained in a way that I personally can understand it well.</li>
+</ul>
+<p>I often have follow up questions about specific parts of an answer that I am very interested in (the 10%). I&rsquo;ll ask one such follow-up, get an answer, and the chat gets pushed up, hich immediately also pushes up the other <em>specific parts</em> I was interested in, making me loose context after a while and leaving things on the table. This is where the editor mode shines again. Essentially, through the editor, the document gets refined by the questions as you go deeper and research a topic. The editor has a visual mode similar to vim, which let&rsquo;s you select certain lines or passages in order to ask follow-up questions, mark sections as well explained for future reference, and emphasize your personal interest. All of this (and the inverse, i.e. what you <em>didn&rsquo;t</em> select) is used as input to essentially distill an entry into your knowledge base (and indirectly through updated preferences) also future entires.</p>
+<p>Through selecting lines and again, asking <em>good questions</em>, a high-quality document specifically tailored to your interests and your style of explaining will eb created. The <em>contents</em> of the chat do not matter anymore, ultimately won&rsquo;t even be an incentive to save it. It becomes secondary and becomes a background task.</p>
+<p><em>Edit</em>: One thing I want to emphasize: You do <em>not</em> want to automate the chat distillation process. That is precisely the part that is valuable in the greater process of learning: thinking about which information is worth keeping, and what can be discarded.</p>
+<p>III. <em>Personalization</em>
+<br>
+Preferences are updated through line selection, but alto through asking questions, emphasizing certain points or marking passages as well-phrased. This is implemented similar to an <code>Agents.md</code>. Metadata per document also contains things such as timestamps per line, and how many times the document has been brought up for review in the past. A similar config file to save other preferences, like style options for certain note types, references, or even templates (Obsidian again), is in place.</p>
+<hr>
+<p>The whole thing is really more of a UI concern, a lot of the required components exist by themselves, but are used in the wrong context. For better or for worse, AI is here to stay. And if I may make a very careful prognosis: what will have the largest impact in the coming years might not be the models themselves, but how we interact with them, and I think the human learning part is the most important (and the most fun) in all of this. For that purpose I&rsquo;ve built a system called &ldquo;Mike&rdquo; (in reference to Robert Heinlein <sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup>) which does what I&rsquo;ve described and then some. I&rsquo;ve been creating a new dataset to support this kind of discourse, along with a new way to create embeddings for such pkms systems. There&rsquo;s also support for different protocols, Obsidian plugin support, and flash card creation with FSRS. The dataset and embedding model are still a long way off (and will have their own post), but I&rsquo;ve been fleshing out the UI more and more and am collecting some feedback right now.</p>
+<p>Here&rsquo;s a small excerpt of the UI, I&rsquo;m hoping to post some demo this week.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Andrej Kaparthy&rsquo;s Tweet&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>Term taken from Binaergewitter podcast, essentially your tutor LLM that you bounce ideas back and forth with.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:3">
+<p>The Moon is a Harsh Mistress, Robert Heinlein.&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+    </ul>
+<nav class="paginav">
+  <a class="next" href="http://localhost:1313/posts/bx/">
+    <span class="title">Next »</span>
+    <br>
+    <span>bx</span>
+  </a>
+</nav>
+
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>©Max Bretschneider <img src="/images/bookshelf2.png" style="width:100%; height:auto; display:block; margin-top:1em;"></span>  
+
+    <span>
+        <a href="https://github.com/adityatelange/hugo-PaperMod/graphs/contributors" rel="noopener noreferrer" target="_blank">PaperMod Contributors</a>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+<script>
+    document.querySelectorAll('pre > code').forEach((codeblock) => {
+        const container = codeblock.parentNode.parentNode;
+
+        const copybutton = document.createElement('button');
+        copybutton.classList.add('copy-code');
+        copybutton.innerHTML = 'copy';
+
+        function copyingDone() {
+            copybutton.innerHTML = 'copied!';
+            setTimeout(() => {
+                copybutton.innerHTML = 'copy';
+            }, 2000);
+        }
+
+        copybutton.addEventListener('click', (cb) => {
+            if ('clipboard' in navigator) {
+                navigator.clipboard.writeText(codeblock.textContent);
+                copyingDone();
+                return;
+            }
+
+            const range = document.createRange();
+            range.selectNodeContents(codeblock);
+            const selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            try {
+                document.execCommand('copy');
+                copyingDone();
+            } catch (e) { };
+            selection.removeRange(range);
+        });
+
+        if (container.classList.contains("highlight")) {
+            container.appendChild(copybutton);
+        } else if (container.parentNode.firstChild == container) {
+            
+        } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
+            
+            codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.appendChild(copybutton);
+        } else {
+            
+            codeblock.parentNode.appendChild(copybutton);
+        }
+    });
+</script>
+<script src="/js/background.js"></script>
+</body>
+</html>
