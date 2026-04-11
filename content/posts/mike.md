@@ -8,6 +8,8 @@ links: []
 
 I've been working on a PoC for the better part of 6 months now, and there's been a recent uptick in discussions about similar ideas, mostly originating from "Andrej Kaparthy's Idea" [^1], mainly that there should be a better way to connect personal knowledge bases with LLMs. I wanted to add to the discussion, and elaborate what I think is still missing. No one reads this anyways so what the heck.
 
+*Edit*: This is *not* a coding tool, but has a research focus. 
+
  <img src="/images/mike/the-moon-is-a-harsh-mistress.png"
              style="float:center; width:520px; margin:0 0 1em 1em; border-radius:8px;">
 
