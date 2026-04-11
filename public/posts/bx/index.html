@@ -106,8 +106,8 @@
   "keywords": [
     
   ],
-  "articleBody": "1000 lines of output, where is my error?\nAST\nI’ve finally had some time off and could tackle some of the project ideas that always spring up when you are oh so busy with anything else as to be unable to even start them. Most of these are tools for smaller problems I’ve had for a while.\nThe first one is this little tool for C++ development called bx, short for build error extractor. Ironically written in Rust. I’ve always hated chasing down (or up) error lines when compiling something just so I can find out where the error actually occured. In Neovim, I’ve got a plugin which helps me filter through this output, but I wanted to have similar functionality in an editor “agnostic” way, so I’ve built a command line tool to mirror more or less exactly that: wraps around a build command, filters out and categorizes the different lines by tags, and then presents them in a nice, hierarchically structured scheme that you can of course navigate through via vim keybindings.\nIt is pretty rudimentary for now, but I’m planning to add some add-ons that make it “less dumb”. But it can be extended for different compilers and languages pretty easily. Here is an example using Cmake:\nTODO Gif\n",
-  "wordCount" : "212",
+  "articleBody": "1000 lines of output, where is my error?\nI’ve finally had some time off and could tackle some of the project ideas that always spring up when you are oh so busy with anything else as to be unable to even start them. Most of these are tools for smaller problems I’ve had for a while.\nThe first one is this little tool for C++ development called bx, short for build error extractor. Ironically written in Rust. I’ve always hated chasing down (or up) error lines when compiling something just so I can find out where the error actually occured. In Neovim, I’ve got a plugin which helps me filter through this output, but I wanted to have similar functionality in an editor “agnostic” way (like fzf), so I’ve built a command line tool to mirror more or less exactly that: wraps around a build command, filters out and categorizes the different lines by tags, and then presents them in a nice, hierarchically structured scheme that you can of course navigate through via vim keybindings. By pressing “Enter”, you can view more details about an error than the per default 15 lines (all the lines until another marking was found). Ultimately, I do want to rewrite this in Zig just so I can learn that better, and there are many things about the terminal and IO in general that seem fun to learn about.\nIt is pretty rudimentary for now, but I’m planning to add some add-ons that make it “less dumb”. But it can be extended for different compilers and languages pretty easily.\nEdit: Also does Rust and Zig now!\n",
+  "wordCount" : "271",
   "inLanguage": "en",
   "image": "http://localhost:1313/images/papermod-cover.png","datePublished": "2026-04-08T00:00:00Z",
   "dateModified": "2026-04-08T00:00:00Z",
@@ -180,17 +180,21 @@
     <h1 class="post-title entry-hint-parent">
       bx
     </h1>
-    <div class="post-meta"><span title='2026-04-08 00:00:00 +0000 UTC'>April 8, 2026</span>&nbsp;·&nbsp;<span>1 min</span>
+    <div class="post-meta"><span title='2026-04-08 00:00:00 +0000 UTC'>April 8, 2026</span>&nbsp;·&nbsp;<span>2 min</span>
 
 </div>
   </header> 
 
   <div class="post-content"><p><em>1000 lines of output, where is my error?</em></p>
-<p>AST</p>
 <p>I&rsquo;ve finally had some time off and could tackle some of the project ideas that always spring up when you are oh so busy with anything else as to be unable to even start them. Most of these are tools for smaller problems I&rsquo;ve had for a while.</p>
-<p>The first one is this little tool for C++ development called <em>bx</em>, short for build error extractor. Ironically written in Rust. I&rsquo;ve always hated chasing down (or up) error lines when compiling something just so I can find out where the error actually occured. In Neovim, I&rsquo;ve got a plugin which helps me filter through this output, but I wanted to have similar functionality in an editor &ldquo;agnostic&rdquo; way, so I&rsquo;ve built a command line tool to mirror more or less exactly that: wraps around a build command, filters out and categorizes the different lines by tags, and then presents them in a nice, hierarchically structured scheme that you can of course navigate through via vim keybindings.</p>
-<p>It is pretty rudimentary for now, but I&rsquo;m planning to add some add-ons that make it &ldquo;less dumb&rdquo;. But it can be extended for different compilers and languages pretty easily. Here is an example using Cmake:</p>
-<p>TODO Gif</p>
+<p>The first one is this little tool for C++ development called <em>bx</em>, short for build error extractor. Ironically written in Rust. I&rsquo;ve always hated chasing down (or up) error lines when compiling something just so I can find out where the error actually occured. In Neovim, I&rsquo;ve got a plugin which helps me filter through this output, but I wanted to have similar functionality in an editor &ldquo;agnostic&rdquo; way (like fzf), so I&rsquo;ve built a command line tool to mirror more or less exactly that: wraps around a build command, filters out and categorizes the different lines by tags, and then presents them in a nice, hierarchically structured scheme that you can of course navigate through via vim keybindings. By pressing &ldquo;Enter&rdquo;, you can view more details about an error than the per default 15 lines (all the lines until another marking was found). Ultimately, I do want to rewrite this in Zig just so I can learn that better, and there are many things about the terminal and IO in general that seem fun to learn about.</p>
+<figure style="text-align: center;">
+    <img src="/images/bx/bx.gif"
+         alt="Simple example in C++."
+         style="height: auto; width: 600;" />
+</figure>
+<p>It is pretty rudimentary for now, but I&rsquo;m planning to add some add-ons that make it &ldquo;less dumb&rdquo;. But it can be extended for different compilers and languages pretty easily.</p>
+<p><em>Edit</em>: Also does Rust and Zig now!</p>
 
 
   </div>
