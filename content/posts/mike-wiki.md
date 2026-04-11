@@ -1,6 +1,7 @@
 ---
 title: Mike Wiki
 summary: Deep Wiki functionality locally
+draft: true
 date: 2026-04-08
 tags: []
 links: []
