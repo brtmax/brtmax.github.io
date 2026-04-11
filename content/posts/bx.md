@@ -17,9 +17,7 @@ The first one is this little tool for C++ development called *bx*, short for bui
          style="height: auto; width: 600;" />
 </figure>
 
-Another thing you can do is save per project information of the build commands by presetting your build command with `bx --save`. Afterwards, you can just run `bx` in this build directory. 
-
-The `bx` command is then also independent of the actual build location, i.e. it will be executed from root for example no matter where inside of the project you run it from. 
+The `bx` command is also independent of the actual build location, i.e. it will be executed from root for example no matter where inside of the project you run it from. This works by essentially just walking up the directory tree until it finds the `.git` directory. **Git submodules** in this context are something I am still experimenting with. In most of my workflows, I'd want it to default to the actual parent directory (which it does at the moment, since submodules contain `.git` *files*, not `.git` *directories*). For now I've added a `--local-- flag` which is sticky in the sense that it only affects where the file is saved and loaded from. So in a submodule, if you want to build it independently, you'd have run `bx --local`. That's some friction I'm not as happy with right now, I'd be thankful for any suggestions. 
 
 It is pretty rudimentary for now, but I'm planning to add some add-ons that make it "less dumb". But it can be extended for different compilers and languages pretty easily by adapting the `config.toml`
 ```toml
