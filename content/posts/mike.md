@@ -2,6 +2,7 @@
 title: Mike
 summary: The Moon is a Harsh Mistress
 date: 2026-04-11
+draft: true
 tags: []
 links: []
 ---

@@ -14,10 +14,14 @@
 <meta name="robots" content="index, follow">
 <title>brt.fyi</title>
 <meta name="keywords" content="">
-<meta name="description" content="Zig as a programming language.
-Apple
-After complaning endlessly last year about how bad Apple&rsquo;s software has gotten , I&rsquo;ve made the rational decision to go even deeper into the ecosystem by getting a MacBook after my Thinkpad X1 Carbon died on me (RIP).
-To make one thing clear: I really love Apple hardware, I like some of their software, but I despise all the rest of the software. There&rsquo;s some products from Apple that are just so good that I&rsquo;d consider them to be on the Thinkpad-Tier. I also really love a lot of the software that, for whatever reason, is created by people for Apple systems only, those I really did not want to miss out on. I was hoping that Apple would pull a Steve Jobs move and finally unlock the iPad to run a proper terminal, but that didn&rsquo;t happen. Previously, I didn&rsquo;t make the switch to a MacBook because I really love my Arch Linux setup (even that has gotten tedious now tho), but I realized that ultimately, I run most things containerized anyways, and I&rsquo;ve heard very positive things about Apple&rsquo;s virtualization system. So I thought I could benefit of the very powerful (and cheaper(!)) Apple hardware while still having my Linux and also making use of these applications I was missing out on before. I also was able to transfer my whole existing configuration besides the wm and smaller things like iwgtk and zathura almost seamlessly over. It is Unix-based after all. So yeah for now I am very happy! Apple silicon is extremely powerful, the screen is great, the battery is even greater, and I found some very creative applications (more on those later) that I&rsquo;ve had a lot of fun with.">
+<meta name="description" content="FireFox kind of annoys me:
+
+Their AI stuff
+Crashes a lot on me
+General performance, although maybe my expectations are too hight. Also probably not FireFoxes fault, but the websites just being memory hungry.
+
+I&rsquo;ve tried Orion but in the end I stuck to FireFox. But mainly due to one plugin, Tridactyl. Some FireFox plugins should work in Orion, this one does not (there was some reason by Orion).
+Consider supporting by sending a donation.">
 <meta name="author" content="">
 <link rel="canonical" href="http://localhost:1313/posts/dev-notes-2026/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.d9419833564d122f2ac29dfa57dd5b5295fac2899c3af8dfb995da7d658afe4d.css" integrity="sha256-2UGYM1ZNEi8qwp36V91bUpX6womcOvjfuZXafWWK/k0=" rel="preload stylesheet" as="style">
@@ -66,9 +70,8 @@ To make one thing clear: I really love Apple hardware, I like some of their soft
 <meta property="og:url" content="http://localhost:1313/posts/dev-notes-2026/">
   <meta property="og:site_name" content="brt.fyi">
   <meta property="og:title" content="brt.fyi">
-  <meta property="og:description" content="Zig as a programming language.
-Apple After complaning endlessly last year about how bad Apple’s software has gotten , I’ve made the rational decision to go even deeper into the ecosystem by getting a MacBook after my Thinkpad X1 Carbon died on me (RIP).
-To make one thing clear: I really love Apple hardware, I like some of their software, but I despise all the rest of the software. There’s some products from Apple that are just so good that I’d consider them to be on the Thinkpad-Tier. I also really love a lot of the software that, for whatever reason, is created by people for Apple systems only, those I really did not want to miss out on. I was hoping that Apple would pull a Steve Jobs move and finally unlock the iPad to run a proper terminal, but that didn’t happen. Previously, I didn’t make the switch to a MacBook because I really love my Arch Linux setup (even that has gotten tedious now tho), but I realized that ultimately, I run most things containerized anyways, and I’ve heard very positive things about Apple’s virtualization system. So I thought I could benefit of the very powerful (and cheaper(!)) Apple hardware while still having my Linux and also making use of these applications I was missing out on before. I also was able to transfer my whole existing configuration besides the wm and smaller things like iwgtk and zathura almost seamlessly over. It is Unix-based after all. So yeah for now I am very happy! Apple silicon is extremely powerful, the screen is great, the battery is even greater, and I found some very creative applications (more on those later) that I’ve had a lot of fun with.">
+  <meta property="og:description" content="FireFox kind of annoys me:
+Their AI stuff Crashes a lot on me General performance, although maybe my expectations are too hight. Also probably not FireFoxes fault, but the websites just being memory hungry. I’ve tried Orion but in the end I stuck to FireFox. But mainly due to one plugin, Tridactyl. Some FireFox plugins should work in Orion, this one does not (there was some reason by Orion). Consider supporting by sending a donation.">
   <meta property="og:locale" content="en">
   <meta property="og:type" content="article">
     <meta property="article:section" content="posts">
@@ -78,10 +81,14 @@ To make one thing clear: I really love Apple hardware, I like some of their soft
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="http://localhost:1313/images/papermod-cover.png">
 <meta name="twitter:title" content="">
-<meta name="twitter:description" content="Zig as a programming language.
-Apple
-After complaning endlessly last year about how bad Apple&rsquo;s software has gotten , I&rsquo;ve made the rational decision to go even deeper into the ecosystem by getting a MacBook after my Thinkpad X1 Carbon died on me (RIP).
-To make one thing clear: I really love Apple hardware, I like some of their software, but I despise all the rest of the software. There&rsquo;s some products from Apple that are just so good that I&rsquo;d consider them to be on the Thinkpad-Tier. I also really love a lot of the software that, for whatever reason, is created by people for Apple systems only, those I really did not want to miss out on. I was hoping that Apple would pull a Steve Jobs move and finally unlock the iPad to run a proper terminal, but that didn&rsquo;t happen. Previously, I didn&rsquo;t make the switch to a MacBook because I really love my Arch Linux setup (even that has gotten tedious now tho), but I realized that ultimately, I run most things containerized anyways, and I&rsquo;ve heard very positive things about Apple&rsquo;s virtualization system. So I thought I could benefit of the very powerful (and cheaper(!)) Apple hardware while still having my Linux and also making use of these applications I was missing out on before. I also was able to transfer my whole existing configuration besides the wm and smaller things like iwgtk and zathura almost seamlessly over. It is Unix-based after all. So yeah for now I am very happy! Apple silicon is extremely powerful, the screen is great, the battery is even greater, and I found some very creative applications (more on those later) that I&rsquo;ve had a lot of fun with.">
+<meta name="twitter:description" content="FireFox kind of annoys me:
+
+Their AI stuff
+Crashes a lot on me
+General performance, although maybe my expectations are too hight. Also probably not FireFoxes fault, but the websites just being memory hungry.
+
+I&rsquo;ve tried Orion but in the end I stuck to FireFox. But mainly due to one plugin, Tridactyl. Some FireFox plugins should work in Orion, this one does not (there was some reason by Orion).
+Consider supporting by sending a donation.">
 
 
 <script type="application/ld+json">
@@ -110,12 +117,12 @@ To make one thing clear: I really love Apple hardware, I like some of their soft
   "@type": "BlogPosting",
   "headline": "",
   "name": "",
-  "description": "Zig as a programming language.\nApple After complaning endlessly last year about how bad Apple\u0026rsquo;s software has gotten , I\u0026rsquo;ve made the rational decision to go even deeper into the ecosystem by getting a MacBook after my Thinkpad X1 Carbon died on me (RIP).\nTo make one thing clear: I really love Apple hardware, I like some of their software, but I despise all the rest of the software. There\u0026rsquo;s some products from Apple that are just so good that I\u0026rsquo;d consider them to be on the Thinkpad-Tier. I also really love a lot of the software that, for whatever reason, is created by people for Apple systems only, those I really did not want to miss out on. I was hoping that Apple would pull a Steve Jobs move and finally unlock the iPad to run a proper terminal, but that didn\u0026rsquo;t happen. Previously, I didn\u0026rsquo;t make the switch to a MacBook because I really love my Arch Linux setup (even that has gotten tedious now tho), but I realized that ultimately, I run most things containerized anyways, and I\u0026rsquo;ve heard very positive things about Apple\u0026rsquo;s virtualization system. So I thought I could benefit of the very powerful (and cheaper(!)) Apple hardware while still having my Linux and also making use of these applications I was missing out on before. I also was able to transfer my whole existing configuration besides the wm and smaller things like iwgtk and zathura almost seamlessly over. It is Unix-based after all. So yeah for now I am very happy! Apple silicon is extremely powerful, the screen is great, the battery is even greater, and I found some very creative applications (more on those later) that I\u0026rsquo;ve had a lot of fun with.\n",
+  "description": "FireFox kind of annoys me:\nTheir AI stuff Crashes a lot on me General performance, although maybe my expectations are too hight. Also probably not FireFoxes fault, but the websites just being memory hungry. I\u0026rsquo;ve tried Orion but in the end I stuck to FireFox. But mainly due to one plugin, Tridactyl. Some FireFox plugins should work in Orion, this one does not (there was some reason by Orion). Consider supporting by sending a donation.\n",
   "keywords": [
     
   ],
-  "articleBody": "Zig as a programming language.\nApple After complaning endlessly last year about how bad Apple’s software has gotten , I’ve made the rational decision to go even deeper into the ecosystem by getting a MacBook after my Thinkpad X1 Carbon died on me (RIP).\nTo make one thing clear: I really love Apple hardware, I like some of their software, but I despise all the rest of the software. There’s some products from Apple that are just so good that I’d consider them to be on the Thinkpad-Tier. I also really love a lot of the software that, for whatever reason, is created by people for Apple systems only, those I really did not want to miss out on. I was hoping that Apple would pull a Steve Jobs move and finally unlock the iPad to run a proper terminal, but that didn’t happen. Previously, I didn’t make the switch to a MacBook because I really love my Arch Linux setup (even that has gotten tedious now tho), but I realized that ultimately, I run most things containerized anyways, and I’ve heard very positive things about Apple’s virtualization system. So I thought I could benefit of the very powerful (and cheaper(!)) Apple hardware while still having my Linux and also making use of these applications I was missing out on before. I also was able to transfer my whole existing configuration besides the wm and smaller things like iwgtk and zathura almost seamlessly over. It is Unix-based after all. So yeah for now I am very happy! Apple silicon is extremely powerful, the screen is great, the battery is even greater, and I found some very creative applications (more on those later) that I’ve had a lot of fun with.\nMaybe this year I’ll also give Asahi Linux another try again.\nAlso as a side note: the x1 Carbon was 14\"@16:9, but the Mac is now 13,6\"@3:2. Actually an improvement. 14 inch is great, but in 3:2 the actual screen real estate is almost similar, and you have more space vertically which is nicer for coding and writing.\nAft Keyspace very crowded\nAerospace as window manager, missing i3 roots.\nMacOS and their stupid SIP. Just do it on a per application basis.\nApple’s Virtualization layer, performance trade-offs, actually measure it.\nSketchyBar\nFeeeeder\nZathura again, OG but the homebrew version\n",
-  "wordCount" : "389",
+  "articleBody": "FireFox kind of annoys me:\nTheir AI stuff Crashes a lot on me General performance, although maybe my expectations are too hight. Also probably not FireFoxes fault, but the websites just being memory hungry. I’ve tried Orion but in the end I stuck to FireFox. But mainly due to one plugin, Tridactyl. Some FireFox plugins should work in Orion, this one does not (there was some reason by Orion). Consider supporting by sending a donation.\nGit. Somehow a lot of people seem a little frustrated with Git? But\nb4!!\nProtonMail for the same mailing list reasons\nMailing list based development oh well, why?\nGitHub, in reference to Mitchellh’s post to Ghostty leaving GitHub. Although I’ve always been a Gitlab person, I like their CI, There’s no perfect system (sam Zig as a programming language.\ni3 my beloved. I just do not care about display servers or whatever its called\nOSX insert whats your purpose? You SSH into my Linux machine After complaning endlessly last year about how bad Apple’s software has gotten , I’ve made the rational decision to go deeper into the ecosystem by getting a MacBook after my Thinkpad X1 Carbon mostly died on me (RIP).\nTo make one thing clear: I like Apple hardware, I partly like some of their software, but I despise all the rest of the software. There’s some products from Apple that are just so good that I’d consider them to be on the Thinkpad-Tier. There is also a lot of convenience in leaning into the ecosystem at least slightly, AirPods are a good example. I also really love a lot of the software that, for whatever reason, is created by people that do not work for Apple for Apple systems only, those I really did not want to miss out on. I was hoping that Apple would pull a Steve Jobs move and finally unlock the iPad to run a proper terminal, but that didn’t happen. Previously, I didn’t make the switch to a MacBook because I really love my Arch Linux setup (but that has gotten a bit more tedious in the past, although that is part of the fun of it I guess), but I realized that ultimately, I run most things either containerized via ssh on my server anyways, and I’ve heard very positive things about Apple’s virtualization system. So I thought I could benefit of the very powerful (and cheaper(!)) Apple hardware while still having my OS choice and also making use some of the applications I was missing out on before.\nNOT TRUE ANYMORE I also was able to transfer my whole existing configuration besides the wm and smaller things like iwgtk and zathura almost seamlessly over. It is Unix-based after all. So yeah for now I am very happy! Apple silicon is extremely powerful, the screen is great, the battery is even greater, and I found some very creative applications (more on those later) that I’ve had a lot of fun with.\nMaybe this year I’ll also give Asahi Linux another try again.\nAlso as a side note: the x1 Carbon was 14\"@16:9, but the Mac is now 13,6\"@3:2. Actually an improvement. 14 inch is great, but in 3:2 the actual screen real estate is almost similar, and you have more space vertically which is nicer for coding and writing.\nAft Keyspace very crowded\nAerospace as window manager, missing i3 roots.\nMacOS and their stupid SIP. Just do it on a per application basis.\nApple’s Virtualization layer, performance trade-offs, actually measure it.\nSketchyBar\nFeeeeder\nZathura again, OG but the homebrew version\n",
+  "wordCount" : "595",
   "inLanguage": "en",
   "image": "http://localhost:1313/images/papermod-cover.png","datePublished": "2026-04-03T00:00:00Z",
   "dateModified": "2026-04-03T00:00:00Z",
@@ -194,7 +201,7 @@ To make one thing clear: I really love Apple hardware, I like some of their soft
         </svg>
       </span>
     </h1>
-    <div class="post-meta"><span title='2026-04-03 00:00:00 +0000 UTC'>April 3, 2026</span>&nbsp;·&nbsp;<span>2 min</span>
+    <div class="post-meta"><span title='2026-04-03 00:00:00 +0000 UTC'>April 3, 2026</span>&nbsp;·&nbsp;<span>3 min</span>
 
 </div>
   </header> <div class="toc">
@@ -207,7 +214,7 @@ To make one thing clear: I really love Apple hardware, I like some of their soft
   <ul>
     <li>
       <ul>
-        <li><a href="#apple">Apple</a></li>
+        <li><a href="#osx">OSX</a></li>
       </ul>
     </li>
   </ul>
@@ -216,10 +223,29 @@ To make one thing clear: I really love Apple hardware, I like some of their soft
     </details>
 </div>
 
-  <div class="post-content"><p>Zig as a programming language.</p>
-<h3 id="apple">Apple<a hidden class="anchor" aria-hidden="true" href="#apple">#</a></h3>
-<p>After complaning endlessly last year about how bad Apple&rsquo;s software has gotten , I&rsquo;ve made the rational decision to go even deeper into the ecosystem by getting a MacBook after my Thinkpad X1 Carbon died on me (RIP).</p>
-<p>To make one thing clear: I really love Apple hardware, I like <em>some</em> of their software, but I despise all the rest of the software. There&rsquo;s some products from Apple that are just so good that I&rsquo;d consider them to be on the Thinkpad-Tier. I also really love a lot of the software that, for whatever reason, is created by people for Apple systems only, those I really did not want to miss out on. I was hoping that Apple would pull a Steve Jobs move and finally unlock the iPad to run a proper terminal, but that didn&rsquo;t happen. Previously, I didn&rsquo;t make the switch to a MacBook because I really love my Arch Linux setup (even that has gotten tedious now tho), but I realized that ultimately, I run most things containerized anyways, and I&rsquo;ve heard very positive things about Apple&rsquo;s virtualization system. So I thought I could benefit of the very powerful (and cheaper(!)) Apple hardware while still having my Linux and also making use of these applications I was missing out on before. I also was able to transfer my whole existing configuration besides the wm and smaller things like iwgtk and zathura almost seamlessly over. It is Unix-based after all. So yeah for now I am very happy! Apple silicon is extremely powerful, the screen is great, the battery is even greater, and I found some very creative applications (more on those later) that I&rsquo;ve had a lot of fun with.</p>
+  <div class="post-content"><p>FireFox kind of annoys me:</p>
+<ul>
+<li>Their AI stuff</li>
+<li>Crashes a lot on me</li>
+<li>General performance, although maybe my expectations are too hight. Also probably not FireFoxes fault, but the websites just being memory hungry.</li>
+</ul>
+<p>I&rsquo;ve tried Orion but in the end I stuck to FireFox. But mainly due to one plugin, Tridactyl. Some FireFox plugins should work in Orion, this one does not (there was some reason by Orion).
+Consider supporting by sending a donation.</p>
+<hr>
+<p>Git. Somehow a lot of people seem a little frustrated with Git? But</p>
+<hr>
+<p>b4!!</p>
+<p>ProtonMail for the same mailing list reasons</p>
+<p>Mailing list based development oh well, why?</p>
+<p>GitHub, in reference to Mitchellh&rsquo;s post to Ghostty leaving GitHub. Although
+I&rsquo;ve always been a Gitlab person, I like their CI, <em>There&rsquo;s no perfect system</em> (sam
+Zig as a programming language.</p>
+<p>i3 my beloved. I just do not care about display servers or whatever its called</p>
+<h3 id="osx">OSX<a hidden class="anchor" aria-hidden="true" href="#osx">#</a></h3>
+<p><em>insert</em> whats your purpose? You SSH into my Linux machine
+After complaning endlessly last year about how bad Apple&rsquo;s software has gotten , I&rsquo;ve made the rational decision to go deeper into the ecosystem by getting a MacBook after my Thinkpad X1 Carbon mostly died on me (RIP).</p>
+<p>To make one thing clear: I like Apple hardware, I partly like <em>some</em> of their software, but I despise all the rest of the software. There&rsquo;s some products from Apple that are just so good that I&rsquo;d consider them to be on the Thinkpad-Tier. There is also a lot of convenience in leaning into the ecosystem at least slightly, AirPods are a good example. I also really love a lot of the software that, for whatever reason, is created by people that do not work for Apple for Apple systems only, those I really did not want to miss out on. I was hoping that Apple would pull a Steve Jobs move and finally unlock the iPad to run a proper terminal, but that didn&rsquo;t happen. Previously, I didn&rsquo;t make the switch to a MacBook because I really love my Arch Linux setup (but that has gotten a bit more tedious in the past, although that is part of the fun of it I guess), but I realized that ultimately, I run most things either containerized via ssh on my server anyways, and I&rsquo;ve heard very positive things about Apple&rsquo;s virtualization system. So I thought I could benefit of the very powerful (and cheaper(!)) Apple hardware while still having my OS choice and also making use some of the applications I was missing out on before.</p>
+<p>NOT TRUE ANYMORE I also was able to transfer my whole existing configuration besides the wm and smaller things like iwgtk and zathura almost seamlessly over. It is Unix-based after all. So yeah for now I am very happy! Apple silicon is extremely powerful, the screen is great, the battery is even greater, and I found some very creative applications (more on those later) that I&rsquo;ve had a lot of fun with.</p>
 <p>Maybe this year I&rsquo;ll also give Asahi Linux another try again.</p>
 <p>Also as a side note: the x1 Carbon was 14&quot;@16:9, but the Mac is now 13,6&quot;@3:2. Actually an improvement. 14 inch is great, but in 3:2 the actual screen real estate is almost similar, and you have more space vertically which is nicer for coding and writing.</p>
 <p>Aft
