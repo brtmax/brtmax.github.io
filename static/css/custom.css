@@ -5,6 +5,10 @@
   --font-family-default: var(--font-family-sans);
 }
 
+:root[data-theme="dark"] {
+    --theme: rgb(36, 37, 41);
+}
+
 body {
   font-family: var(--font-family-default);
 }
@@ -24,6 +28,7 @@ body {
 }
 
 .main > main,
+.main > article.post-single,
 main[style] {
     background: var(--entry);
     padding: 1rem;
@@ -32,7 +37,7 @@ main[style] {
     flex-grow: 1;
     min-width: 0;
     font-family: var(--font-family-default);
-    border: 1px solid rgba(0, 0, 0, 0.2); 
+    border: 1px solid var(--border);
 }
 
 .pinned-sidebar-overlay h3 {
