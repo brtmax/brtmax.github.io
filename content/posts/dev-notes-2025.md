@@ -23,7 +23,7 @@ I made the transition from X11 to Wayland this year and am now using [Sway](http
 ### Ghostty
 I've really been enjoying [Zig](https://ziglang.org/) as a programming language, and Ghostty is one of my favourite examples of it. [Ghostty](https://ghostty.org) is written in Zig, was announced last year and I have been using it pretty much since it became public. It is very fast, fells solid and the configuration is (refreshingly) simple. 
 
-What I like just as much as the tech is the stance of the creators. It started as a hobby project by Mitchell Hashimoto and now even [non-profit](https://mitchellh.com/writing/ghostty-non-profit). This shift is a really nice statement about how tools like this should be built and maintained. 
+What I like just as much as the tech is the stance of the creators. It started as a hobby project by Mitchell Hashimoto and is now even [non-profit](https://mitchellh.com/writing/ghostty-non-profit). This shift is a really nice statement about how tools like this should be built and maintained. 
 
 *“I believe infrastructure of this kind should be stewarded by a mission-driven, non-commercial entity that prioritizes public benefit over private profit. That structure builds trust, encourages adoption, and creates the space for Ghostty to grow into something genuinely useful and long-lasting.”* - Mitchell Hashimoto
 
@@ -42,7 +42,7 @@ This is what the "main" page layout looks like. All textblocks are embedded mark
 This has worked *very* well for me so far, and is a bliss in combination with the Git plugin and some small scripting to work on multiple devices. I also just love markdown, I can write all my math stuff in Latex and it just renders inline. 
 
 ### Arch & CachyOS
-I use Arch by the way. I switched mainly for the learning aspect of it about 2-3 years ago, but contrary to what I heard up to that point it's suprisingly easy to maintain and things rarely break anymore. If they do, it's not as much a headache as it used to be, since the Wiki is helpful for pretty much everything. The distro itself is the perfect balance for me since basically any combination of tools works and everything can be customized to my needs. Plus, AUR is great. 
+I use Arch by the way. I switched mainly for the learning aspect of it about 2-3 years ago, but contrary to what I heard up to that point it's suprisingly easy to maintain and things rarely break anymore. If they do, it's not as much a headache as it used to be, because there are a lot of helpful sources for pretty much everything that can go wrong. The distro itself is the perfect balance for me since basically any combination of tools works and everything can be customized to my needs. Plus, AUR is great. 
 
 This year I made the decision to try out the Arch-based [Cachy OS](https://cachyos.org/) on my main desktop computer. Compared to default Arch it's very easy to use and especially to install, the out-of-box experience is nicer due to the online installer which let's you choose things like boot manager, desktop env, file system etc. . The main selling point is probably the performance (packages are compiled with architecture-specific flags, + LTO), but I've yet to test this out more aggressively since most of the things I've worked with since already run so fast that I didn't notice the difference. 
 
@@ -59,7 +59,7 @@ You have to pay for it, which raises the question "Why pay for a search engine?"
 [Arxiv](https://arxiv.org/) and (at least until August 2025) PapersWithCode are tools I use a lot to do research or keep up with SOTA things. [RIP PapersWithCode](https://blog.tib.eu/2025/10/02/papers-with-code-went-offline-the-knowledge-doesnt-have-to/).
 
 ## What hasn't worked for me
-#### Cursor/AI tools
+#### Cursor
 Cursor and AI-Code editors in general. I *try* to keep up with new technology like this and while it has worked somewhat well for some smaller tests in the beginning for me, it hasn't for long-term "out-of-distribution" projects. The point where it created more work than it saved approached quicker than expected during my tests, although it worked great for smaller scripting and things like that. While I can't say that I haven't used it, I'm still kind of sceptical overall and see more promise in small-ish local models or even tiny ones for specific tasks. 
 
 #### Proxmox

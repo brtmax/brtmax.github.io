@@ -217,11 +217,11 @@ LLM inference uses:&lt;/p&gt;</description>
       <guid>http://localhost:1313/about/</guid>
       <description>&lt;h3 id=&#34;about-me&#34;&gt;About Me&lt;/h3&gt;
 &lt;img src=&#34;http://localhost:1313/images/profile.png&#34; alt=&#34;Hello! Me and our cat.&#34; width=&#34;200&#34; style=&#34;float: right; margin: 0 0 1em 1em; border-radius: 8px;&#34;&gt;
-Hello! My name is Max Bretschneider, and I am a software engineer from Germany. I am currently pursuing my Master&#39;s Degree in Computer Science with a minor in Math at Karlsruhe Institute of Technology. I work as a student software engineer in Research &amp; Development at Mercedse-Benz AG.&lt;p&gt;&amp;nbsp;&lt;/&gt;
+Hello! My name is Max Bretschneider, and I am a software engineer from Germany. I am currently pursuing my Master&#39;s Degree in Computer Science with a minor in Math at Karlsruhe Institute of Technology. I also work as a student software engineer on cameras and embedded systems.&lt;p&gt;&amp;nbsp;&lt;/&gt;
 &lt;br&gt;
-&lt;p&gt;Detailed CV is available &lt;strong&gt;&lt;a href=&#34;http://localhost:1313/cv/cv.pdf&#34;&gt;here&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Detailed CV is available &lt;strong&gt;&lt;a href=&#34;http://localhost:1313/cv/resume.pdf&#34;&gt;here&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;br&gt;
-&lt;p&gt;This blog contains notes on personal projects, mostly engineering related. I mainly code in C++ and have recently been exploring Haskell. I’ve worked on navigation algorithms for autonomous driving, developed embedded systems for industrial cameras, and contributed to the computer vision team of our university’s robotics club KITcar e.V.
+&lt;p&gt;This blog contains notes on personal projects, mostly engineering related. I mainly code in C++ and have recently been exploring Haskell. I’ve worked on navigation algorithms for autonomous driving, developed embedded systems for industrial cameras, and contributed to the computer vision team of our university’s robotics club KITcar e.V. I love my Linux and have way too many computers (to the regret of my girlfriend).
 .&lt;/p&gt;</description>
     </item>
     <item>
