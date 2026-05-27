@@ -263,3 +263,102 @@ main[style] {
 .impressions-frame:hover .impressions-btn {
     opacity: 1;
 }
+
+/* Publications — subtle, restrained, scholarly */
+.publications {
+    margin: 0.4rem 0;
+}
+
+.publications h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--secondary);
+    margin: 0 0 1rem;
+}
+
+.publications h3 + ol {
+    margin-bottom: 2rem;
+}
+
+.publications ol + h3 {
+    margin-top: 0.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--border);
+}
+
+.publications ol {
+    list-style: none;
+    counter-reset: pub;
+    padding: 0;
+    margin: 0;
+}
+
+.publications ol li {
+    counter-increment: pub;
+    position: relative;
+    padding: 0.55rem 0 0.55rem 2rem;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    border-bottom: 1px dashed var(--border);
+}
+
+.publications ol li:last-child {
+    border-bottom: none;
+}
+
+.publications ol li::before {
+    content: "[" counter(pub) "]";
+    position: absolute;
+    left: 0;
+    top: 0.55rem;
+    color: var(--secondary);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.85rem;
+    opacity: 0.7;
+}
+
+.publications .pub-authors {
+    color: var(--content);
+}
+
+.publications .pub-title {
+    display: block;
+    font-style: italic;
+    color: var(--primary);
+}
+
+.publications .pub-venue {
+    color: var(--secondary);
+    font-size: 0.88rem;
+}
+
+.publications .pub-link {
+    margin-left: 0.4rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--secondary);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.publications .pub-link:hover {
+    color: var(--link);
+    border-bottom-color: var(--link);
+}
+
+.publications .pub-todo {
+    color: var(--secondary);
+    font-style: italic;
+    opacity: 0.6;
+    border-bottom: none;
+    cursor: default;
+}
+
+.publications .pub-todo:hover {
+    color: var(--secondary);
+    border-bottom: none;
+}

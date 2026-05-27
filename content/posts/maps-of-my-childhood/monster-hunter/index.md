@@ -2,7 +2,7 @@
 title: "Monster Hunter Freedom unite"
 date: 2025-11-11
 draft: false 
-_build:
+build:
   list: false
 disableToc: true
 ---

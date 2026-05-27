@@ -1,11 +1,9 @@
 ---
 title: ""
-date: 2025-11-12
-type: "about"
+date: 2025-11-12T00:00:00.000Z
+type: about
 draft: false
 ---
-
-
 ### About Me
 
 <img src="/images/profile.png" alt="Hello! Me and our cat." width="200" style="float: right; margin: 0 0 1em 1em; border-radius: 8px;">
@@ -13,7 +11,7 @@ Hello! My name is Max Bretschneider, and I am a software engineer from Germany. 
 
 <br>
     
-Detailed CV is available **[here](/cv/resume.pdf)**
+Detailed CV is available [**here**](/cv/resume.pdf)
 
 <br>
     
@@ -39,15 +37,15 @@ Video of one of our victories at the [competition](https://caudri-challenge.de/a
     
 ### Research & Interests 
 
-• Tinkering and automating on Linux (Arch, btw), Neovim & OS development
-• `C++`, `Haskell`, `Python` 
-• Robotics & Automation
-• Autonomous Navigation & AI
+- Tinkering and automating on Linux, Neovim & OS development
+- `C++`, `Haskell`, `Python` 
+- Robotics & Automation
+- Autonomous Navigation & AI
 - Imaging & Computer Vision
-• Algorithm Engineering, graphs and type theory
-• 3D Printing (although I am bad at CAD)
+- Algorithm Engineering, graphs and type theory
+- 3D Printing (although I am bad at CAD)
 
 <br>
 Other than that, I love to spend time with my friends and family, play tennis and read a lot of books. Feel free to get in touch!
 
-The name is in reference to the great Antarctica blog [brr.fyi](https://brr.fyi).
+The name of this blog is in reference to the great [brr.fyi](https://brr.fyi).

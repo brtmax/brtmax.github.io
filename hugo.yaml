@@ -33,12 +33,15 @@ languages:
       series: series
     menu:
       main:
-        - name: Tags
-          url: tags/
-          weight: 5
         - name: About
           url: /about/
           weight: 5
+        - name: Tags
+          url: tags/
+          weight: 6
+        - name: Publications
+          url: /publications/
+          weight: 7
         # custom params for each language should be under [langcode].parms - hugo v0.120.0
     outputs:
       - HTML

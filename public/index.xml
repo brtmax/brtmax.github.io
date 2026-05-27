@@ -9,11 +9,31 @@
       <url>http://localhost:1313/images/papermod-cover.png</url>
       <link>http://localhost:1313/images/papermod-cover.png</link>
     </image>
-    <generator>Hugo -- 0.159.2</generator>
+    <generator>Hugo -- 0.162.0</generator>
     <language>en</language>
     <copyright>©Max Bretschneider </copyright>
-    <lastBuildDate>Mon, 25 May 2026 00:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 27 May 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>http://localhost:1313/publications/</link>
+      <pubDate>Wed, 27 May 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publications/</guid>
+      <description>&lt;section class=&#34;publications&#34;&gt;
+&lt;h3&gt;Patents&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;span class=&#34;pub-authors&#34;&gt;Bretschneider, M., Römer, J.&lt;/span&gt; &lt;span class=&#34;pub-title&#34;&gt;Fahrzeug und Verfahren zur Steuerung eines zumindest teilweise automatisiert fahrenden Fahrzeuges&lt;/span&gt; &lt;span class=&#34;pub-venue&#34;&gt;DE 10 2025 113 266 B3, Mercedes-Benz Group AG, granted 2026-04-02&lt;/span&gt; &lt;a class=&#34;pub-link&#34; href=&#34;https://depatisnet.dpma.de/DepatisNet/depatisnet?action=bibdat&amp;docid=DE102025113266B3&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;dpma&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span class=&#34;pub-authors&#34;&gt;Bretschneider, M. et al.&lt;/span&gt; &lt;span class=&#34;pub-title&#34;&gt;Pending publication&lt;/span&gt; &lt;span class=&#34;pub-venue&#34;&gt;Mercedes-Benz Group AG, filed&lt;/span&gt; &lt;span class=&#34;pub-link pub-todo&#34;&gt;link TBD&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span class=&#34;pub-authors&#34;&gt;Bretschneider, M. et al.&lt;/span&gt; &lt;span class=&#34;pub-title&#34;&gt;Pending publication&lt;/span&gt; &lt;span class=&#34;pub-venue&#34;&gt;Mercedes-Benz Group AG, filed&lt;/span&gt; &lt;span class=&#34;pub-link pub-todo&#34;&gt;link TBD&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span class=&#34;pub-authors&#34;&gt;Bretschneider, M. et al.&lt;/span&gt; &lt;span class=&#34;pub-title&#34;&gt;Pending publication&lt;/span&gt; &lt;span class=&#34;pub-venue&#34;&gt;Mercedes-Benz Group AG, filed&lt;/span&gt; &lt;span class=&#34;pub-link pub-todo&#34;&gt;link TBD&lt;/span&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3&gt;Preprints&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;span class=&#34;pub-authors&#34;&gt;Bretschneider, M. et al.&lt;/span&gt; &lt;span class=&#34;pub-title&#34;&gt;TBD&lt;/span&gt; &lt;span class=&#34;pub-venue&#34;&gt;arXiv, Automatisiertes Fahren 2026&lt;/span&gt; &lt;span class=&#34;pub-link pub-todo&#34;&gt;link TBD&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span class=&#34;pub-authors&#34;&gt;Bretschneider, M. et al.&lt;/span&gt; &lt;span class=&#34;pub-title&#34;&gt;TBD&lt;/span&gt; &lt;span class=&#34;pub-venue&#34;&gt;arXiv, AV Security&lt;/span&gt; &lt;span class=&#34;pub-link pub-todo&#34;&gt;link TBD&lt;/span&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/section&gt;</description>
+    </item>
     <item>
       <title>Warm Springs</title>
       <link>http://localhost:1313/posts/warm-springs/</link>
@@ -226,7 +246,7 @@ LLM inference uses:&lt;/p&gt;</description>
 &lt;img src=&#34;http://localhost:1313/images/profile.png&#34; alt=&#34;Hello! Me and our cat.&#34; width=&#34;200&#34; style=&#34;float: right; margin: 0 0 1em 1em; border-radius: 8px;&#34;&gt;
 Hello! My name is Max Bretschneider, and I am a software engineer from Germany. I am currently pursuing my Master&#39;s Degree in Computer Science with a minor in Math at Karlsruhe Institute of Technology. I also work as a student software engineer on cameras and embedded systems.&lt;p&gt;&amp;nbsp;&lt;/&gt;
 &lt;br&gt;
-&lt;p&gt;Detailed CV is available &lt;strong&gt;&lt;a href=&#34;http://localhost:1313/cv/resume.pdf&#34;&gt;here&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Detailed CV is available &lt;a href=&#34;http://localhost:1313/cv/resume.pdf&#34;&gt;&lt;strong&gt;here&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;br&gt;
 &lt;p&gt;This blog contains notes on personal projects, mostly engineering related. I mainly code in C++ and have recently been exploring Haskell. I’ve worked on navigation algorithms for autonomous driving, developed embedded systems for industrial cameras, and contributed to the computer vision team of our university’s robotics club KITcar e.V. I love my Linux and have way too many computers (to the regret of my girlfriend).
 .&lt;/p&gt;</description>

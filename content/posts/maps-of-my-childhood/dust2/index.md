@@ -2,7 +2,7 @@
 title: "Dust2"
 date: 2025-11-11
 draft: true
-_build:
+build:
   list: false
   render: true
 disableToc: true
