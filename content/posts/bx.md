@@ -2,6 +2,7 @@
 title: bx
 summary: A C++ build error extractor
 date: 2026-04-08
+draft: true
 tags: []
 links: []
 ---

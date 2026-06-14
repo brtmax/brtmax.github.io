@@ -3,6 +3,7 @@ title:
 date: 2026-06-06
 tags: []
 summary: About IDEs, LLMs and how we interact with code
+draft: true
 links: []
 ---
 
