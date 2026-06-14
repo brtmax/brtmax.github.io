@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto" data-theme="light">
+<html lang="en" dir="auto" data-theme="dark">
 <head>
 	<meta name="generator" content="Hugo 0.159.2"><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
 
@@ -38,8 +38,8 @@
     </style>
 </noscript>
 <script>
-    if (localStorage.getItem("pref-theme") === "dark") {
-        document.querySelector("html").dataset.theme = 'dark';
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
     }
 
 </script><link rel="stylesheet" href="/css/custom.css">
@@ -261,33 +261,6 @@
         </footer>
     </main>
 
-    <aside class="sidebar-left-overlay">
-    <a href="https://blog.kagi.com/small-web" target="_blank" rel="noopener noreferrer">
-        <img src="https://camo.githubusercontent.com/440fbee9a36502a0bd8ceaaf967bca8f7bfbaaad066e5c06aac269ee5ea89579/68747470733a2f2f6b616769666565646261636b2e6f72672f6173736574732f66696c65732f323032352d31312d32372f313736343235313032372d3335323531312d38387833312d342e676966"
-             alt="Kagi Search GIF">
-    </a>
-    <div class="gif-caption">Humanize the Web ↑</div>
-</aside>
-
-
-      
-    <aside class="pinned-sidebar-overlay">
-        <h3>Pinned Posts</h3>
-        <ul>
-            
-            <li><a href="/posts/books-2026/">Books read in 2026</a></li>
-            
-            <li><a href="/posts/dev-notes-2025/">2025 dev notes</a></li>
-            
-            <li><a href="/posts/oss/">Open Source Summit Europe &amp; Embedded Linux Conference</a></li>
-            
-            <li><a href="/posts/blog-recommendations/">Blog Recommendations</a></li>
-            
-            <li><a href="/posts/books-2025/">Books read in 2025</a></li>
-            
-        </ul>
-    </aside>
-    
 </div>
     </main>
     
@@ -306,64 +279,96 @@
         <path d="M12 6H0l6-6z" />
     </svg>
 </a>
-<aside class="impressions-sidebar">
-    <p class="impressions-heading">Impressions</p>
-    <div class="impressions-frame">
-        <img id="impressions-img" src="" alt="" />
-        <button class="impressions-btn impressions-prev" aria-label="Previous photo">&#8249;</button>
-        <button class="impressions-btn impressions-next" aria-label="Next photo">&#8250;</button>
-    </div>
+
+<aside class="left-rail">
+    <a class="bg-link" href="/posts/prime-flow-field/" title="About this background">
+        <span class="bg-link-formula">&nabla;<sup>&perp;</sup>&psi;</span>
+        <span class="bg-link-label">background</span>
+    </a>
 </aside>
-<script>
-(function () {
-    var images = ["/images/impressions/IMG_0003.jpeg","/images/impressions/IMG_0011.jpeg","/images/impressions/IMG_0013.jpeg","/images/impressions/IMG_0048.jpeg","/images/impressions/IMG_0054.jpeg"];
-    if (!images.length) return;
 
-    for (var i = images.length - 1; i > 0; i--) {
-        var j = Math.floor(Math.random() * (i + 1));
-        var t = images[i]; images[i] = images[j]; images[j] = t;
-    }
 
-    var idx = 0;
-    var el = document.getElementById('impressions-img');
 
-    function show(i, instant) {
-        if (instant) {
-            el.src = images[i];
-            el.onload = function () { el.style.opacity = '1'; el.onload = null; };
-            return;
+<aside class="right-rail">
+    <div class="rail-card">
+        <h3 class="rail-heading">Pinned Posts</h3>
+        <ul class="rail-list">
+            <li><a href="/posts/books-2026/">Books read in 2026</a></li>
+            <li><a href="/posts/dev-notes-2025/">2025 dev notes</a></li>
+            <li><a href="/posts/oss/">Open Source Summit Europe &amp; Embedded Linux Conference</a></li>
+            <li><a href="/posts/blog-recommendations/">Blog Recommendations</a></li>
+            <li><a href="/posts/books-2025/">Books read in 2025</a></li>
+        </ul>
+    </div>
+
+    <a class="rail-card smallweb-card" href="https://blog.kagi.com/small-web"
+       target="_blank" rel="noopener noreferrer">
+        <img src="https://camo.githubusercontent.com/440fbee9a36502a0bd8ceaaf967bca8f7bfbaaad066e5c06aac269ee5ea89579/68747470733a2f2f6b616769666565646261636b2e6f72672f6173736574732f66696c65732f323032352d31312d32372f313736343235313032372d3335323531312d38387833312d342e676966"
+             alt="Kagi Search GIF">
+        <span class="gif-caption">Humanize the Web &uarr;</span>
+    </a>
+    <div class="rail-card photos-card">
+        <a class="rail-heading photos-heading" href="/photos/">Gallery</a>
+        <a class="impressions-frame" href="/photos/" aria-label="Open photo gallery">
+            <img id="impressions-img" src="" alt="" />
+            <button class="impressions-btn impressions-prev" aria-label="Previous photo">&#8249;</button>
+            <button class="impressions-btn impressions-next" aria-label="Next photo">&#8250;</button>
+        </a>
+    </div>
+    <script>
+    (function () {
+        var images = ["/images/impressions/IMG_0003.jpeg","/images/impressions/IMG_0011.jpeg","/images/impressions/IMG_0013.jpeg","/images/impressions/IMG_0048.jpeg","/images/impressions/IMG_0054.jpeg"];
+        if (!images.length) return;
+
+        for (var i = images.length - 1; i > 0; i--) {
+            var j = Math.floor(Math.random() * (i + 1));
+            var t = images[i]; images[i] = images[j]; images[j] = t;
         }
-        el.style.opacity = '0';
-        setTimeout(function () {
-            el.src = images[i];
-            el.style.opacity = '1';
-        }, 800);
-    }
 
-    var timer;
-    function resetTimer() {
-        clearInterval(timer);
-        timer = setInterval(function () {
+        var idx = 0;
+        var el = document.getElementById('impressions-img');
+
+        function show(i, instant) {
+            if (instant) {
+                el.src = images[i];
+                el.onload = function () { el.style.opacity = '1'; el.onload = null; };
+                return;
+            }
+            el.style.opacity = '0';
+            setTimeout(function () {
+                el.src = images[i];
+                el.style.opacity = '1';
+            }, 800);
+        }
+
+        var timer;
+        function resetTimer() {
+            clearInterval(timer);
+            timer = setInterval(function () {
+                idx = (idx + 1) % images.length;
+                show(idx);
+            }, 30000);
+        }
+
+        show(idx, true);
+        resetTimer();
+
+        document.querySelector('.impressions-prev').addEventListener('click', function (e) {
+            e.preventDefault(); e.stopPropagation();
+            idx = (idx - 1 + images.length) % images.length;
+            show(idx);
+            resetTimer();
+        });
+        document.querySelector('.impressions-next').addEventListener('click', function (e) {
+            e.preventDefault(); e.stopPropagation();
             idx = (idx + 1) % images.length;
             show(idx);
-        }, 30000);
-    }
+            resetTimer();
+        });
+    }());
+    </script>
+</aside>
 
-    show(idx, true);
-    resetTimer();
-
-    document.querySelector('.impressions-prev').addEventListener('click', function () {
-        idx = (idx - 1 + images.length) % images.length;
-        show(idx);
-        resetTimer();
-    });
-    document.querySelector('.impressions-next').addEventListener('click', function () {
-        idx = (idx + 1) % images.length;
-        show(idx);
-        resetTimer();
-    });
-}());
-</script>
 
 
 <script>

@@ -52,7 +52,8 @@ params:
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
   # author: ["Me", "You"] # multiple authors
 
-  defaultTheme: light
+  defaultTheme: dark
+  CDNJS: true
   disableShare: true
   # disableThemeToggle: true
   ShowShareButtons: false
@@ -161,6 +162,15 @@ markup:
       unsafe: true
     extensions:
       footnote: true
+      passthrough:
+        enable: true
+        delimiters:
+          block:
+            - ["$$", "$$"]
+            - ["\\[", "\\]"]
+          inline:
+            - ["$", "$"]
+            - ["\\(", "\\)"]
   highlight:
     noClasses: false
 

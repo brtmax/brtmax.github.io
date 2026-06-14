@@ -1,0 +1,95 @@
+{{- $imgExts := slice ".jpg" ".jpeg" ".png" ".webp" ".gif" ".avif" }}
+{{- $allFiles := readDir "static/images/impressions" }}
+{{- $images := slice }}
+{{- range $allFiles }}
+  {{- if not .IsDir }}
+    {{- $ext := lower (path.Ext .Name) }}
+    {{- if in $imgExts $ext }}
+      {{- $images = $images | append (printf "/images/impressions/%s" .Name) }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- $pinned := where .Site.RegularPages "Params.pinned" true }}
+
+<aside class="right-rail">
+    {{- if $pinned }}
+    <div class="rail-card">
+        <h3 class="rail-heading">Pinned Posts</h3>
+        <ul class="rail-list">
+            {{- range $pinned }}
+            <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+            {{- end }}
+        </ul>
+    </div>
+    {{- end }}
+
+    <a class="rail-card smallweb-card" href="https://blog.kagi.com/small-web"
+       target="_blank" rel="noopener noreferrer">
+        <img src="https://camo.githubusercontent.com/440fbee9a36502a0bd8ceaaf967bca8f7bfbaaad066e5c06aac269ee5ea89579/68747470733a2f2f6b616769666565646261636b2e6f72672f6173736574732f66696c65732f323032352d31312d32372f313736343235313032372d3335323531312d38387833312d342e676966"
+             alt="Kagi Search GIF">
+        <span class="gif-caption">Humanize the Web &uarr;</span>
+    </a>
+
+    {{- if and $images .IsHome }}
+    <div class="rail-card photos-card">
+        <a class="rail-heading photos-heading" href="/photos/">Gallery</a>
+        <a class="impressions-frame" href="/photos/" aria-label="Open photo gallery">
+            <img id="impressions-img" src="" alt="" />
+            <button class="impressions-btn impressions-prev" aria-label="Previous photo">&#8249;</button>
+            <button class="impressions-btn impressions-next" aria-label="Next photo">&#8250;</button>
+        </a>
+    </div>
+    <script>
+    (function () {
+        var images = {{ $images | jsonify | safeJS }};
+        if (!images.length) return;
+
+        for (var i = images.length - 1; i > 0; i--) {
+            var j = Math.floor(Math.random() * (i + 1));
+            var t = images[i]; images[i] = images[j]; images[j] = t;
+        }
+
+        var idx = 0;
+        var el = document.getElementById('impressions-img');
+
+        function show(i, instant) {
+            if (instant) {
+                el.src = images[i];
+                el.onload = function () { el.style.opacity = '1'; el.onload = null; };
+                return;
+            }
+            el.style.opacity = '0';
+            setTimeout(function () {
+                el.src = images[i];
+                el.style.opacity = '1';
+            }, 800);
+        }
+
+        var timer;
+        function resetTimer() {
+            clearInterval(timer);
+            timer = setInterval(function () {
+                idx = (idx + 1) % images.length;
+                show(idx);
+            }, 30000);
+        }
+
+        show(idx, true);
+        resetTimer();
+
+        document.querySelector('.impressions-prev').addEventListener('click', function (e) {
+            e.preventDefault(); e.stopPropagation();
+            idx = (idx - 1 + images.length) % images.length;
+            show(idx);
+            resetTimer();
+        });
+        document.querySelector('.impressions-next').addEventListener('click', function (e) {
+            e.preventDefault(); e.stopPropagation();
+            idx = (idx + 1) % images.length;
+            show(idx);
+            resetTimer();
+        });
+    }());
+    </script>
+    {{- end }}
+</aside>

@@ -118,19 +118,6 @@ $paginator := .Paginate $pages }}
         {{- end }}
     </main>
 
-    {{ partial "sidebar-left.html" . }}
-
-    {{/* Pinned Sidebar Overlay */}} {{ $pinned := where .Site.RegularPages
-    "Params.pinned" true }} {{ if $pinned }}
-    <aside class="pinned-sidebar-overlay">
-        <h3>Pinned Posts</h3>
-        <ul>
-            {{ range $pinned }}
-            <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
-            {{ end }}
-        </ul>
-    </aside>
-    {{ end }}
 </div>
 
 {{- end }}{{/* end profileMode */}} {{- end }}{{- /* end main */ -}}

@@ -2,16 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-06-14T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/math/</loc>
+    <lastmod>2026-06-14T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-06-14T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/prime-flow-field/</loc>
+    <lastmod>2026-06-14T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/</loc>
+    <lastmod>2026-06-14T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/posts/losing-context/</loc>
     <lastmod>2026-06-06T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/zurihac-2026/</loc>
-    <lastmod>2026-06-06T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/</loc>
-    <lastmod>2026-06-06T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/</loc>
     <lastmod>2026-06-06T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/publications/</loc>
@@ -21,9 +30,6 @@
     <lastmod>2026-05-25T00:00:00+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/neovim/</loc>
-    <lastmod>2026-05-25T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/</loc>
     <lastmod>2026-05-25T00:00:00+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/warm-springs/</loc>
@@ -216,6 +222,8 @@
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/dotfiles/</loc>
+  </url><url>
+    <loc>http://localhost:1313/photos/</loc>
   </url><url>
     <loc>http://localhost:1313/search/</loc>
   </url><url>

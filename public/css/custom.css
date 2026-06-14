@@ -29,17 +29,30 @@ body {
     z-index: 10;
 }
 
-.main > main,
+/* Frosted-glass reading panels: translucent + blurred so the flow field
+   shows through, with the bright filaments smearing behind the text. */
 .main > article.post-single,
-main[style] {
-    background: var(--entry);
-    padding: 1rem;
-    border-radius: 10px;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
-    flex-grow: 1;
-    min-width: 0;
+.post-entry,
+.first-entry.home-info {
+    background: color-mix(in srgb, var(--entry) 80%, transparent) !important;
+    backdrop-filter: blur(22px) saturate(170%);
+    -webkit-backdrop-filter: blur(22px) saturate(170%);
+    border: 1px solid color-mix(in srgb, var(--border) 85%, transparent);
+    border-radius: 12px;
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.35);
+    padding: 1.25rem 1.5rem;
     font-family: var(--font-family-default);
-    border: 1px solid var(--border);
+}
+
+/* The home column wrapper itself stays fully see-through, so the panels
+   above float as separate glass cards over the background (no double layer). */
+main[style] {
+    background: transparent !important;
+    border: none;
+    box-shadow: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    min-width: 0;
 }
 
 .pinned-sidebar-overlay h3 {
@@ -361,4 +374,158 @@ main[style] {
 .publications .pub-todo:hover {
     color: var(--secondary);
     border-bottom: none;
+}
+
+/* ----------------------------------------------------------------------
+   Side rails (left: background link; right: pinned, smallweb, photos)
+   Rendered from extend_footer.html so they sit outside .main.
+---------------------------------------------------------------------- */
+.left-rail,
+.right-rail {
+    position: fixed;
+    top: 85px;
+    display: none;
+    flex-direction: column;
+    gap: 16px;
+    z-index: 10;
+}
+
+@media screen and (min-width: 1300px) {
+    .left-rail,
+    .right-rail { display: flex; }
+}
+
+.right-rail {
+    width: 230px;
+    right: calc((100vw - var(--main-width)) / 2 - 270px);
+    max-height: calc(100vh - 110px);
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+.right-rail::-webkit-scrollbar { display: none; }
+
+.left-rail {
+    width: 200px;
+    left: calc((100vw - var(--main-width)) / 2 - 250px);
+}
+
+.rail-card {
+    background: color-mix(in srgb, var(--entry) 70%, transparent);
+    backdrop-filter: blur(10px) saturate(120%);
+    -webkit-backdrop-filter: blur(10px) saturate(120%);
+    border: 1px solid color-mix(in srgb, var(--border) 55%, transparent);
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+    padding: 14px 16px;
+    transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+a.rail-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+a.rail-card:hover {
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.4);
+    border-color: color-mix(in srgb, var(--link) 60%, transparent);
+}
+
+.rail-heading {
+    margin: 0 0 10px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--primary);
+    border-bottom: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
+    padding-bottom: 6px;
+}
+.rail-list { list-style: none; padding: 0; margin: 0; }
+.rail-list li { margin-bottom: 8px; font-size: 0.85rem; line-height: 1.4; }
+.rail-list li:last-child { margin-bottom: 0; }
+.rail-list a { color: var(--content); text-decoration: none; transition: color 0.2s; }
+.rail-list a:hover { color: var(--link); text-decoration: underline; }
+
+/* smallweb / kagi card — shrink-wrap the box to the small button */
+.smallweb-card {
+    align-self: center;
+    width: auto;
+    max-width: max-content;
+    padding: 8px 10px;
+    text-align: center;
+}
+.smallweb-card img {
+    width: auto;
+    max-width: 96px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 6px;
+}
+.smallweb-card .gif-caption { margin-top: 4px; }
+
+/* photos gallery page */
+.photos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+    margin-top: 1rem;
+}
+.photo-item {
+    margin: 0;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 8px;
+    cursor: pointer;
+    background: var(--tertiary);
+}
+.photo-item a { display: block; width: 100%; height: 100%; }
+.photo-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease !important;
+}
+.photo-item:hover img { transform: scale(1.05) !important; }
+
+/* photos card */
+.photos-card { padding: 10px; }
+.photos-card .rail-heading {
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-align: center;
+    color: var(--secondary);
+    border-bottom: none;
+    padding-bottom: 0;
+}
+.photos-card .photos-heading {
+    display: block;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+.photos-card .photos-heading:hover { color: var(--primary); }
+.photos-card .impressions-frame {
+    display: block;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* background-function link — deliberately subtle so it doesn't fight the background */
+.bg-link {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 7px;
+    text-decoration: none;
+    color: var(--secondary);
+    opacity: 0.55;
+    transition: opacity 0.2s ease, color 0.2s ease;
+}
+.bg-link:hover { opacity: 1; color: var(--primary); }
+.bg-link-formula {
+    font-family: var(--font-family-monospace);
+    font-size: 0.95rem;
+}
+.bg-link-label {
+    font-size: 0.8rem;
+    letter-spacing: 0.02em;
 }
