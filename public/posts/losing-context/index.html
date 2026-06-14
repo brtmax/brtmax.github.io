@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="light">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>brt.fyi</title>
+<meta name="keywords" content="">
+<meta name="description" content="About IDEs, LLMs and how we interact with code">
+<meta name="author" content="">
+<link rel="canonical" href="http://localhost:1313/posts/losing-context/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.d9419833564d122f2ac29dfa57dd5b5295fac2899c3af8dfb995da7d658afe4d.css" integrity="sha256-2UGYM1ZNEi8qwp36V91bUpX6womcOvjfuZXafWWK/k0=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:1313/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="http://localhost:1313/posts/losing-context/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    }
+
+</script><link rel="stylesheet" href="/css/custom.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    renderMathInElement(document.body, {
+      
+      delimiters: [
+        {left: "$$", right: "$$", display: true},   
+        {left: "\\[", right: "\\]", display: true}, 
+        {left: "$", right: "$", display: false},    
+        {left: "\\(", right: "\\)", display: false} 
+      ],
+      throwOnError: false
+    });
+  });
+</script>
+
+
+<meta property="og:url" content="http://localhost:1313/posts/losing-context/">
+  <meta property="og:site_name" content="brt.fyi">
+  <meta property="og:title" content="brt.fyi">
+  <meta property="og:description" content="About IDEs, LLMs and how we interact with code">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-06-06T00:00:00+00:00">
+    <meta property="article:modified_time" content="2026-06-06T00:00:00+00:00">
+      <meta property="og:image" content="http://localhost:1313/images/papermod-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="http://localhost:1313/images/papermod-cover.png">
+<meta name="twitter:title" content="">
+<meta name="twitter:description" content="About IDEs, LLMs and how we interact with code">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Posts",
+      "item": "http://localhost:1313/posts/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "",
+      "item": "http://localhost:1313/posts/losing-context/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "",
+  "name": "",
+  "description": "About IDEs, LLMs and how we interact with code",
+  "keywords": [
+    
+  ],
+  "articleBody": "I do not really get all the AI doom recently, actually both sides of the discussion have gotten on my nerves a lot. There seem to be only two valid opinions:\neither AI-assisted tooling is the antichrist OR retardmaxxing TODO (TM, Mitchell Hashimoto) and just shipping non-verified vibecoded increments to production IMO some of the ill feeling that causes the first view comes from a false sense of proudness and an elitist attitude in (for most people) exotic technology learned proudly through many years of hard work. This technology, and thus some of the valor that came from being able to work with it, is now possibly being replaced, which is scary and explains this reaction somewhat. At the very least it is something that I have to admit to being definitly guilty off to some extent. Two years ago in my dev notes I’ve written that I am not using AI tools much, which was true, but I was almost forcing myself to not use them. The much healthier thing would have been to drop the fear and tinker and experiment with them.\nI have since realized that it mirrors most of the tech I enjoy, and that it can be a lot of fun to start thinking about how the current generation and upcoming generation of technologies can be incorporated in the tools we do use, and perhaps how they can even replace some of them.\nI’ve written about an idea for a Wiki language model thing in the past (since archived). In that particular PoC think I failed to formulate what was missing in current tooling and what it was trying to achieve instead. I now had sufficient time to experiment with the idea some more and think I can at least somewhat formulate this in a more precise way. You could say the idea was distilled some more.\nFundamentally to me, repeatedly asking questions remains the most valuable part of the AI adoption journey. Not only that, but having a sparring partner that adapts and learns how to discuss ideas in ways that fit me is very nice. Nevertheless, in that regard, there is still a lot of low hanging fruits TODO picture of a low hanging fruit that can improve this drastically. In the long run (or short ^2 TODO GEMINI) I believe this will mainly be applied through various new forms of IDEs. For the question asking aspect of it, I believe the user should be forced (encouraged :^)) to ask good questions. Even if it’s just the computer reading them, I think formatting and phrasing them neatly serves yourself more than anyone else and by thinking about how to phrase a question we explore the problem deeper TODO cite Literature. TODO Cite Peter Beck. Some go as far as advocating for a ditch the chatbot\" approach (TODO ^1, nethertheless great post with a lot of value imo), which is something I strongly disagree with. (Re-)Formulating our ideas, thoughts and questions in the end is the load-bearing part.\nSo a my ideal IDE of the future should keep the question asking part center stage, at least on the same level as the code itself (I like what Nymbalist is doing there, keeping it in a tab on the same level).\nNow up until now, this change is mostly UI, which does not make it less important, but which is arguably easier to implement since it can be switched out quicker. The really difficult, systematic part of this hybrid approach is handling the context, both for the model and for the engineer. To reiterate: by losing context I mean two things:\nI. The model gets restricted by an ever growing amount of tokens and starts forgetting things (i.e. dropping out of context) and hallucinating. II. Things get drowned out in too much noise. One long message follows the next in a very homogeneous looking chatbot that makes it nearly impossible to address every “spark” that comes up in a discussion, thereby making the person using it essentially involuntarily discarding some good points/ideas.\nChanges over the first iteration of Mike The first iteration did not make the distinction between these modes of working clear enough. When do we work in text? What text? I pretty much assumed that using it, I would just start chatting and something would be created that then gets iterated over. Now the iteration idea was good, but the something part of it wasn’t.\nA Document-First Approach Through a recent post on Hackernews TODO CITE I found some very interesting literature TODO CITE about the effectiveness of using multiple agents to cross-reference Pull Requests. The post included a very similar iterative approach, although more agent-centered.\nEssentially it contained the idea that a central document could be used to perform cross-referencing of code changes across different agents, and then distil it to more concrete steps. That last part was very similar to what I was working on in “Mike”.\nSo I played around with that idea some more and think that this puzzle piece improves the functionality greatly. Make it document first, but generalize this across templates and across different scopes of context that have their own agent (TODO right word?).\nDocument first -\u003e creates chapters, then one agent per chapter with one larger orchestrating one. Although agent is the wrong word, maybe one “context window”. Call this part the “Canvas” and have it live inside of your repository, with a global configuration containing personalized templates. This Canvas thus lives right next to the code, probably in some subdirectory of the project root. That way, we’d have access to everything: files, git history, architecture. The way it could be used would be very similar to git, with an init command that sets it up (then you could choose between pre-made configured patterns and a default version from the global configuration).\nWorking Process\nWrite the initial document. Base this on templates (see below). Canvas init detects the document, configures the provider and IDE integration, then initializes the workflow based on and opens it with that in it’s project root. Base discussion off of that, or continue based on prior history. Continuing work happens with the Canvas and the code side by side in the same directory. Keep in Git history if you want TODO NOTE ON BOTTOM=(I know there is some discussion on the value of the chat history being kept as well (although I personally have no opinion on that).) Naturally iterate over the document: mark passages and refer to that, write things inline in the document. Answers come locally in the text directly, instead of in a waterfall of lines of chat output that you have to scroll through and remember and whatnot. Since the answers are mostly locally within the document, very little gets repeated, but the contest are sitll improved. Should save a massive amount of tokens as well.\nCall this “Canvas”. From a design standpoint this is a lot of fun. I like the saying that every project is just an excuse to get more tools. This seems fitting, although then again the project is in itself a tool. It feels a lot like configuring Neovim, just on a higher level of abstraction. For example: Neovim has snippets, meaning you essentially write bits of code you commonly use into a file somewhere in your Neovim configuration along with a name for it. Then, when writing code, you can write that name and have it automatically be replaced by the respective snippet. It even has placeholders. For me it was always a lot of fun to really optimize certain (mostly small) functions, essentially building blocks/modules, and then adding them to my Neovim snippets collection. That was/is kind of my toolbox that I take with me B).\nIn Factorio you have the same idea, namely Blueprints: have a small, modular component, build it to your satisfaction with your custom configurations applied, then blueprint it and reuse wherever.\nTODO Blueprint gif.\nSome example of the many ways this can be used already exist, TODO CLAUDE.md files that contain good C++ practices are an easy one. But this is not limited to “just” the coding aspect. This can be templated in many ways, for example over different programming languages, different stages of a project, or completely different tasks (i.e. research vs. development).\nAlso, this can probably be very easily integrated into all the existing IDEs, via a plugin system or just prompt injection (same thing TODO). An actual ideal IDE would have appropriate UI elements as well, e.g. linking the relevant parts of the Canvas document to code that is open. And for the not losing context part: I think it is vital to be able to make comments and ask questions inline in the document.\nTODO Tony Stark Gif.\nSomething interesting to think about UI wise is how to deal with these “subdiscussions” TODO unify vocabulary. Document first, meaning we have a folder with some .md structure, each locally and small enough to contain a single issue (design decision, bug, …) that is discussed with one agent (they do share context?). New issues raised should open/create a new one. So you’d just work through all the open ones, which sounds reasonable enough. But there would need to be one way to bring these to the forefront. Maybe just some queue with blinking tabs for new ones, they all require responses until all passages are marked as RESOLVED in that document. By that I mean, these documents themselves of course have a structure, and passages in those documents should be tagged with NEW, UNRESOLVED, RESOLVED (TBD)… . Then how to integrate that again in a unified way? Have an “integrate” button that collects all new changes and goes about an iteration of their application.\n^2: Gemini. Google changed it overnight drastically, which made a lot of people angry. Reminds us again to own our tools. TODO\n",
+  "wordCount" : "1653",
+  "inLanguage": "en",
+  "image": "http://localhost:1313/images/papermod-cover.png","datePublished": "2026-06-06T00:00:00Z",
+  "dateModified": "2026-06-06T00:00:00Z",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "http://localhost:1313/posts/losing-context/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "brt.fyi",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "http://localhost:1313/favicon.ico"
+    }
+  }
+}
+</script>
+    <link rel="stylesheet" href="/css/background.css">
+</head>
+<body class="list" id="top">
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
+    <header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="http://localhost:1313/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu">
+            <li>
+                <a href="http://localhost:1313/about/" title="About">
+                    <span>About</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/tags/" title="Tags">
+                    <span>Tags</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/publications/" title="Publications">
+                    <span>Publications</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    <div class="breadcrumbs"><a href="http://localhost:1313/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:1313/posts/">Posts</a></div>
+    <h1 class="post-title entry-hint-parent">
+      
+    </h1>
+    <div class="post-meta"><span title='2026-06-06 00:00:00 +0000 UTC'>June 6, 2026</span>&nbsp;·&nbsp;<span>8 min</span>
+
+</div>
+  </header> <div class="toc">
+    <details  open>
+        <summary accesskey="c" title="(Alt + C)">
+            <span class="details">Table of Contents</span>
+        </summary>
+
+        <div class="inner"><nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+        </div>
+    </details>
+</div>
+
+  <div class="post-content"><p>I do not really get all the AI doom recently, actually both sides of the discussion have gotten on my nerves a lot. There seem to be only two valid opinions:</p>
+<ul>
+<li>either AI-assisted tooling is the antichrist OR</li>
+<li>retardmaxxing TODO (TM, Mitchell Hashimoto) and just shipping non-verified vibecoded increments to production</li>
+</ul>
+<p>IMO some of the ill feeling that causes the first view comes from a false sense of proudness and an elitist attitude in (for most people) exotic technology learned proudly through many years of hard work. This technology, and thus some of the valor that came from being able to work with it, is now possibly being replaced, which is scary and explains this reaction somewhat. At the very least it is something that I have to admit to being definitly guilty off to some extent. Two years ago in my dev notes I&rsquo;ve written that I am not using AI tools much, which was true, but I was almost <em>forcing</em> myself to not use them. The much healthier thing would have been to drop the fear and tinker and experiment with them.</p>
+<p>I have since realized that it mirrors most of the tech I enjoy, and that it can be a lot of fun to start thinking about how the current generation and upcoming generation of technologies can be incorporated in the tools we do use, and perhaps how they can even replace some of them.</p>
+<p>I&rsquo;ve written about an idea for a Wiki language model thing in the past (since archived). In that particular PoC think I failed to formulate what was missing in current tooling and what it was trying to achieve instead. I now had sufficient time to experiment with the idea some more and think I can at least somewhat formulate this in a more precise way. You could say the idea was distilled some more.</p>
+<p>Fundamentally to me, <em>repeatedly asking questions</em> remains the most valuable part of the AI adoption journey. Not only that, but having a sparring partner that adapts and learns how to discuss ideas in ways that fit me is very nice. Nevertheless, in that regard, there is still a lot of low hanging fruits
+TODO picture of a low hanging fruit that can improve this drastically. In the long run (or short ^2 TODO GEMINI) I believe this will mainly be applied through various new forms of IDEs. For the question asking aspect of it, I believe the user should be forced (encouraged :^)) to ask <em>good</em> questions. Even if it&rsquo;s just the computer reading them, I think formatting and phrasing them neatly serves yourself more than anyone else and by thinking about how to phrase a question we explore the problem deeper TODO cite Literature. TODO Cite Peter Beck. Some go as far as advocating for a ditch the chatbot&quot; approach (TODO ^1, nethertheless great post with a lot of value imo), which is something I strongly disagree with. (Re-)Formulating our ideas, thoughts and questions in the end is the load-bearing part.</p>
+<p>So a my ideal IDE of the future should keep the question asking part center stage, at least on the same level as the code itself (I like what Nymbalist is doing there, keeping it in a tab on the same level).</p>
+<p>Now up until now, this change is mostly UI, which does not make it less important, but which is arguably easier to implement since it can be switched out quicker. The really difficult, systematic part of this hybrid approach is handling the context, both for the model and for the engineer. To reiterate: by losing context I mean two things:</p>
+<p>I. The model gets restricted by an ever growing amount of tokens and starts forgetting things (i.e. dropping out of context) and hallucinating.
+II. Things get drowned out in too much noise. One long message follows the next in a very homogeneous looking chatbot that makes it nearly impossible to address every &ldquo;spark&rdquo; that comes up in a discussion, thereby making the person using it essentially involuntarily discarding some good points/ideas.</p>
+<h5 id="changes-over-the-first-iteration-of-mike">Changes over the first iteration of Mike<a hidden class="anchor" aria-hidden="true" href="#changes-over-the-first-iteration-of-mike">#</a></h5>
+<p>The first iteration did not make the distinction between these modes of working clear enough. When do we work in text? <em>What</em> text? I pretty much assumed that using it, I would just start chatting and <em>something</em> would be created that then gets iterated over. Now the iteration idea was good, but the <em>something</em> part of it wasn&rsquo;t.</p>
+<h6 id="a-document-first-approach">A Document-First Approach<a hidden class="anchor" aria-hidden="true" href="#a-document-first-approach">#</a></h6>
+<p>Through a recent post on Hackernews TODO CITE I found some very interesting literature TODO CITE about the effectiveness of using multiple agents to cross-reference Pull Requests. The post included a very similar iterative approach, although more agent-centered.</p>
+<p>Essentially it contained the idea that a central document could be used to perform cross-referencing of code changes across different agents, and then distil it to more concrete steps. That last part was very similar to what I was working on in &ldquo;Mike&rdquo;.</p>
+<p>So I played around with that idea some more and think that this puzzle piece improves the functionality greatly. Make it document first, but generalize this across templates and across different scopes of context that have their own agent (TODO right word?).</p>
+<p>Document first -&gt; creates chapters, then one agent
+per chapter with one larger orchestrating one. Although agent is the wrong
+word, maybe one &ldquo;context window&rdquo;. Call this part the &ldquo;Canvas&rdquo; and have it live inside of your repository, with a global configuration containing personalized templates. This Canvas thus lives right next to the code, probably in some subdirectory of the project root. That way, we&rsquo;d have access to everything: files, git history, architecture. The way it could be used would be very similar to git, with an init command that sets it up (then you could choose between pre-made configured patterns and a default version from the global configuration).</p>
+<p><strong>Working Process</strong></p>
+<ol>
+<li>Write the initial document. Base this on templates (see below).</li>
+<li><code>Canvas init</code> detects the document, configures the provider and IDE integration, then initializes the workflow based on and opens it with that in it&rsquo;s project root.</li>
+<li>Base discussion off of that, or continue based on prior history.</li>
+<li>Continuing work happens with the <em>Canvas</em> and the code side by side in the same directory. Keep in Git history if you want TODO NOTE ON BOTTOM=(I know there is some discussion on the value of the chat history being kept as well (although I personally have no opinion on that).)</li>
+<li>Naturally iterate over the document: mark passages and refer to that, write things inline in the document. Answers come locally in the text directly, instead of in a waterfall of lines of chat output that you have to scroll through and remember and whatnot.</li>
+</ol>
+<p>Since the answers <em>are</em> mostly locally within the document, very little gets repeated, but the contest are sitll improved. Should save a massive amount of tokens as well.</p>
+<p>Call this &ldquo;Canvas&rdquo;. From a design standpoint this is a lot of fun. I like the saying that every project is just an excuse to get more tools. This seems fitting, although then again the project is in itself a tool. It feels a lot like configuring Neovim, just on a higher level of abstraction. For example: Neovim has snippets, meaning you essentially write bits of code you commonly use into a file somewhere in your Neovim configuration along with a name for it. Then, when writing code, you can write that name and have it automatically be replaced by the respective snippet. It even has placeholders. For me it was always a lot of fun to really optimize certain (mostly small) functions, essentially building blocks/modules, and then adding them to my Neovim snippets collection. That was/is kind of my toolbox that I take with me B).</p>
+<p>In Factorio you have the same idea, namely Blueprints: have a small, modular component, build it to your satisfaction with your custom configurations applied, then blueprint it and reuse wherever.</p>
+<p>TODO Blueprint gif.</p>
+<p>Some example of the many ways this can be used already exist, TODO CLAUDE.md files that contain good C++ practices are an easy one. But this is not limited to &ldquo;just&rdquo; the coding aspect. This can be templated in many ways, for example over different programming languages, different stages of a project, or completely different tasks (i.e. research vs. development).</p>
+<p>Also, this can probably be very easily integrated into all the existing IDEs, via a plugin system or just prompt injection (same thing TODO). An actual ideal IDE would have appropriate UI elements as well, e.g. linking the relevant parts of the Canvas document to code that is open. And for the not losing context part: I think it is <strong>vital</strong> to be able to make comments and ask questions inline in the document.</p>
+<p>TODO Tony Stark Gif.</p>
+<p>Something interesting to think about UI wise is how to deal with these &ldquo;subdiscussions&rdquo; TODO unify vocabulary. Document first, meaning we have a folder with some .md structure, each locally and small enough to contain a single issue (design decision, bug, &hellip;) that is discussed with one agent (they do share context?). New issues raised should open/create a new one. So you&rsquo;d just work through all the open ones, which sounds reasonable enough. But there would need to be one way to bring these to the forefront. Maybe just some queue with blinking tabs for new ones, they all require responses until all passages are marked as RESOLVED in that document. By that I mean, these documents themselves of course have a structure, and passages in those documents should be tagged with NEW, UNRESOLVED, RESOLVED (TBD)&hellip; . Then how to integrate that again in a unified way? Have an &ldquo;integrate&rdquo; button that collects all new changes and goes about an iteration of their application.</p>
+<p>^2: Gemini. Google changed it overnight <em>drastically</em>, which made a lot of people angry. Reminds us again to own our tools. TODO</p>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+    </ul>
+<nav class="paginav">
+  <a class="next" href="http://localhost:1313/posts/zurihac-2026/">
+    <span class="title">Next »</span>
+    <br>
+    <span></span>
+  </a>
+</nav>
+
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>©Max Bretschneider <img src="/images/bookshelf2.png" style="width:100%; height:auto; display:block; margin-top:1em;"></span>  
+
+    <span>
+        <a href="https://github.com/adityatelange/hugo-PaperMod/graphs/contributors" rel="noopener noreferrer" target="_blank">PaperMod Contributors</a>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+<script>
+    document.querySelectorAll('pre > code').forEach((codeblock) => {
+        const container = codeblock.parentNode.parentNode;
+
+        const copybutton = document.createElement('button');
+        copybutton.classList.add('copy-code');
+        copybutton.innerHTML = 'copy';
+
+        function copyingDone() {
+            copybutton.innerHTML = 'copied!';
+            setTimeout(() => {
+                copybutton.innerHTML = 'copy';
+            }, 2000);
+        }
+
+        copybutton.addEventListener('click', (cb) => {
+            if ('clipboard' in navigator) {
+                navigator.clipboard.writeText(codeblock.textContent);
+                copyingDone();
+                return;
+            }
+
+            const range = document.createRange();
+            range.selectNodeContents(codeblock);
+            const selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            try {
+                document.execCommand('copy');
+                copyingDone();
+            } catch (e) { };
+            selection.removeRange(range);
+        });
+
+        if (container.classList.contains("highlight")) {
+            container.appendChild(copybutton);
+        } else if (container.parentNode.firstChild == container) {
+            
+        } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
+            
+            codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.appendChild(copybutton);
+        } else {
+            
+            codeblock.parentNode.appendChild(copybutton);
+        }
+    });
+</script>
+<script src="/js/background.js"></script>
+</body>
+</html>

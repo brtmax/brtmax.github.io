@@ -15,9 +15,7 @@
     <link rel="stylesheet" href="{{ "css/background.css" | relURL }}">
 </head>
 <body class="list" id="top">
-<canvas id="bgCanvas"></canvas>
-<body id="top">
-<canvas id="bgCanvas"></canvas>
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
     {{ partialCached "header.html" . .Page -}}
     <main class="main">
         {{- block "main" . }}{{ end }}
