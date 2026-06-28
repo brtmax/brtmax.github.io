@@ -17,6 +17,13 @@ summary: "Keeps track of the books read this year."
 <br>
 Now on to his book on Lawrence of Arabia!
 
+ <img src="/images/books-2026/lawrence-and-the-arabs.png"
+             style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
+
+**Lawrence and the Arabs**, by Robert Graves[^19]. OK I read it and it's good. Much more accessible than then Seven Pillars by Lawrence himself IMO. They were personal friends, which is something to keep in mind, although I think this book serves to tone down the heavily romanticized part that Lawrence played in the Arab Revolt. Certainly a controversial character, I feel he is often misrepresented to fit whatever argument it currently serves. This book perhaps sheds some light into how TEL felt, partly suicidal, and ultimately dropping dropping his name (in place of "Shaw") to avoid the fame which he felt he did not deserve. It is still *a* perspective, but helps clear some of the misapprehensions about him. I am not foolish enough to pass any judgement about the views and actions of doubtlessly a brave man. These events happened more than 100 years ago, and contextualizing all the complexities would be thoughtless at the very least. On that note, I think *Robert Graves* authorship is thus all the more important. Through his books, most importantly *Goodbye To All That*, we can certainly asses his views of him. And being able to obtain a glimpse of how he viewed Lawrence's story is a million times more insightful than anything else.
+
+Gotta say, cool cover.
+
  <img src="/images/books-2026/claudius-the-god.jpg"
              style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
                  
@@ -105,19 +112,34 @@ Sidenote: His (and Nabokovs, and Murakamis, and ...) essays have gotten me to (f
 Also I now have *two* books about frogs!
 
 <br>
+<img src="/images/books-2026/the-man-who-solved-the-market.jpg"
+             style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
+                 
+**The Man Who Solved the Market**, by Gregory Zuckermann[^18]. That one was a bit meh for me. It's the story of Renaissance Technologies, more specifically about Jim Simmons, the mathematician that founded it. While they *of course* cannot go into too much detail on the technical side, the lack of any sort of detail at all and especially the lack of the maths of quant trading during that time kind of disappointed me. Still an interesting read, and certainly an inspiring story. I got completely blindsided by the last part though, where he endlessly goes on about Robert Mercer, a former co-CEO of the company that was involved in getting Trump elected. The book was written for a (broader) American audience, which you never fail to notice while it describes anything but quant trading. I don't want to get too much into politics, and yes, it is important to "shine the light" on such things, but I don't think I speak only for myself when I say that the we (as in the other 95,8% of the worlds population) have had enough for a while of this endless psychosis of US politics.
+
 <img src="/images/books-2026/our-man-in-havana.jpg"
              style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
                  
 **Our Man in Havana**, by Graham Greene[^1]. Set in Cuba during the 1950s, where a british vacuum cleaner retailer gets recruited into the MI6, and feeds them made-up information. It contains a lot of dark humour which I like, and mocks the willingness of the intelligent services to believe reports from their local informants. What makes it even better is that Graham Greene was an actual MI6 agent for 2 years, so his experience is woven into the novel, at least in some capacity.
 
 #### Re-reads
-<img src="/images/books-2026/norwegian-wood.jpg"
+<img src="/images/books-2026/zwischen-ruhm-und-ehre-liegt-die-nacht.jpg"
              style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
-**Zwischen Ruhm und Ehre liegt die Nacht**, by Andrea Petkovic[^3]. 
+**Zwischen Ruhm und Ehre liegt die Nacht**, by Andrea Petkovic[^16]. My favourite book by my favourite German speaking author (and blogger [Finite Jest](https://andreapetkovic.substack.com/)). I burned through all of her books way too fast and now wish there were more.
 
-<img src="/images/books-2026/norwegian-wood.jpg"
+<br>
+<br>
+<br>
+
+<img src="/images/books-2026/open.jpg"
              style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
-**Open**, by Andre Agassi[^3]. 
+**Open**, by Andre Agassi[^3]. Another very good Tennis book! Think this is my third read, sort of a comfort book. A lot of cool personalities throughout that still play key roles in current Tennis, like Jannk Sinners current coach [Darren Cahill](https://www.youtube.com/watch?v=KreEMoS0drQ). 
+
+<br>
+<br>
+<br>
+
+
 
 <img src="/images/books-2026/norwegian-wood.jpg"
              style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
@@ -162,3 +184,7 @@ Also I now have *two* books about frogs!
 [^13]: *The Great Gatsby*, [Wikipedia](https://en.wikipedia.org/wiki/The_Great_Gatsby)
 [^14]: *I, Claudius*, [Penguin Books](https://www.penguinrandomhouse.com/books/70667/i-claudius-by-robert-graves/#)
 [^15]: *Claudius The God*, [Amazon](https://www.amazon.com/Claudius-God-His-Wife-Messalina/dp/0679725733)
+[^16]: *Zwischen Ruhm und Ehre liegt die Nacht*, [Amazon](https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.amazon.de%2FZwischen-Ruhm-Ehre-liegt-Nacht%2Fdp%2F3462054058&ved=0CBkQjhxqFwoTCPCN7cLVqpUDFQAAAAAdAAAAABAG&opi=89978449)
+[^17]: *Open*, [Amazon](https://www.amazon.de/-/en/Open-Andr%C3%A9-Agassi/dp/2290033243)
+[^18]: *The Man Who Solved the Market*, [Amazon](https://www.amazon.de/-/en/Man-Who-Solved-Market-Revolution/dp/073521798X)
+[^19]: *Lawrence and the Arabs*, [Amazon](https://www.amazon.com/LAWRENCE-ARABES-Robert-Graves/dp/2228885835)
