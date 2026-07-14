@@ -10,7 +10,7 @@ I like my new-to-me MacBook because it enables me to create more stuff compared 
 
 I've found some posts online about people that have filed the edges off of their Macs before, like [this](https://kentwalters.com/posts/corners/) nice one by Kent Walters. In my case however, almost no one freaks out about this because *no one actually notices it*. It went well, so I thought why not document the process. 
 
-**Note** I am absolutely not a good craftsman, so do not use this as a guide.!
+**Note** I am absolutely not a good craftsman, so do not use this as a guide!
 
 <div style="display:grid; grid-template-columns:1fr 1fr; gap:6px; max-width:1080px;">
   <img src="/images/mac-book-filing/1.jpg" style="width:100%; border-radius:8px;">
@@ -19,7 +19,7 @@ I've found some posts online about people that have filed the edges off of their
   <img src="/images/mac-book-filing/4.jpg" style="width:100%; border-radius:8px;">
 </div>
 
-I thought along time about how to do it so as not to have it result in a wavy bezel. Although I really wanted to use this as an excuse to buy a random orbital sander, I very quickly pivoted from this idea because I would probably cause more damange with it than I would with a hand file. 
+I thought along time about how to do it so as not to have it result in a wavy bezel. Although I really wanted to use this as an excuse to buy a random orbital sander, I very quickly pivoted from this idea because I would probably cause more damage with it than I would with a hand file. 
 
 Another idea was to 3D print some sort of chamfer to use as a guide, just to have the initial part cleanly taken off at an angle. I played around with this idea for a while but ultimately concluded that I could probably not get to the required level of precision I wanted, especially since it would have to hold the file/sandpaper.
 
