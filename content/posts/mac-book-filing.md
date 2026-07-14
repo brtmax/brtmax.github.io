@@ -19,15 +19,14 @@ I've found some posts online about people that have filed the edges off of their
   <img src="/images/mac-book-filing/4.jpg" style="width:100%; border-radius:8px;">
 </div>
 
-I thought along time about how to do it so as not to have it result in a wavy bezel. Although I really wanted to use this as an excuse to buy a random orbital sander, I very quickly pivoted from this idea because I would probably cause more damage with it than I would with a hand file. 
-
-Another idea was to 3D print some sort of chamfer to use as a guide, just to have the initial part cleanly taken off at an angle. I played around with this idea for a while but ultimately concluded that I could probably not get to the required level of precision I wanted, especially since it would have to hold the file/sandpaper.
-
-I finally settled on an approach with a general purpose metal file I had at hand and progressive sand paper (in block form, strongly recommended). 
+I thought along time about how to do it so as not to have it result in a wavy bezel. Although I really wanted to use this project as an excuse to buy a random orbital sander, I very quickly pivoted from this idea because I would probably cause more damage with it than I would with a hand file. Another idea was to 3D print some sort of chamfer to use as a guide, just to have the initial part cleanly taken off at an angle. I played around with this idea for a while but concluded that I could probably not get to the required level of precision I wanted, especially since it would have to hold the file/sandpaper. I ended up just using general purpose metal file I had at hand and progressive sand paper (in block form, strongly recommended). 
 
   <img src="/images/mac-book-filing/tools.jpg" style="width:100%; border-radius:8px;">
  
-Some tape helped me to mark the areas from below and above the bezel that I wanted to have file off. This worked really well. Of course I glued off all the bezels, the keyboard and headphone plug. Additionally, I used very little soapy water that I applied to the sandpaper throughout to keep the dust contained somewhat. The initial filing with the general metal file was a bit scary, but it did not take off too much and the tape helped me to achieve an even level. The sandpaper blocks also helped with that, and I went up to 1200 coarseness.
+Some tape helped me to mark the areas from below and above the bezel that I wanted to have file off. This worked really well. Of course I taped off the trackpad, the keyboard and headphone plug etc. to avoid any residue from getting inside. Additionally, I used very little soapy water that I applied to the sandpaper throughout to keep the dust contained somewhat. The initial filing with the general metal file was a bit scary, but it did not take off too much and the tape helped me to achieve an even level. The sandpaper blocks also helped with that, and I went up to 1200 coarseness.
+
+
+<img src="/images/mac-book-filing/tape.jpg" style="width:100%; border-radius:8px;">
 
 The tricky part for me were these pointy dots on the little gap in the middle. I did not want to go too heavy here with the filing so I used some model making files very, very lightly and then just used the 1200 sandpaper until I was satisfied with the result. In the end, I was careful to remove any dust that had accumulate, for which this little air blower squeegy thing came in handy. 
 
