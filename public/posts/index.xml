@@ -2,79 +2,79 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Posts on brt.fyi</title>
-    <link>http://localhost:1313/posts/</link>
+    <link>http://localhost:55436/posts/</link>
     <description>Recent content in Posts on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:1313/images/papermod-cover.png</url>
-      <link>http://localhost:1313/images/papermod-cover.png</link>
+      <url>http://localhost:55436/images/papermod-cover.png</url>
+      <link>http://localhost:55436/images/papermod-cover.png</link>
     </image>
-    <generator>Hugo -- 0.164.0</generator>
+    <generator>Hugo -- 0.159.2</generator>
     <language>en</language>
     <copyright>©Max Bretschneider </copyright>
     <lastBuildDate>Tue, 14 Jul 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:55436/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>I also filed the corners off my MacBook</title>
-      <link>http://localhost:1313/posts/mac-book-filing/</link>
+      <link>http://localhost:55436/posts/mac-book-filing/</link>
       <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/mac-book-filing/</guid>
+      <guid>http://localhost:55436/posts/mac-book-filing/</guid>
       <description>Modify your tools more!</description>
     </item>
     <item>
       <title>Prime Flow Field Background</title>
-      <link>http://localhost:1313/posts/prime-flow-field/</link>
+      <link>http://localhost:55436/posts/prime-flow-field/</link>
       <pubDate>Sun, 14 Jun 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/prime-flow-field/</guid>
+      <guid>http://localhost:55436/posts/prime-flow-field/</guid>
       <description>The maths behind the swirly background on this site</description>
     </item>
     <item>
       <title></title>
-      <link>http://localhost:1313/posts/losing-context/</link>
+      <link>http://localhost:55436/posts/losing-context/</link>
       <pubDate>Sat, 06 Jun 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/losing-context/</guid>
+      <guid>http://localhost:55436/posts/losing-context/</guid>
       <description>About IDEs, LLMs and how we interact with code</description>
     </item>
     <item>
       <title></title>
-      <link>http://localhost:1313/posts/zurihac-2026/</link>
+      <link>http://localhost:55436/posts/zurihac-2026/</link>
       <pubDate>Sat, 06 Jun 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/zurihac-2026/</guid>
+      <guid>http://localhost:55436/posts/zurihac-2026/</guid>
       <description></description>
     </item>
     <item>
       <title>Warm Springs</title>
-      <link>http://localhost:1313/posts/warm-springs/</link>
+      <link>http://localhost:55436/posts/warm-springs/</link>
       <pubDate>Mon, 25 May 2026 00:00:00 +0100</pubDate>
-      <guid>http://localhost:1313/posts/warm-springs/</guid>
+      <guid>http://localhost:55436/posts/warm-springs/</guid>
       <description>My Neovim colorscheme</description>
     </item>
     <item>
       <title>Mike</title>
-      <link>http://localhost:1313/posts/mike/</link>
+      <link>http://localhost:55436/posts/mike/</link>
       <pubDate>Sat, 11 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/mike/</guid>
+      <guid>http://localhost:55436/posts/mike/</guid>
       <description>The Moon is a Harsh Mistress</description>
     </item>
     <item>
       <title>bx</title>
-      <link>http://localhost:1313/posts/bx/</link>
+      <link>http://localhost:55436/posts/bx/</link>
       <pubDate>Wed, 08 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/bx/</guid>
+      <guid>http://localhost:55436/posts/bx/</guid>
       <description>A C++ build error extractor</description>
     </item>
     <item>
       <title>Mike Wiki</title>
-      <link>http://localhost:1313/posts/mike-wiki/</link>
+      <link>http://localhost:55436/posts/mike-wiki/</link>
       <pubDate>Wed, 08 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/mike-wiki/</guid>
+      <guid>http://localhost:55436/posts/mike-wiki/</guid>
       <description>Deep Wiki functionality locally</description>
     </item>
     <item>
       <title></title>
-      <link>http://localhost:1313/posts/dev-notes-2026/</link>
+      <link>http://localhost:55436/posts/dev-notes-2026/</link>
       <pubDate>Fri, 03 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/dev-notes-2026/</guid>
+      <guid>http://localhost:55436/posts/dev-notes-2026/</guid>
       <description>&lt;p&gt;FireFox kind of annoys me:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Their AI stuff&lt;/li&gt;
@@ -86,32 +86,32 @@ Consider supporting by sending a donation.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Fonts</title>
-      <link>http://localhost:1313/posts/fonts/</link>
+      <link>http://localhost:55436/posts/fonts/</link>
       <pubDate>Thu, 12 Feb 2026 14:58:23 +0100</pubDate>
-      <guid>http://localhost:1313/posts/fonts/</guid>
+      <guid>http://localhost:55436/posts/fonts/</guid>
       <description>Fonts are pretty cool</description>
     </item>
     <item>
       <title>pix2fen</title>
-      <link>http://localhost:1313/posts/pix2fen/</link>
+      <link>http://localhost:55436/posts/pix2fen/</link>
       <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/pix2fen/</guid>
+      <guid>http://localhost:55436/posts/pix2fen/</guid>
       <description>CNN to perform OCR for Chessboard -&amp;gt; FEN</description>
     </item>
     <item>
       <title></title>
-      <link>http://localhost:1313/posts/aoostar/</link>
+      <link>http://localhost:55436/posts/aoostar/</link>
       <pubDate>Tue, 27 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/aoostar/</guid>
+      <guid>http://localhost:55436/posts/aoostar/</guid>
       <description>&lt;p&gt;Last year I bought an Aoostar WTR Pro and had some issues with it which I&amp;rsquo;ve written about in my devnotes.&lt;/p&gt;
 &lt;p&gt;I want to explain this a bit further and expand on it.&lt;/p&gt;
 &lt;p&gt;&amp;ndash; &lt;em&gt;Disclaimer&lt;/em&gt; I am a software engineer, not a hardware engineer. To cover all bases I&amp;rsquo;ll claim my knowledge is: power in, computer on.&lt;/p&gt;</description>
     </item>
     <item>
       <title></title>
-      <link>http://localhost:1313/posts/on-srs/</link>
+      <link>http://localhost:55436/posts/on-srs/</link>
       <pubDate>Mon, 26 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/on-srs/</guid>
+      <guid>http://localhost:55436/posts/on-srs/</guid>
       <description>&lt;p&gt;Why Anki failed for me&lt;/p&gt;
 &lt;p&gt;or why I failed Anki.&lt;/p&gt;
 &lt;p&gt;Every semester I usually set a date to re-do my Anki setup, telling myself that this time I will do it properly. I read through the docs and read up on new plugins and changes to the algorithm. And every semester I fail just doing that.&lt;/p&gt;
@@ -119,142 +119,142 @@ Consider supporting by sending a donation.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Dotfiles</title>
-      <link>http://localhost:1313/posts/dotfiles/</link>
+      <link>http://localhost:55436/posts/dotfiles/</link>
       <pubDate>Mon, 26 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/dotfiles/</guid>
+      <guid>http://localhost:55436/posts/dotfiles/</guid>
       <description>&lt;p&gt;As much as I love a yearly rice session, I also like to just fire and forget these things and keep them simple. So this is as much a documentation for myself as for &amp;hellip;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Books read in 2026</title>
-      <link>http://localhost:1313/posts/books-2026/</link>
+      <link>http://localhost:55436/posts/books-2026/</link>
       <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/books-2026/</guid>
+      <guid>http://localhost:55436/posts/books-2026/</guid>
       <description>Keeps track of the books read this year.</description>
     </item>
     <item>
       <title>Interesting Problems to Solve</title>
-      <link>http://localhost:1313/posts/problems/</link>
+      <link>http://localhost:55436/posts/problems/</link>
       <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/problems/</guid>
+      <guid>http://localhost:55436/posts/problems/</guid>
       <description>Noting down some ideas.</description>
     </item>
     <item>
       <title>Using an Apple Watch as a Dumb Phone</title>
-      <link>http://localhost:1313/posts/dumb-phone-2/</link>
+      <link>http://localhost:55436/posts/dumb-phone-2/</link>
       <pubDate>Wed, 31 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/dumb-phone-2/</guid>
+      <guid>http://localhost:55436/posts/dumb-phone-2/</guid>
       <description>Part Two</description>
     </item>
     <item>
       <title>2025 dev notes</title>
-      <link>http://localhost:1313/posts/dev-notes-2025/</link>
+      <link>http://localhost:55436/posts/dev-notes-2025/</link>
       <pubDate>Sat, 20 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/dev-notes-2025/</guid>
+      <guid>http://localhost:55436/posts/dev-notes-2025/</guid>
       <description>A review of the software and dev tools I used this year</description>
     </item>
     <item>
       <title>maps of my childhood</title>
-      <link>http://localhost:1313/posts/maps-of-my-childhood/maps-of-my-childhood/</link>
+      <link>http://localhost:55436/posts/maps-of-my-childhood/maps-of-my-childhood/</link>
       <pubDate>Fri, 19 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/maps-of-my-childhood/maps-of-my-childhood/</guid>
+      <guid>http://localhost:55436/posts/maps-of-my-childhood/maps-of-my-childhood/</guid>
       <description>An Ode to Cartography.</description>
     </item>
     <item>
       <title>leiden-flamegraph</title>
-      <link>http://localhost:1313/posts/leiden-flamegraph/</link>
+      <link>http://localhost:55436/posts/leiden-flamegraph/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/leiden-flamegraph/</guid>
+      <guid>http://localhost:55436/posts/leiden-flamegraph/</guid>
       <description>A C++ implementation of the Leiden algorithm</description>
     </item>
     <item>
       <title>ros2-coder-template</title>
-      <link>http://localhost:1313/posts/ros2-coder-template/</link>
+      <link>http://localhost:55436/posts/ros2-coder-template/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/ros2-coder-template/</guid>
+      <guid>http://localhost:55436/posts/ros2-coder-template/</guid>
       <description>A Coder remote workspace template for robotics development in ROS2</description>
     </item>
     <item>
       <title>git-committi</title>
-      <link>http://localhost:1313/posts/git-committi/</link>
+      <link>http://localhost:55436/posts/git-committi/</link>
       <pubDate>Thu, 20 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/git-committi/</guid>
+      <guid>http://localhost:55436/posts/git-committi/</guid>
       <description>A Resetti inspired insult engine in the form of a git hook.</description>
     </item>
     <item>
       <title></title>
-      <link>http://localhost:1313/posts/banner/</link>
+      <link>http://localhost:55436/posts/banner/</link>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/banner/</guid>
-      <description>&lt;img src=&#34;http://localhost:1313/images/bookshelf2.png&#34; style=&#34;width:100%; height:auto;&#34;&gt;</description>
+      <guid>http://localhost:55436/posts/banner/</guid>
+      <description>&lt;img src=&#34;http://localhost:55436/images/bookshelf2.png&#34; style=&#34;width:100%; height:auto;&#34;&gt;</description>
     </item>
     <item>
       <title>Favourites</title>
-      <link>http://localhost:1313/posts/favourites/</link>
+      <link>http://localhost:55436/posts/favourites/</link>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/favourites/</guid>
+      <guid>http://localhost:55436/posts/favourites/</guid>
       <description>A page to which I can refer to when being asked about my favourite {Book,Movie,Album} and my memory fails me again.</description>
     </item>
     <item>
       <title>Apples Dumb Phone</title>
-      <link>http://localhost:1313/posts/dumb-phone/</link>
+      <link>http://localhost:55436/posts/dumb-phone/</link>
       <pubDate>Thu, 06 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/dumb-phone/</guid>
+      <guid>http://localhost:55436/posts/dumb-phone/</guid>
       <description>Using an Apple Watch as a dumb phone, part 1.</description>
     </item>
     <item>
       <title>cartography</title>
-      <link>http://localhost:1313/posts/cartography/</link>
+      <link>http://localhost:55436/posts/cartography/</link>
       <pubDate>Sat, 13 Sep 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/cartography/</guid>
+      <guid>http://localhost:55436/posts/cartography/</guid>
       <description>Cool Maps</description>
     </item>
     <item>
       <title>Alb-Crossing</title>
-      <link>http://localhost:1313/posts/alb-crossing/</link>
+      <link>http://localhost:55436/posts/alb-crossing/</link>
       <pubDate>Sun, 31 Aug 2025 12:45:39 +0200</pubDate>
-      <guid>http://localhost:1313/posts/alb-crossing/</guid>
+      <guid>http://localhost:55436/posts/alb-crossing/</guid>
       <description>Gravel bike tour around Karlsruhe</description>
     </item>
     <item>
       <title>Anki Decks</title>
-      <link>http://localhost:1313/posts/anki/</link>
+      <link>http://localhost:55436/posts/anki/</link>
       <pubDate>Sun, 31 Aug 2025 12:45:39 +0200</pubDate>
-      <guid>http://localhost:1313/posts/anki/</guid>
+      <guid>http://localhost:55436/posts/anki/</guid>
       <description>Anki Decks and Lecture notes</description>
     </item>
     <item>
       <title>Open Source Summit Europe &amp; Embedded Linux Conference</title>
-      <link>http://localhost:1313/posts/oss/</link>
+      <link>http://localhost:55436/posts/oss/</link>
       <pubDate>Sat, 30 Aug 2025 11:54:29 +0200</pubDate>
-      <guid>http://localhost:1313/posts/oss/</guid>
+      <guid>http://localhost:55436/posts/oss/</guid>
       <description>Summary of my time at the Embedded Linux Conference 2025</description>
     </item>
     <item>
       <title>Blog Recommendations</title>
-      <link>http://localhost:1313/posts/blog-recommendations/</link>
+      <link>http://localhost:55436/posts/blog-recommendations/</link>
       <pubDate>Mon, 11 Aug 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/blog-recommendations/</guid>
+      <guid>http://localhost:55436/posts/blog-recommendations/</guid>
       <description>Blogs I enjoy reading</description>
     </item>
     <item>
       <title>Actual Spotify Release Radar</title>
-      <link>http://localhost:1313/posts/actual-release-radar/</link>
+      <link>http://localhost:55436/posts/actual-release-radar/</link>
       <pubDate>Mon, 28 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/actual-release-radar/</guid>
+      <guid>http://localhost:55436/posts/actual-release-radar/</guid>
       <description>Using Spotifys API to recreate real release radar functionality.</description>
     </item>
     <item>
       <title>Books read in 2025</title>
-      <link>http://localhost:1313/posts/books-2025/</link>
+      <link>http://localhost:55436/posts/books-2025/</link>
       <pubDate>Wed, 25 Jun 2025 21:21:30 +0100</pubDate>
-      <guid>http://localhost:1313/posts/books-2025/</guid>
+      <guid>http://localhost:55436/posts/books-2025/</guid>
       <description>Keeps track of the books read this year.</description>
     </item>
     <item>
       <title>Moccamaster KBG Select Repair and Cleaning Guide</title>
-      <link>http://localhost:1313/posts/moccamaster-repair/</link>
+      <link>http://localhost:55436/posts/moccamaster-repair/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/moccamaster-repair/</guid>
+      <guid>http://localhost:55436/posts/moccamaster-repair/</guid>
       <description>Complete disassembly, cleaning and repair guide for Moccamaster KBG Select coffee makers. Step-by-step instructions for fixing leaks, cleaning, and maintenance with photos.</description>
     </item>
   </channel>
