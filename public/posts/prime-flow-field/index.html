@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" dir="auto" data-theme="dark">
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=52869&amp;path=livereload" data-no-instant defer></script>
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=53150&amp;path=livereload" data-no-instant defer></script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,16 +16,16 @@
 <meta name="keywords" content="math">
 <meta name="description" content="The maths behind the swirly background on this site">
 <meta name="author" content="">
-<link rel="canonical" href="http://localhost:52869/posts/prime-flow-field/">
+<link rel="canonical" href="http://localhost:53150/posts/prime-flow-field/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.d9419833564d122f2ac29dfa57dd5b5295fac2899c3af8dfb995da7d658afe4d.css" integrity="sha256-2UGYM1ZNEi8qwp36V91bUpX6womcOvjfuZXafWWK/k0=" rel="preload stylesheet" as="style">
-<link rel="icon" href="http://localhost:52869/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:52869/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:52869/favicon-32x32.png">
-<link rel="apple-touch-icon" href="http://localhost:52869/apple-touch-icon.png">
-<link rel="mask-icon" href="http://localhost:52869/safari-pinned-tab.svg">
+<link rel="icon" href="http://localhost:53150/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:53150/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:53150/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:53150/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:53150/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" hreflang="en" href="http://localhost:52869/posts/prime-flow-field/">
+<link rel="alternate" hreflang="en" href="http://localhost:53150/posts/prime-flow-field/">
 <noscript>
     <style>
         #theme-toggle,
@@ -60,7 +60,7 @@
 </script>
 
 
-<meta property="og:url" content="http://localhost:52869/posts/prime-flow-field/">
+<meta property="og:url" content="http://localhost:53150/posts/prime-flow-field/">
   <meta property="og:site_name" content="brt.fyi">
   <meta property="og:title" content="Prime Flow Field Background">
   <meta property="og:description" content="The maths behind the swirly background on this site">
@@ -70,9 +70,9 @@
     <meta property="article:published_time" content="2026-06-14T00:00:00+00:00">
     <meta property="article:modified_time" content="2026-06-14T00:00:00+00:00">
     <meta property="article:tag" content="Math">
-      <meta property="og:image" content="http://localhost:52869/images/papermod-cover.png">
+      <meta property="og:image" content="http://localhost:53150/images/papermod-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="http://localhost:52869/images/papermod-cover.png">
+<meta name="twitter:image" content="http://localhost:53150/images/papermod-cover.png">
 <meta name="twitter:title" content="Prime Flow Field Background">
 <meta name="twitter:description" content="The maths behind the swirly background on this site">
 
@@ -86,13 +86,13 @@
       "@type": "ListItem",
       "position":  1 ,
       "name": "Posts",
-      "item": "http://localhost:52869/posts/"
+      "item": "http://localhost:53150/posts/"
     }, 
     {
       "@type": "ListItem",
       "position":  2 ,
       "name": "Prime Flow Field Background",
-      "item": "http://localhost:52869/posts/prime-flow-field/"
+      "item": "http://localhost:53150/posts/prime-flow-field/"
     }
   ]
 }
@@ -110,18 +110,18 @@
   "articleBody": "The background on this site is a flow field computed in your browser. A couple thousand particles drift through a vector field and leave little fading trails. The sine wave frequencies are built from prime numbers.\nIt starts with a single scalar field $\\psi$, a stream function made of one wave per prime $p \\in \\{2, 3, 5, 7, 11, 13\\}$:\n$$ \\psi(x, y, t) = \\sum_{p} \\frac{1}{p} \\, \\sin\\!\\big(pK\\tilde{x} + \\omega_p t\\big) \\, \\cos\\!\\big(pK\\tilde{y} + \\phi_p t\\big) $$Here $K$ sets how big the swirls are and $\\omega_p, \\phi_p$ are slow drifts that make the field breathe. The velocity the particles actually follow is the curl of $\\psi$, i.e. its perpendicular gradient $\\mathbf{v} = \\nabla^{\\perp}\\psi = (\\partial_y\\psi, -\\partial_x\\psi)$. The whole point of going through $\\psi$ is that any field built this way is automatically divergence-free ($\\nabla \\cdot \\mathbf{v} = \\partial_{xy}\\psi - \\partial_{yx}\\psi = 0$), so the flow is incompressible: nothing to flow into or out of, the particles can only go around in circles. That’s why you get clean, closed swirls instead of blobs collapsing to a point.\nAnd the primes a trick for variety. A sum of waves repeats only at the least common multiple of the wave periods, so these wavenumbers leave no smaller-scale repeats. The base tile is scaled past the screen.\n",
   "wordCount" : "215",
   "inLanguage": "en",
-  "image": "http://localhost:52869/images/papermod-cover.png","datePublished": "2026-06-14T00:00:00Z",
+  "image": "http://localhost:53150/images/papermod-cover.png","datePublished": "2026-06-14T00:00:00Z",
   "dateModified": "2026-06-14T00:00:00Z",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "http://localhost:52869/posts/prime-flow-field/"
+    "@id": "http://localhost:53150/posts/prime-flow-field/"
   },
   "publisher": {
     "@type": "Organization",
     "name": "brt.fyi",
     "logo": {
       "@type": "ImageObject",
-      "url": "http://localhost:52869/favicon.ico"
+      "url": "http://localhost:53150/favicon.ico"
     }
   }
 }
@@ -133,7 +133,7 @@
     <header class="header">
     <nav class="nav">
         <div class="logo">
-            <a href="http://localhost:52869/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
+            <a href="http://localhost:53150/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
             <div class="logo-switches">
                 <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
                     <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
@@ -159,17 +159,17 @@
         </div>
         <ul id="menu">
             <li>
-                <a href="http://localhost:52869/about/" title="About">
+                <a href="http://localhost:53150/about/" title="About">
                     <span>About</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:52869/tags/" title="Tags">
+                <a href="http://localhost:53150/tags/" title="Tags">
                     <span>Tags</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:52869/publications/" title="Publications">
+                <a href="http://localhost:53150/publications/" title="Publications">
                     <span>Publications</span>
                 </a>
             </li>
@@ -180,7 +180,7 @@
 
 <article class="post-single">
   <header class="post-header">
-    <div class="breadcrumbs"><a href="http://localhost:52869/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:52869/posts/">Posts</a></div>
+    <div class="breadcrumbs"><a href="http://localhost:53150/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:53150/posts/">Posts</a></div>
     <h1 class="post-title entry-hint-parent">
       Prime Flow Field Background
     </h1>
@@ -215,15 +215,15 @@ least common multiple of the wave periods, so these wavenumbers leave no smaller
 
   <footer class="post-footer">
     <ul class="post-tags">
-      <li><a href="http://localhost:52869/tags/math/">Math</a></li>
+      <li><a href="http://localhost:53150/tags/math/">Math</a></li>
     </ul>
 <nav class="paginav">
-  <a class="prev" href="http://localhost:52869/posts/mac-book-filing/">
+  <a class="prev" href="http://localhost:53150/posts/mac-book-filing/">
     <span class="title">« Prev</span>
     <br>
     <span>I also filed the corners off my MacBook</span>
   </a>
-  <a class="next" href="http://localhost:52869/posts/losing-context/">
+  <a class="next" href="http://localhost:53150/posts/losing-context/">
     <span class="title">Next »</span>
     <br>
     <span></span>
