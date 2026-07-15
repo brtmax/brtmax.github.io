@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" dir="auto" data-theme="dark">
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=53150&amp;path=livereload" data-no-instant defer></script>
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,16 +16,16 @@
 <meta name="keywords" content="">
 <meta name="description" content="Deep Wiki functionality locally">
 <meta name="author" content="">
-<link rel="canonical" href="http://localhost:53150/posts/mike-wiki/">
+<link rel="canonical" href="http://localhost:1313/posts/mike-wiki/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.d9419833564d122f2ac29dfa57dd5b5295fac2899c3af8dfb995da7d658afe4d.css" integrity="sha256-2UGYM1ZNEi8qwp36V91bUpX6womcOvjfuZXafWWK/k0=" rel="preload stylesheet" as="style">
-<link rel="icon" href="http://localhost:53150/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:53150/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:53150/favicon-32x32.png">
-<link rel="apple-touch-icon" href="http://localhost:53150/apple-touch-icon.png">
-<link rel="mask-icon" href="http://localhost:53150/safari-pinned-tab.svg">
+<link rel="icon" href="http://localhost:1313/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" hreflang="en" href="http://localhost:53150/posts/mike-wiki/">
+<link rel="alternate" hreflang="en" href="http://localhost:1313/posts/mike-wiki/">
 <noscript>
     <style>
         #theme-toggle,
@@ -60,7 +60,7 @@
 </script>
 
 
-<meta property="og:url" content="http://localhost:53150/posts/mike-wiki/">
+<meta property="og:url" content="http://localhost:1313/posts/mike-wiki/">
   <meta property="og:site_name" content="brt.fyi">
   <meta property="og:title" content="Mike Wiki">
   <meta property="og:description" content="Deep Wiki functionality locally">
@@ -69,9 +69,9 @@
     <meta property="article:section" content="posts">
     <meta property="article:published_time" content="2026-04-08T00:00:00+00:00">
     <meta property="article:modified_time" content="2026-04-08T00:00:00+00:00">
-      <meta property="og:image" content="http://localhost:53150/images/papermod-cover.png">
+      <meta property="og:image" content="http://localhost:1313/images/papermod-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="http://localhost:53150/images/papermod-cover.png">
+<meta name="twitter:image" content="http://localhost:1313/images/papermod-cover.png">
 <meta name="twitter:title" content="Mike Wiki">
 <meta name="twitter:description" content="Deep Wiki functionality locally">
 
@@ -85,13 +85,13 @@
       "@type": "ListItem",
       "position":  1 ,
       "name": "Posts",
-      "item": "http://localhost:53150/posts/"
+      "item": "http://localhost:1313/posts/"
     }, 
     {
       "@type": "ListItem",
       "position":  2 ,
       "name": "Mike Wiki",
-      "item": "http://localhost:53150/posts/mike-wiki/"
+      "item": "http://localhost:1313/posts/mike-wiki/"
     }
   ]
 }
@@ -109,18 +109,18 @@
   "articleBody": "Moving on from TODO LINK bx, my next thing was to have some form of DeepWiki locally. DeepWiki is perhaps the best AI software engineering tool I’ve found yet. Basically the index very large codebases, produce embeddings and then use LLMs so you can ask specific questions about those projects. Very, very useful. Especially if you switch between large Open Source projects a lot and have to find your way around new repos quickly. Makes searching for reference implementations in the project easier, but can also provide more general architectural overviews.\nHowever, this only works on public projects (that they have indexed I believe), and only through their servers. I’ve since bought a new laptop which sufficient unified memory to run smaller models like qwen3:8b. I’ve been experimenting with this for a while and it is a lot of fun! There are many small embedding models and ollama makes using them a abliss. At that point, it’s really not much more work than plugging these together and building a small interface and UI on top of it to have some similar functionality.\nIn my version, you run the indexing ones for any project cloned on your device,and it generates and saves the embeddings locally (nomic currently TODO). This then gets used with your ollama provided SLM. You can start it with ‘mike-wiki’ at the root of a repo and it’ll detect whether indexing has already taken place. Then you can just ask questions, and it can pull up documents from the repo, provide examples, and give references.\nOf course, DeepWiki is a lot faster and a lot more extensive. But I travel the German Schwarzwaldbahn too much (might as well start riding my bike instead) and most of the time there’s not even mobile phone reception, so as an offline backup solution it suits me well.\n",
   "wordCount" : "306",
   "inLanguage": "en",
-  "image": "http://localhost:53150/images/papermod-cover.png","datePublished": "2026-04-08T00:00:00Z",
+  "image": "http://localhost:1313/images/papermod-cover.png","datePublished": "2026-04-08T00:00:00Z",
   "dateModified": "2026-04-08T00:00:00Z",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "http://localhost:53150/posts/mike-wiki/"
+    "@id": "http://localhost:1313/posts/mike-wiki/"
   },
   "publisher": {
     "@type": "Organization",
     "name": "brt.fyi",
     "logo": {
       "@type": "ImageObject",
-      "url": "http://localhost:53150/favicon.ico"
+      "url": "http://localhost:1313/favicon.ico"
     }
   }
 }
@@ -132,7 +132,7 @@
     <header class="header">
     <nav class="nav">
         <div class="logo">
-            <a href="http://localhost:53150/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
+            <a href="http://localhost:1313/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
             <div class="logo-switches">
                 <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
                     <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
@@ -158,17 +158,17 @@
         </div>
         <ul id="menu">
             <li>
-                <a href="http://localhost:53150/about/" title="About">
+                <a href="http://localhost:1313/about/" title="About">
                     <span>About</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:53150/tags/" title="Tags">
+                <a href="http://localhost:1313/tags/" title="Tags">
                     <span>Tags</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:53150/publications/" title="Publications">
+                <a href="http://localhost:1313/publications/" title="Publications">
                     <span>Publications</span>
                 </a>
             </li>
@@ -179,7 +179,7 @@
 
 <article class="post-single">
   <header class="post-header">
-    <div class="breadcrumbs"><a href="http://localhost:53150/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:53150/posts/">Posts</a></div>
+    <div class="breadcrumbs"><a href="http://localhost:1313/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:1313/posts/">Posts</a></div>
     <h1 class="post-title entry-hint-parent">
       Mike Wiki
       <span class="entry-hint" title="Draft">
@@ -206,12 +206,12 @@
     <ul class="post-tags">
     </ul>
 <nav class="paginav">
-  <a class="prev" href="http://localhost:53150/posts/bx/">
+  <a class="prev" href="http://localhost:1313/posts/bx/">
     <span class="title">« Prev</span>
     <br>
     <span>bx</span>
   </a>
-  <a class="next" href="http://localhost:53150/posts/dev-notes-2026/">
+  <a class="next" href="http://localhost:1313/posts/dev-notes-2026/">
     <span class="title">Next »</span>
     <br>
     <span></span>

@@ -34,5 +34,5 @@ This is a "blue" M4 MacBook Air, so I'm curious how it will look over time due t
 
 ---
 
-What I liked about the Thinkpad was that I could just chuck it anywhere without worrying about it. I made it a point when I bought this to treat it just the same way. Ultimately, it is a tool and should be used appropriately. The moment I am too scared to do something because I might *damage* the tool, it stops being a tool. So I like this recent wave of encouragement around stuff like this, and it is also far easier and approachable than it seems initially.  
+What I liked about the Thinkpad was that I could just chuck it anywhere without worrying about it. I made it a point when I bought this Mac to treat it just the same way. Ultimately, it is a tool and should be used appropriately. Even if it is nice and shiny, if modifying it would make it serve it's primary purpose as a tool better, it's worth a consideration. So I like this recent wave of encouragement around similar modifications, and it is also far easier and approachable than it seems initially.  
 
