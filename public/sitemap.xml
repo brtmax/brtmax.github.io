@@ -2,234 +2,234 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:52862/</loc>
+    <loc>http://localhost:52869/</loc>
     <lastmod>2026-07-14T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/mac-book-filing/</loc>
+    <loc>http://localhost:52869/posts/mac-book-filing/</loc>
     <lastmod>2026-07-14T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/</loc>
+    <loc>http://localhost:52869/posts/</loc>
     <lastmod>2026-07-14T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/math/</loc>
+    <loc>http://localhost:52869/tags/math/</loc>
     <lastmod>2026-06-14T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/prime-flow-field/</loc>
+    <loc>http://localhost:52869/posts/prime-flow-field/</loc>
     <lastmod>2026-06-14T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/</loc>
+    <loc>http://localhost:52869/tags/</loc>
     <lastmod>2026-06-14T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/losing-context/</loc>
+    <loc>http://localhost:52869/posts/losing-context/</loc>
     <lastmod>2026-06-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/zurihac-2026/</loc>
+    <loc>http://localhost:52869/posts/zurihac-2026/</loc>
     <lastmod>2026-06-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/publications/</loc>
+    <loc>http://localhost:52869/publications/</loc>
     <lastmod>2026-05-27T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/colorscheme/</loc>
+    <loc>http://localhost:52869/tags/colorscheme/</loc>
     <lastmod>2026-05-25T00:00:00+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/neovim/</loc>
+    <loc>http://localhost:52869/tags/neovim/</loc>
     <lastmod>2026-05-25T00:00:00+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/warm-springs/</loc>
+    <loc>http://localhost:52869/posts/warm-springs/</loc>
     <lastmod>2026-05-25T00:00:00+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/mike/</loc>
+    <loc>http://localhost:52869/posts/mike/</loc>
     <lastmod>2026-04-11T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/bx/</loc>
+    <loc>http://localhost:52869/posts/bx/</loc>
     <lastmod>2026-04-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/mike-wiki/</loc>
+    <loc>http://localhost:52869/posts/mike-wiki/</loc>
     <lastmod>2026-04-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/dev-notes-2026/</loc>
+    <loc>http://localhost:52869/posts/dev-notes-2026/</loc>
     <lastmod>2026-04-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/fonts/</loc>
+    <loc>http://localhost:52869/posts/fonts/</loc>
     <lastmod>2026-02-12T14:58:23+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/chess/</loc>
+    <loc>http://localhost:52869/tags/chess/</loc>
     <lastmod>2026-02-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/pix2fen/</loc>
+    <loc>http://localhost:52869/posts/pix2fen/</loc>
     <lastmod>2026-02-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/aoostar/</loc>
+    <loc>http://localhost:52869/posts/aoostar/</loc>
     <lastmod>2026-01-27T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/on-srs/</loc>
+    <loc>http://localhost:52869/posts/on-srs/</loc>
     <lastmod>2026-01-26T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/dotfiles/</loc>
+    <loc>http://localhost:52869/posts/dotfiles/</loc>
     <lastmod>2026-01-26T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/books-2026/</loc>
+    <loc>http://localhost:52869/posts/books-2026/</loc>
     <lastmod>2026-01-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/problems/</loc>
+    <loc>http://localhost:52869/posts/problems/</loc>
     <lastmod>2026-01-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/dumb-phone-2/</loc>
+    <loc>http://localhost:52869/posts/dumb-phone-2/</loc>
     <lastmod>2025-12-31T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/dev-notes-2025/</loc>
+    <loc>http://localhost:52869/posts/dev-notes-2025/</loc>
     <lastmod>2025-12-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/maps-of-my-childhood/maps-of-my-childhood/</loc>
+    <loc>http://localhost:52869/posts/maps-of-my-childhood/maps-of-my-childhood/</loc>
     <lastmod>2025-12-19T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/algorithms/</loc>
+    <loc>http://localhost:52869/tags/algorithms/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/c&#43;&#43;/</loc>
+    <loc>http://localhost:52869/tags/c&#43;&#43;/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/cloud/</loc>
+    <loc>http://localhost:52869/tags/cloud/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/coder/</loc>
+    <loc>http://localhost:52869/tags/coder/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/graphs/</loc>
+    <loc>http://localhost:52869/tags/graphs/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/leiden-flamegraph/</loc>
+    <loc>http://localhost:52869/posts/leiden-flamegraph/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/robotics/</loc>
+    <loc>http://localhost:52869/tags/robotics/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/ros2/</loc>
+    <loc>http://localhost:52869/tags/ros2/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/ros2-coder-template/</loc>
+    <loc>http://localhost:52869/posts/ros2-coder-template/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/git/</loc>
+    <loc>http://localhost:52869/tags/git/</loc>
     <lastmod>2025-11-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/git-committi/</loc>
+    <loc>http://localhost:52869/posts/git-committi/</loc>
     <lastmod>2025-11-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/slm/</loc>
+    <loc>http://localhost:52869/slm/</loc>
     <lastmod>2025-11-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/functional-3d-printing/</loc>
+    <loc>http://localhost:52869/functional-3d-printing/</loc>
     <lastmod>2025-11-19T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/ai/</loc>
+    <loc>http://localhost:52869/ai/</loc>
     <lastmod>2025-11-18T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/ides/</loc>
+    <loc>http://localhost:52869/ides/</loc>
     <lastmod>2025-11-15T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/aoostar/</loc>
+    <loc>http://localhost:52869/aoostar/</loc>
     <lastmod>2025-11-14T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/banner/</loc>
+    <loc>http://localhost:52869/posts/banner/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/books/</loc>
+    <loc>http://localhost:52869/tags/books/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/favourites/</loc>
+    <loc>http://localhost:52869/posts/favourites/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/movies/</loc>
+    <loc>http://localhost:52869/tags/movies/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/music/</loc>
+    <loc>http://localhost:52869/tags/music/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/about/</loc>
+    <loc>http://localhost:52869/about/</loc>
     <lastmod>2025-11-12T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/dumb-phone/</loc>
+    <loc>http://localhost:52869/posts/dumb-phone/</loc>
     <lastmod>2025-11-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/cartography/</loc>
+    <loc>http://localhost:52869/posts/cartography/</loc>
     <lastmod>2025-09-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/cartography/</loc>
+    <loc>http://localhost:52869/tags/cartography/</loc>
     <lastmod>2025-09-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/maps/</loc>
+    <loc>http://localhost:52869/tags/maps/</loc>
     <lastmod>2025-09-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/alb-crossing/</loc>
+    <loc>http://localhost:52869/posts/alb-crossing/</loc>
     <lastmod>2025-08-31T12:45:39+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/anki/</loc>
+    <loc>http://localhost:52869/anki/</loc>
     <lastmod>2025-08-31T12:45:39+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/anki/</loc>
+    <loc>http://localhost:52869/posts/anki/</loc>
     <lastmod>2025-08-31T12:45:39+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/linux/</loc>
+    <loc>http://localhost:52869/tags/linux/</loc>
     <lastmod>2025-08-30T11:54:29+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/open-source/</loc>
+    <loc>http://localhost:52869/tags/open-source/</loc>
     <lastmod>2025-08-30T11:54:29+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/oss/</loc>
+    <loc>http://localhost:52869/posts/oss/</loc>
     <lastmod>2025-08-30T11:54:29+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/blog-recommendations/</loc>
+    <loc>http://localhost:52869/posts/blog-recommendations/</loc>
     <lastmod>2025-08-11T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/actual-release-radar/</loc>
+    <loc>http://localhost:52869/posts/actual-release-radar/</loc>
     <lastmod>2025-07-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/python/</loc>
+    <loc>http://localhost:52869/tags/python/</loc>
     <lastmod>2025-07-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/spotify/</loc>
+    <loc>http://localhost:52869/tags/spotify/</loc>
     <lastmod>2025-07-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/books-2025/</loc>
+    <loc>http://localhost:52869/posts/books-2025/</loc>
     <lastmod>2025-06-25T21:21:30+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/categories/</loc>
+    <loc>http://localhost:52869/categories/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/categories/coffee/</loc>
+    <loc>http://localhost:52869/categories/coffee/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/coffee-machine-maintenance/</loc>
+    <loc>http://localhost:52869/tags/coffee-machine-maintenance/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/coffee-maker-repair/</loc>
+    <loc>http://localhost:52869/tags/coffee-maker-repair/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/diy-repair/</loc>
+    <loc>http://localhost:52869/tags/diy-repair/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/kbg-select/</loc>
+    <loc>http://localhost:52869/tags/kbg-select/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/moccamaster/</loc>
+    <loc>http://localhost:52869/tags/moccamaster/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/posts/moccamaster-repair/</loc>
+    <loc>http://localhost:52869/posts/moccamaster-repair/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/categories/repair-guides/</loc>
+    <loc>http://localhost:52869/categories/repair-guides/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/tags/technivorm/</loc>
+    <loc>http://localhost:52869/tags/technivorm/</loc>
     <lastmod>2025-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:52862/dotfiles/</loc>
+    <loc>http://localhost:52869/dotfiles/</loc>
   </url><url>
-    <loc>http://localhost:52862/photos/</loc>
+    <loc>http://localhost:52869/photos/</loc>
   </url><url>
-    <loc>http://localhost:52862/search/</loc>
+    <loc>http://localhost:52869/search/</loc>
   </url><url>
-    <loc>http://localhost:52862/series/</loc>
+    <loc>http://localhost:52869/series/</loc>
   </url>
 </urlset>
