@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" dir="auto" data-theme="dark">
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=52824&amp;path=livereload" data-no-instant defer></script>
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=52862&amp;path=livereload" data-no-instant defer></script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,16 +16,16 @@
 <meta name="keywords" content="">
 <meta name="description" content="About IDEs, LLMs and how we interact with code">
 <meta name="author" content="">
-<link rel="canonical" href="http://localhost:52824/posts/losing-context/">
+<link rel="canonical" href="http://localhost:52862/posts/losing-context/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.d9419833564d122f2ac29dfa57dd5b5295fac2899c3af8dfb995da7d658afe4d.css" integrity="sha256-2UGYM1ZNEi8qwp36V91bUpX6womcOvjfuZXafWWK/k0=" rel="preload stylesheet" as="style">
-<link rel="icon" href="http://localhost:52824/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:52824/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:52824/favicon-32x32.png">
-<link rel="apple-touch-icon" href="http://localhost:52824/apple-touch-icon.png">
-<link rel="mask-icon" href="http://localhost:52824/safari-pinned-tab.svg">
+<link rel="icon" href="http://localhost:52862/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:52862/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:52862/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:52862/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:52862/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" hreflang="en" href="http://localhost:52824/posts/losing-context/">
+<link rel="alternate" hreflang="en" href="http://localhost:52862/posts/losing-context/">
 <noscript>
     <style>
         #theme-toggle,
@@ -60,7 +60,7 @@
 </script>
 
 
-<meta property="og:url" content="http://localhost:52824/posts/losing-context/">
+<meta property="og:url" content="http://localhost:52862/posts/losing-context/">
   <meta property="og:site_name" content="brt.fyi">
   <meta property="og:title" content="brt.fyi">
   <meta property="og:description" content="About IDEs, LLMs and how we interact with code">
@@ -69,9 +69,9 @@
     <meta property="article:section" content="posts">
     <meta property="article:published_time" content="2026-06-06T00:00:00+00:00">
     <meta property="article:modified_time" content="2026-06-06T00:00:00+00:00">
-      <meta property="og:image" content="http://localhost:52824/images/papermod-cover.png">
+      <meta property="og:image" content="http://localhost:52862/images/papermod-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="http://localhost:52824/images/papermod-cover.png">
+<meta name="twitter:image" content="http://localhost:52862/images/papermod-cover.png">
 <meta name="twitter:title" content="">
 <meta name="twitter:description" content="About IDEs, LLMs and how we interact with code">
 
@@ -85,13 +85,13 @@
       "@type": "ListItem",
       "position":  1 ,
       "name": "Posts",
-      "item": "http://localhost:52824/posts/"
+      "item": "http://localhost:52862/posts/"
     }, 
     {
       "@type": "ListItem",
       "position":  2 ,
       "name": "",
-      "item": "http://localhost:52824/posts/losing-context/"
+      "item": "http://localhost:52862/posts/losing-context/"
     }
   ]
 }
@@ -109,18 +109,18 @@
   "articleBody": "I do not really get all the AI doom recently, actually both sides of the discussion have gotten on my nerves a lot. There seem to be only two valid opinions:\neither AI-assisted tooling is the antichrist OR retardmaxxing TODO (TM, Mitchell Hashimoto) and just shipping non-verified vibecoded increments to production IMO some of the ill feeling that causes the first view comes from a false sense of proudness and an elitist attitude in (for most people) exotic technology learned proudly through many years of hard work. This technology, and thus some of the valor that came from being able to work with it, is now possibly being replaced, which is scary and explains this reaction somewhat. At the very least it is something that I have to admit to being definitly guilty off to some extent. Two years ago in my dev notes I’ve written that I am not using AI tools much, which was true, but I was almost forcing myself to not use them. The much healthier thing would have been to drop the fear and tinker and experiment with them.\nI have since realized that it mirrors most of the tech I enjoy, and that it can be a lot of fun to start thinking about how the current generation and upcoming generation of technologies can be incorporated in the tools we do use, and perhaps how they can even replace some of them.\nI’ve written about an idea for a Wiki language model thing in the past (since archived). In that particular PoC think I failed to formulate what was missing in current tooling and what it was trying to achieve instead. I now had sufficient time to experiment with the idea some more and think I can at least somewhat formulate this in a more precise way. You could say the idea was distilled some more.\nFundamentally to me, repeatedly asking questions remains the most valuable part of the AI adoption journey. Not only that, but having a sparring partner that adapts and learns how to discuss ideas in ways that fit me is very nice. Nevertheless, in that regard, there is still a lot of low hanging fruits TODO picture of a low hanging fruit that can improve this drastically. In the long run (or short ^2 TODO GEMINI) I believe this will mainly be applied through various new forms of IDEs. For the question asking aspect of it, I believe the user should be forced (encouraged :^)) to ask good questions. Even if it’s just the computer reading them, I think formatting and phrasing them neatly serves yourself more than anyone else and by thinking about how to phrase a question we explore the problem deeper TODO cite Literature. TODO Cite Peter Beck. Some go as far as advocating for a ditch the chatbot\" approach (TODO ^1, nethertheless great post with a lot of value imo), which is something I strongly disagree with. (Re-)Formulating our ideas, thoughts and questions in the end is the load-bearing part.\nSo a my ideal IDE of the future should keep the question asking part center stage, at least on the same level as the code itself (I like what Nymbalist is doing there, keeping it in a tab on the same level).\nNow up until now, this change is mostly UI, which does not make it less important, but which is arguably easier to implement since it can be switched out quicker. The really difficult, systematic part of this hybrid approach is handling the context, both for the model and for the engineer. To reiterate: by losing context I mean two things:\nI. The model gets restricted by an ever growing amount of tokens and starts forgetting things (i.e. dropping out of context) and hallucinating. II. Things get drowned out in too much noise. One long message follows the next in a very homogeneous looking chatbot that makes it nearly impossible to address every “spark” that comes up in a discussion, thereby making the person using it essentially involuntarily discarding some good points/ideas.\nChanges over the first iteration of Mike The first iteration did not make the distinction between these modes of working clear enough. When do we work in text? What text? I pretty much assumed that using it, I would just start chatting and something would be created that then gets iterated over. Now the iteration idea was good, but the something part of it wasn’t.\nA Document-First Approach Through a recent post on Hackernews TODO CITE I found some very interesting literature TODO CITE about the effectiveness of using multiple agents to cross-reference Pull Requests. The post included a very similar iterative approach, although more agent-centered.\nEssentially it contained the idea that a central document could be used to perform cross-referencing of code changes across different agents, and then distil it to more concrete steps. That last part was very similar to what I was working on in “Mike”.\nSo I played around with that idea some more and think that this puzzle piece improves the functionality greatly. Make it document first, but generalize this across templates and across different scopes of context that have their own agent (TODO right word?).\nDocument first -\u003e creates chapters, then one agent per chapter with one larger orchestrating one. Although agent is the wrong word, maybe one “context window”. Call this part the “Canvas” and have it live inside of your repository, with a global configuration containing personalized templates. This Canvas thus lives right next to the code, probably in some subdirectory of the project root. That way, we’d have access to everything: files, git history, architecture. The way it could be used would be very similar to git, with an init command that sets it up (then you could choose between pre-made configured patterns and a default version from the global configuration).\nWorking Process\nWrite the initial document. Base this on templates (see below). Canvas init detects the document, configures the provider and IDE integration, then initializes the workflow based on and opens it with that in it’s project root. Base discussion off of that, or continue based on prior history. Continuing work happens with the Canvas and the code side by side in the same directory. Keep in Git history if you want TODO NOTE ON BOTTOM=(I know there is some discussion on the value of the chat history being kept as well (although I personally have no opinion on that).) Naturally iterate over the document: mark passages and refer to that, write things inline in the document. Answers come locally in the text directly, instead of in a waterfall of lines of chat output that you have to scroll through and remember and whatnot. Since the answers are mostly locally within the document, very little gets repeated, but the contest are sitll improved. Should save a massive amount of tokens as well.\nCall this “Canvas”. From a design standpoint this is a lot of fun. I like the saying that every project is just an excuse to get more tools. This seems fitting, although then again the project is in itself a tool. It feels a lot like configuring Neovim, just on a higher level of abstraction. For example: Neovim has snippets, meaning you essentially write bits of code you commonly use into a file somewhere in your Neovim configuration along with a name for it. Then, when writing code, you can write that name and have it automatically be replaced by the respective snippet. It even has placeholders. For me it was always a lot of fun to really optimize certain (mostly small) functions, essentially building blocks/modules, and then adding them to my Neovim snippets collection. That was/is kind of my toolbox that I take with me B).\nIn Factorio you have the same idea, namely Blueprints: have a small, modular component, build it to your satisfaction with your custom configurations applied, then blueprint it and reuse wherever.\nTODO Blueprint gif.\nSome example of the many ways this can be used already exist, TODO CLAUDE.md files that contain good C++ practices are an easy one. But this is not limited to “just” the coding aspect. This can be templated in many ways, for example over different programming languages, different stages of a project, or completely different tasks (i.e. research vs. development).\nAlso, this can probably be very easily integrated into all the existing IDEs, via a plugin system or just prompt injection (same thing TODO). An actual ideal IDE would have appropriate UI elements as well, e.g. linking the relevant parts of the Canvas document to code that is open. And for the not losing context part: I think it is vital to be able to make comments and ask questions inline in the document.\nTODO Tony Stark Gif.\nSomething interesting to think about UI wise is how to deal with these “subdiscussions” TODO unify vocabulary. Document first, meaning we have a folder with some .md structure, each locally and small enough to contain a single issue (design decision, bug, …) that is discussed with one agent (they do share context?). New issues raised should open/create a new one. So you’d just work through all the open ones, which sounds reasonable enough. But there would need to be one way to bring these to the forefront. Maybe just some queue with blinking tabs for new ones, they all require responses until all passages are marked as RESOLVED in that document. By that I mean, these documents themselves of course have a structure, and passages in those documents should be tagged with NEW, UNRESOLVED, RESOLVED (TBD)… . Then how to integrate that again in a unified way? Have an “integrate” button that collects all new changes and goes about an iteration of their application.\n^2: Gemini. Google changed it overnight drastically, which made a lot of people angry. Reminds us again to own our tools. TODO\n",
   "wordCount" : "1653",
   "inLanguage": "en",
-  "image": "http://localhost:52824/images/papermod-cover.png","datePublished": "2026-06-06T00:00:00Z",
+  "image": "http://localhost:52862/images/papermod-cover.png","datePublished": "2026-06-06T00:00:00Z",
   "dateModified": "2026-06-06T00:00:00Z",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "http://localhost:52824/posts/losing-context/"
+    "@id": "http://localhost:52862/posts/losing-context/"
   },
   "publisher": {
     "@type": "Organization",
     "name": "brt.fyi",
     "logo": {
       "@type": "ImageObject",
-      "url": "http://localhost:52824/favicon.ico"
+      "url": "http://localhost:52862/favicon.ico"
     }
   }
 }
@@ -132,7 +132,7 @@
     <header class="header">
     <nav class="nav">
         <div class="logo">
-            <a href="http://localhost:52824/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
+            <a href="http://localhost:52862/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
             <div class="logo-switches">
                 <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
                     <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
@@ -158,17 +158,17 @@
         </div>
         <ul id="menu">
             <li>
-                <a href="http://localhost:52824/about/" title="About">
+                <a href="http://localhost:52862/about/" title="About">
                     <span>About</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:52824/tags/" title="Tags">
+                <a href="http://localhost:52862/tags/" title="Tags">
                     <span>Tags</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:52824/publications/" title="Publications">
+                <a href="http://localhost:52862/publications/" title="Publications">
                     <span>Publications</span>
                 </a>
             </li>
@@ -179,7 +179,7 @@
 
 <article class="post-single">
   <header class="post-header">
-    <div class="breadcrumbs"><a href="http://localhost:52824/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:52824/posts/">Posts</a></div>
+    <div class="breadcrumbs"><a href="http://localhost:52862/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:52862/posts/">Posts</a></div>
     <h1 class="post-title entry-hint-parent">
       
       <span class="entry-hint" title="Draft">
@@ -259,12 +259,12 @@ word, maybe one &ldquo;context window&rdquo;. Call this part the &ldquo;Canvas&r
     <ul class="post-tags">
     </ul>
 <nav class="paginav">
-  <a class="prev" href="http://localhost:52824/posts/prime-flow-field/">
+  <a class="prev" href="http://localhost:52862/posts/prime-flow-field/">
     <span class="title">« Prev</span>
     <br>
     <span>Prime Flow Field Background</span>
   </a>
-  <a class="next" href="http://localhost:52824/posts/zurihac-2026/">
+  <a class="next" href="http://localhost:52862/posts/zurihac-2026/">
     <span class="title">Next »</span>
     <br>
     <span></span>
