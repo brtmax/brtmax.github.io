@@ -19,7 +19,7 @@ I've found some posts online about people that have filed the edges off of their
   <img src="/images/mac-book-filing/4.jpg" style="width:100%; border-radius:8px;">
 </div>
 
-I thought along time about how to do it so as not to have it result in a wavy bezel. Although I really wanted to use this project as an excuse to buy a random orbital sander, I very quickly pivoted from this idea because I would probably cause more damage with it than I would with a hand file. Another idea was to 3D print some sort of chamfer to use as a guide, just to have the initial part cleanly taken off at an angle. I played around with this idea for a while but concluded that I could probably not get to the required level of precision I wanted, especially since it would have to hold the file/sandpaper. I ended up just using general purpose metal file I had at hand and progressive sand paper (in block form, strongly recommended). 
+I thought a long time about how to do it so as not to have it result in a wavy bezel. Although I really wanted to use this project as an excuse to buy a random orbital sander, I very quickly pivoted from this idea because I would probably cause more damage with it than I would with a hand file. Another idea was to 3D print some sort of chamfer to use as a guide, just to have the initial part cleanly taken off at an angle. I played around with this idea for a while but concluded that I could probably not get to the required level of precision I wanted, especially since it would have to hold the file/sandpaper. I ended up just using general purpose metal file I had at hand and progressive sand paper (in block form, strongly recommended). 
 
   <img src="/images/mac-book-filing/tools.jpg" style="width:100%; border-radius:8px;">
  

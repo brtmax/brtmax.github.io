@@ -2,23 +2,23 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Cloud on brt.fyi</title>
-    <link>http://localhost:50527/tags/cloud/</link>
+    <link>http://localhost:58247/tags/cloud/</link>
     <description>Recent content in Cloud on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:50527/images/papermod-cover.png</url>
-      <link>http://localhost:50527/images/papermod-cover.png</link>
+      <url>http://localhost:58247/images/papermod-cover.png</url>
+      <link>http://localhost:58247/images/papermod-cover.png</link>
     </image>
     <generator>Hugo -- 0.159.2</generator>
     <language>en</language>
     <copyright>©Max Bretschneider </copyright>
     <lastBuildDate>Fri, 28 Nov 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:50527/tags/cloud/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:58247/tags/cloud/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>ros2-coder-template</title>
-      <link>http://localhost:50527/posts/ros2-coder-template/</link>
+      <link>http://localhost:58247/posts/ros2-coder-template/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:50527/posts/ros2-coder-template/</guid>
+      <guid>http://localhost:58247/posts/ros2-coder-template/</guid>
       <description>A Coder remote workspace template for robotics development in ROS2</description>
     </item>
   </channel>
