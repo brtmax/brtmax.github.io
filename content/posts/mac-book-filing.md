@@ -1,5 +1,5 @@
 ---
-title: I also filed the corners off my MacBook
+title: I also filed the edges off my MacBook
 date: 2026-07-14
 summary: "Modify your tools more!"
 tags: []
