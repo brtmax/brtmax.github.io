@@ -134,7 +134,9 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function resize() {
-    dpr = window.devicePixelRatio || 1;
+    // Cap DPR: a soft, blurry trail field doesn't need retina pixels, and the
+    // full-screen fade fill + rasterisation cost scales with dpr^2.
+    dpr = Math.min(window.devicePixelRatio || 1, 1.5);
     W = window.innerWidth;
     H = window.innerHeight;
     canvas.width = W * dpr;
@@ -189,10 +191,17 @@ document.addEventListener("DOMContentLoaded", () => {
     time += CONFIG.timeStep;
   }
 
-  function loop() {
+  // Throttle to ~30fps: the field morphs slowly, so native refresh (often
+  // 120Hz) just burns cycles. rAF stays armed every frame but does real work
+  // at most once per MIN_DT.
+  let lastFrame = 0;
+  const MIN_DT = 1000 / 30;
+  function loop(now) {
     if (!running) return;
-    step();
     requestAnimationFrame(loop);
+    if (now - lastFrame < MIN_DT) return;
+    lastFrame = now;
+    step();
   }
 
   // render a single rich frame (used for reduced-motion / no animation)
