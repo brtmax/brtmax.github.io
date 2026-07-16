@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" dir="auto" data-theme="dark">
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=58247&amp;path=livereload" data-no-instant defer></script>
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=50815&amp;path=livereload" data-no-instant defer></script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,16 +16,16 @@
 <meta name="keywords" content="math">
 <meta name="description" content="The maths behind the swirly background on this site">
 <meta name="author" content="">
-<link rel="canonical" href="http://localhost:58247/posts/prime-flow-field/">
+<link rel="canonical" href="http://localhost:50815/posts/prime-flow-field/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.d9419833564d122f2ac29dfa57dd5b5295fac2899c3af8dfb995da7d658afe4d.css" integrity="sha256-2UGYM1ZNEi8qwp36V91bUpX6womcOvjfuZXafWWK/k0=" rel="preload stylesheet" as="style">
-<link rel="icon" href="http://localhost:58247/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:58247/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:58247/favicon-32x32.png">
-<link rel="apple-touch-icon" href="http://localhost:58247/apple-touch-icon.png">
-<link rel="mask-icon" href="http://localhost:58247/safari-pinned-tab.svg">
+<link rel="icon" href="http://localhost:50815/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:50815/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:50815/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:50815/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:50815/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" hreflang="en" href="http://localhost:58247/posts/prime-flow-field/">
+<link rel="alternate" hreflang="en" href="http://localhost:50815/posts/prime-flow-field/">
 <noscript>
     <style>
         #theme-toggle,
@@ -60,7 +60,7 @@
 </script>
 
 
-<meta property="og:url" content="http://localhost:58247/posts/prime-flow-field/">
+<meta property="og:url" content="http://localhost:50815/posts/prime-flow-field/">
   <meta property="og:site_name" content="brt.fyi">
   <meta property="og:title" content="Prime Flow Field Background">
   <meta property="og:description" content="The maths behind the swirly background on this site">
@@ -70,9 +70,9 @@
     <meta property="article:published_time" content="2026-06-14T00:00:00+00:00">
     <meta property="article:modified_time" content="2026-06-14T00:00:00+00:00">
     <meta property="article:tag" content="Math">
-      <meta property="og:image" content="http://localhost:58247/images/papermod-cover.png">
+      <meta property="og:image" content="http://localhost:50815/images/papermod-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="http://localhost:58247/images/papermod-cover.png">
+<meta name="twitter:image" content="http://localhost:50815/images/papermod-cover.png">
 <meta name="twitter:title" content="Prime Flow Field Background">
 <meta name="twitter:description" content="The maths behind the swirly background on this site">
 
@@ -86,13 +86,13 @@
       "@type": "ListItem",
       "position":  1 ,
       "name": "Posts",
-      "item": "http://localhost:58247/posts/"
+      "item": "http://localhost:50815/posts/"
     }, 
     {
       "@type": "ListItem",
       "position":  2 ,
       "name": "Prime Flow Field Background",
-      "item": "http://localhost:58247/posts/prime-flow-field/"
+      "item": "http://localhost:50815/posts/prime-flow-field/"
     }
   ]
 }
@@ -107,21 +107,21 @@
   "keywords": [
     "math"
   ],
-  "articleBody": "The background on this site is a flow field computed in your browser. A couple thousand particles drift through a vector field and leave little fading trails. The sine wave frequencies are built from prime numbers.\nIt starts with a single scalar field $\\psi$, a stream function made of one wave per prime $p \\in \\{2, 3, 5, 7, 11, 13\\}$:\n$$ \\psi(x, y, t) = \\sum_{p} \\frac{1}{p} \\, \\sin\\!\\big(pK\\tilde{x} + \\omega_p t\\big) \\, \\cos\\!\\big(pK\\tilde{y} + \\phi_p t\\big) $$Here $K$ sets how big the swirls are and $\\omega_p, \\phi_p$ are slow drifts that make the field breathe. The velocity the particles actually follow is the curl of $\\psi$, i.e. its perpendicular gradient $\\mathbf{v} = \\nabla^{\\perp}\\psi = (\\partial_y\\psi, -\\partial_x\\psi)$. The whole point of going through $\\psi$ is that any field built this way is automatically divergence-free ($\\nabla \\cdot \\mathbf{v} = \\partial_{xy}\\psi - \\partial_{yx}\\psi = 0$), so the flow is incompressible: nothing to flow into or out of, the particles can only go around in circles. That’s why you get clean, closed swirls instead of blobs collapsing to a point.\nAnd the primes a trick for variety. A sum of waves repeats only at the least common multiple of the wave periods, so these wavenumbers leave no smaller-scale repeats. The base tile is scaled past the screen.\n",
-  "wordCount" : "215",
+  "articleBody": "I’ve gotten some influx of people visiting my webpage recently, and there were many questions about my prime flow field background, so I thought I’d go over it in more detail. There were also some mentions about the poor performance, so I optimized it while I was at it .\nAt it’s foundation is a flow field, that’s made by particles drifting through a vector field and leaving little fading trails. I’ll build it up from scratch as I go along.\nFlow Field A flow field is a rule that hands you an arrow at every point $(x, y)$:\n$$ \\mathbf{F}(x, y) = \\big(u(x, y),\\; v(x, y)\\big) $$Here $u$ is how fast to move horizontally and $v$ how fast to move vertically. At each frame the particle checks the arrow where it stands and takes a small step along it:\n$$ x \\leftarrow x + u\\,\\Delta t, \\qquad y \\leftarrow y + v\\,\\Delta t $$Doing that per particle while also fading the old trails a little each frames draws the desired effect.\nThe field, as a function We sample each point It all reduces to one question, asked at every point: which way, and how fast? The answer is a function — feed it a location, it returns an arrow (a velocity):\nfield(nx, ny, t, p) // → [u, v], the velocity at that one point nx, ny — where we’re asking, in the normalized coordinates from above; t — elapsed time, which lets the field drift; hold it fixed and the field stands still; p — a handful of parameters that reshape the field. Motion is then nothing more than sampling this function, over and over. Each frame, a particle looks up the arrow at its own position, takes a small step along it, and leaves a fading mark:\nconst [u, v] = field(particle.x, particle.y, t, p); // the arrow right here particle.x += u * dt; // step along it particle.y += v * dt; // ...and repeat next frame Each particle is disposable, born at a random spot with a lifetime of a few seconds. Starting age is also chosen randomly, so they are all out of step rather than blinking in unison. Each particle melts in as it is born and out as it dies (and then gets reborn at a random other spot).\nThat whole life is one little function:\nspawn(pt) { pt.x = Math.random() * this.W; // a random spot on the canvas pt.y = Math.random() * this.H; pt.life = 60 + Math.random() * 180; // random lifetime (~2–8s at 30fps) pt.age = Math.random() * pt.life; // random starting age → all out of sync pt.color = this.palette.colors[(Math.random() * this.palette.colors.length) | 0]; } The swirls are emergent and depend on the landscape described by our function. We need to define a good one in order to make the swirls appearance feel natural.\nOne swirl Any such landscape can be described as a collection of hills of different heights, $\\psi(\\tilde{x}, \\tilde{y})$: hills where $\\psi$ is large, pits where it is small. The velocity we hand the particles is the perpendicular gradient at the current location in the landscape:\n$$ \\mathbf{F} = \\nabla^{\\perp}\\psi = \\left(\\frac{\\partial \\psi}{\\partial \\tilde{y}},\\; -\\frac{\\partial \\psi}{\\partial \\tilde{x}}\\right) $$The ordinary gradient $\\nabla\\psi$ points straight uphill; by rotating it a quarter turn we make the particles run along the contour lines of $\\psi$ instead of across them. The contour might be extended by other hills that intersect, but ultimately they are closed loops so the flow just goes round and round resulting in the swirl effect. As a bonus, since particles ride contour lines, they never drain into a point, so the flow never collects into clumps.\nThe simplest possible landscape is described by a single Gaussian hill, of height $h$ and width $\\sigma$:\n$$ \\psi(\\tilde{x}, \\tilde{y}) = h \\, e^{-(\\tilde{x}^2 + \\tilde{y}^2) / 2\\sigma^2} $$psi(nx, ny, t, p) { // one Gaussian hill, height p.height and width p.sigma return p.height * Math.exp(-(nx * nx + ny * ny) / (2 * p.sigma * p.sigma)); }, We don’t differentiate that by hand. We just measure the slope of $\\psi$ in each direction and rotate, exactly what $\\nabla^{\\perp}\\psi$ says:\ngradPerpPsi(nx, ny) { const e = 0.008, t = this.time, p = this.p, psi = this.stage.psi; const dPsi_dx = (psi(nx + e, ny, t, p) - psi(nx - e, ny, t, p)) / (2 * e); const dPsi_dy = (psi(nx, ny + e, t, p) - psi(nx, ny - e, t, p)) / (2 * e); return [dPsi_dy, -dPsi_dx]; } I’ve added a small demo in the top right corner displaying a miniature screen and the hill placed inside of it. The actual behavior can be adjusted by dragging peak height below zero and turning the hill into a pit, thereby reversing the swirl. to turn the hill into a pit and watch the swirl reverse.\nVisually it is easier three dimensions, tracking a single particle. The shadow on the floor traces the path you’d see from straight above.\ndrag to rotate A grid of swirls One bump makes one swirl. To fill the screen we need a landscape full of hills and pits and the simplest one that repeats is a product of two sine waves:\n$$ \\psi(\\tilde{x}, \\tilde{y}) = \\sin(k\\tilde{x})\\,\\cos(k\\tilde{y}) $$psi(nx, ny, t, p) { // a repeating egg-carton of hills and pits; the 1/k keeps the flow speed // steady as k changes (differentiating a wave multiplies it by k) const k = 2.2; return Math.sin(k * nx) * Math.cos(k * ny) / k; }, Call that egg-carton.\nSo we need to get from this orderly, tidy grid to a scattered one that never quite repeats. in.\nStacking waves A single wave gives a perfectly regular grid, because its landscape repeats on a fixed pitch. In order to break that regularity we need add more waves and sum them up. We chose $p$ out of a set of primes.\n$$ \\psi(\\tilde{x}, \\tilde{y}) = \\sum_{p}\\; \\frac{1}{p^2}\\, \\sin(pK\\tilde{x} + \\varphi_p)\\,\\cos(pK\\tilde{y} + \\phi_p) $$Each term is a grid of its own at wavenumber $pK$ (higher primes → finer grids), nudged by a fixed phase and weighted by $1/p^2$ so the big, low-frequency swirls lead. (Why $1/p^2$ and not $1/p$? The flow is the derivative of $\\psi$, and differentiating a wave of wavenumber $pK$ multiplies it by $pK$ — so a $1/p^2$ weight in the landscape becomes a $1/p$ weight in the flow. We’ll come back to it.)\npsi(nx, ny, t, p) { const K = 1.15; const primes = [2, 3, 5, 7, 11, 13]; let sum = 0; for (let k = 0; k \u003c primes.length; k++) { const q = primes[k]; if (!p[\"p\" + q]) continue; // this prime switched off // each wave drifts slowly in time; the rates aren't multiples of p, so the // field breathes and never freezes on a (mirror-)symmetric configuration const ax = q * K * nx + q * 0.7 + (0.10 + 0.03 * k) * t; const ay = q * K * ny + q * 1.3 + (0.08 + 0.025 * k) * t; sum += (1 / (q * q)) * Math.sin(ax) * Math.cos(ay); // 1/p^2 in psi -\u003e 1/p in the flow } return sum; }, Switch the primes on one at a time. With one wave you get the grid; add a second at an incommensurate wavenumber and the peaks start pulling off the lattice; by the time all six are on, the mini-map is a scatter of hills and pits with no visible repeat — and the swirls follow.\nPrimes Almost any mix of waves stacked would result in a scattered grid, but we care about repetition. A sum of waves repeats only where all of its terms line up again, so at the least common multiple of their periods. Wave $p$ has period $2\\pi/(pK)$, so the whole field repeats on a tile of size\n$$ \\text{tile} = \\frac{2\\pi}{\\gcd(\\text{wavenumbers}) \\cdot K}. $$Since primes share no common factor besides 1, the tile is as large as it can possibly be, $2\\pi/K$, which is sized to spill past the edge of the screen.\nIf we’d swap in even wavenumbers for example that share $2$ as the $\\gcd$, the tile halves. Now it fits on screen and the pattern visibly tiles.\npsi(nx, ny, t, p) { const K = 1.0; const set = p.commensurate ? [2, 4, 6, 8, 10, 12] : [2, 3, 5, 7, 11, 13]; let sum = 0; for (let k = 0; k \u003c set.length; k++) { const q = set[k]; const ax = q * K * nx + q * 0.7 + (0.10 + 0.03 * k) * t; const ay = q * K * ny + q * 1.3 + (0.08 + 0.025 * k) * t; sum += (1 / (q * q)) * Math.sin(ax) * Math.cos(ay); } return sum; }, That’s the whole point of the primes: any coprime set pushes the repeat period to its maximum, so the base tile outgrows the screen and the field looks endlessly varied.\nNote: to make the effect of the even numbers more visible, I’ve left it a little more zoomed out than it would typically be.\nMaking it breathe Another addition to make it seem less like a snapshot is my making the landscape drift over time. We change each wave’s phase slightly, each at varying rates. The idea is to make it sort of resemble clouds.\nConcretely, the this is done by keeping a clock that ticks forward a little each frame; that clock is fed into every wave’s phase, each with a small rate of its own:\nthis.time += 0.016; // tick the clock once per frame // ...then, per wave (k = 0…5), the phase carries a (rate)·t term: const ax = q * K * nx + q * 0.7 + (0.10 + 0.03 * k) * t; const ay = q * K * ny + q * 1.3 + (0.08 + 0.025 * k) * t; Implementation \u0026 Optimization A few implementation details, since this runs as a live background behind every page and the cost has to stay low.\nThe sketch earlier trimmed some bookkeeping from the real per-frame loop. What actually runs is we sample the arrow, step along it, draw a segment with it’s brightness dependin on its speed, and fades in and out as mentioned. After that, it respawns.\nfor (const pt of this.particles) { const nx = (pt.x - this.cx) / this.scale; const ny = (pt.y - this.cy) / this.scale; const [u, v] = this.velocity(nx, ny); // sample the arrow here const sp = Math.sqrt(u * u + v * v); // speed → brightness const xx = pt.x + u * step, yy = pt.y + v * step; // step along it const edge = Math.min(pt.age, pt.life - pt.age) / 16; // fade in at birth, out at death c.globalAlpha = pal.baseAlpha * (0.35 + 0.65 * Math.min(sp, 1)) * Math.min(1, edge); c.strokeStyle = pt.color; c.beginPath(); c.moveTo(pt.x, pt.y); c.lineTo(xx, yy); c.stroke(); // the trail segment pt.x = xx; pt.y = yy; pt.age++; if (pt.age \u003e= pt.life || xx \u003c -10 || xx \u003e this.W + 10 || yy \u003c -10 || yy \u003e this.H + 10) this.spawn(pt); // reborn when spent or off-screen } This generally cooks the CPU, but we can limit it by capping the pixel ratio. A soft trail field gains nothing from full retina resolution, and fill cost scales with the square of that ratio:\nthis.dpr = Math.min(window.devicePixelRatio || 1, 1.5); // cap the pixel ratio this.canvas.width = w * this.dpr; this.canvas.height = h * this.dpr; The loop is currently throttled to 30 frames a second rather than running at the display’s full refresh rate. With the slow drift of the field the difference is imperceptible.\nloop = (now) =\u003e { if (!this.running) return; requestAnimationFrame(this.loop); if (now - this.lastFrame \u003c this.MIN_DT) return; this.lastFrame = now; this.drawFrame(); this.time += 0.016; if (this.stage.animatedMap \u0026\u0026 (this._mapTick = (this._mapTick | 0) + 1) % 15 === 0) this.renderMap(); }; The velocity itself is the numerical $\\nabla^{\\perp}\\psi$ from earlier, and each demo only animates while it’s scrolled into view.\nOf course these changes leave the per-frame particle work unchanged in shape. With the hardcoded amounts I get 9600 trig calls and 400 draws per frame. Going from the default settings I had before and assuming a 120 Hz display is used, we run it 4x fewer per second. And folding the DPR cap, the full-screen trail-fill scales as: $$fps \\times \\text{dpr}^2$$, so we go from $$120 \\times 2^2$$ to $$30 \\times 1.5^2$$ and thereby have an additional 7x fewer pixels pushed per second.\nSome more pragmatic changes were adding a mobile detection, and running the render engine in a self-contained function rather than in the main thread so it never competes with scrolling/interaction. And of course, adding a button to turn it off entirely. I didn’t have time to do full perf testing yet but at least btop tells me there’s a noticeable improvement.\nNote I have not much Javascript experience, so the code can probably be improved in many places. For this I mostly cared about the mathematics of it. Also, I did not write the 3d demo version in this particular article myself, but used Claude for it.\n",
+  "wordCount" : "2219",
   "inLanguage": "en",
-  "image": "http://localhost:58247/images/papermod-cover.png","datePublished": "2026-06-14T00:00:00Z",
+  "image": "http://localhost:50815/images/papermod-cover.png","datePublished": "2026-06-14T00:00:00Z",
   "dateModified": "2026-06-14T00:00:00Z",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "http://localhost:58247/posts/prime-flow-field/"
+    "@id": "http://localhost:50815/posts/prime-flow-field/"
   },
   "publisher": {
     "@type": "Organization",
     "name": "brt.fyi",
     "logo": {
       "@type": "ImageObject",
-      "url": "http://localhost:58247/favicon.ico"
+      "url": "http://localhost:50815/favicon.ico"
     }
   }
 }
@@ -133,7 +133,7 @@
     <header class="header">
     <nav class="nav">
         <div class="logo">
-            <a href="http://localhost:58247/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
+            <a href="http://localhost:50815/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
             <div class="logo-switches">
                 <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
                     <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
@@ -159,17 +159,17 @@
         </div>
         <ul id="menu">
             <li>
-                <a href="http://localhost:58247/about/" title="About">
+                <a href="http://localhost:50815/about/" title="About">
                     <span>About</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:58247/tags/" title="Tags">
+                <a href="http://localhost:50815/tags/" title="Tags">
                     <span>Tags</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:58247/publications/" title="Publications">
+                <a href="http://localhost:50815/publications/" title="Publications">
                     <span>Publications</span>
                 </a>
             </li>
@@ -180,50 +180,259 @@
 
 <article class="post-single">
   <header class="post-header">
-    <div class="breadcrumbs"><a href="http://localhost:58247/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:58247/posts/">Posts</a></div>
+    <div class="breadcrumbs"><a href="http://localhost:50815/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:50815/posts/">Posts</a></div>
     <h1 class="post-title entry-hint-parent">
       Prime Flow Field Background
     </h1>
-    <div class="post-meta"><span title='2026-06-14 00:00:00 +0000 UTC'>June 14, 2026</span>&nbsp;·&nbsp;<span>2 min</span>
+    <div class="post-meta"><span title='2026-06-14 00:00:00 +0000 UTC'>June 14, 2026</span>&nbsp;·&nbsp;<span>11 min</span>
 
 </div>
   </header> 
-  <div class="post-content"><p>The background on this site is a flow field computed in your browser. A
-couple thousand particles drift through a vector field and leave little fading
-trails. The sine wave frequencies are built from prime numbers.</p>
-<p>It starts with a single scalar field $\psi$, a
-<a href="https://en.wikipedia.org/wiki/Stream_function">stream function</a> made of one wave
-per prime $p \in \{2, 3, 5, 7, 11, 13\}$:</p>
+  <div class="post-content"><p>I&rsquo;ve gotten some influx of people visiting my webpage recently, and there were many questions about my prime flow field background, so I thought I&rsquo;d go over it in more detail. There were also some mentions about the poor performance, so I optimized it while I was at it .</p>
+<hr>
+<p>At it&rsquo;s foundation is a flow field, that&rsquo;s made by particles drifting through a vector field and leaving little fading trails. I&rsquo;ll build it up from scratch as I go along.</p>
+<h3 id="flow-field">Flow Field<a hidden class="anchor" aria-hidden="true" href="#flow-field">#</a></h3>
+<p>A flow field is a rule that hands you an arrow at every point $(x, y)$:</p>
 $$
-\psi(x, y, t) = \sum_{p} \frac{1}{p} \,
-\sin\!\big(pK\tilde{x} + \omega_p t\big) \,
-\cos\!\big(pK\tilde{y} + \phi_p t\big)
-$$<p>Here $K$ sets how big the swirls are and $\omega_p, \phi_p$ are slow drifts that
-make the field breathe. The velocity the particles actually follow is the <em>curl</em>
-of $\psi$, i.e. its perpendicular gradient $\mathbf{v} = \nabla^{\perp}\psi =
-(\partial_y\psi, -\partial_x\psi)$. The whole point of going through $\psi$ is
-that any field built this way is automatically divergence-free
-($\nabla \cdot \mathbf{v} = \partial_{xy}\psi - \partial_{yx}\psi = 0$), so the
-flow is <a href="https://en.wikipedia.org/wiki/Incompressible_flow">incompressible</a>:
-nothing to flow into or out of, the particles can only go around in circles.
-That&rsquo;s why you get clean, closed swirls instead of blobs collapsing to a point.</p>
-<p>And the primes a trick for variety. A sum of waves repeats only at the
-least common multiple of the wave periods, so these wavenumbers leave no smaller-scale repeats. The base tile is scaled past the screen.</p>
+\mathbf{F}(x, y) = \big(u(x, y),\; v(x, y)\big)
+$$<p>Here $u$ is how fast to move horizontally and $v$ how fast to move vertically. At each frame the particle checks the arrow where it stands and takes a small step along it:</p>
+$$
+x \leftarrow x + u\,\Delta t, \qquad y \leftarrow y + v\,\Delta t
+$$<p>Doing that per particle while also fading the old trails a little each frames draws the desired effect.</p>
+<h2 id="the-field-as-a-function">The field, as a function<a hidden class="anchor" aria-hidden="true" href="#the-field-as-a-function">#</a></h2>
+<p>We sample each point
+It all reduces to one question, asked at every point: <em>which way, and how fast?</em>
+The answer is a function — feed it a location, it returns an arrow (a velocity):</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-js" data-lang="js"><span class="line"><span class="cl"><span class="nx">field</span><span class="p">(</span><span class="nx">nx</span><span class="p">,</span> <span class="nx">ny</span><span class="p">,</span> <span class="nx">t</span><span class="p">,</span> <span class="nx">p</span><span class="p">)</span>   <span class="c1">// → [u, v], the velocity at that one point
+</span></span></span></code></pre></div><ul>
+<li><strong><code>nx</code>, <code>ny</code></strong> — where we&rsquo;re asking, in the normalized coordinates from above;</li>
+<li><strong><code>t</code></strong> — elapsed time, which lets the field drift; hold it fixed and the field
+stands still;</li>
+<li><strong><code>p</code></strong> — a handful of parameters that reshape the field.</li>
+</ul>
+<p>Motion is then nothing more than sampling this function, over and over. Each frame,
+a particle looks up the arrow at its own position, takes a small step along it, and
+leaves a fading mark:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-js" data-lang="js"><span class="line"><span class="cl"><span class="kr">const</span> <span class="p">[</span><span class="nx">u</span><span class="p">,</span> <span class="nx">v</span><span class="p">]</span> <span class="o">=</span> <span class="nx">field</span><span class="p">(</span><span class="nx">particle</span><span class="p">.</span><span class="nx">x</span><span class="p">,</span> <span class="nx">particle</span><span class="p">.</span><span class="nx">y</span><span class="p">,</span> <span class="nx">t</span><span class="p">,</span> <span class="nx">p</span><span class="p">);</span>  <span class="c1">// the arrow right here
+</span></span></span><span class="line"><span class="cl"><span class="nx">particle</span><span class="p">.</span><span class="nx">x</span> <span class="o">+=</span> <span class="nx">u</span> <span class="o">*</span> <span class="nx">dt</span><span class="p">;</span>                                <span class="c1">// step along it
+</span></span></span><span class="line"><span class="cl"><span class="nx">particle</span><span class="p">.</span><span class="nx">y</span> <span class="o">+=</span> <span class="nx">v</span> <span class="o">*</span> <span class="nx">dt</span><span class="p">;</span>                                <span class="c1">// ...and repeat next frame
+</span></span></span></code></pre></div><p>Each particle is disposable, born at a random spot with a lifetime of a few seconds. Starting age is also chosen randomly, so they are all out of step rather than blinking in unison. Each particle melts in as it is born and out as it dies (and then gets reborn at a random other spot).</p>
+<p>That whole life is one little function:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-js" data-lang="js"><span class="line"><span class="cl"><span class="nx">spawn</span><span class="p">(</span><span class="nx">pt</span><span class="p">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">pt</span><span class="p">.</span><span class="nx">x</span> <span class="o">=</span> <span class="nb">Math</span><span class="p">.</span><span class="nx">random</span><span class="p">()</span> <span class="o">*</span> <span class="k">this</span><span class="p">.</span><span class="nx">W</span><span class="p">;</span>                 <span class="c1">// a random spot on the canvas
+</span></span></span><span class="line"><span class="cl">  <span class="nx">pt</span><span class="p">.</span><span class="nx">y</span> <span class="o">=</span> <span class="nb">Math</span><span class="p">.</span><span class="nx">random</span><span class="p">()</span> <span class="o">*</span> <span class="k">this</span><span class="p">.</span><span class="nx">H</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">pt</span><span class="p">.</span><span class="nx">life</span> <span class="o">=</span> <span class="mi">60</span> <span class="o">+</span> <span class="nb">Math</span><span class="p">.</span><span class="nx">random</span><span class="p">()</span> <span class="o">*</span> <span class="mi">180</span><span class="p">;</span>            <span class="c1">// random lifetime (~2–8s at 30fps)
+</span></span></span><span class="line"><span class="cl">  <span class="nx">pt</span><span class="p">.</span><span class="nx">age</span> <span class="o">=</span> <span class="nb">Math</span><span class="p">.</span><span class="nx">random</span><span class="p">()</span> <span class="o">*</span> <span class="nx">pt</span><span class="p">.</span><span class="nx">life</span><span class="p">;</span>              <span class="c1">// random starting age → all out of sync
+</span></span></span><span class="line"><span class="cl">  <span class="nx">pt</span><span class="p">.</span><span class="nx">color</span> <span class="o">=</span> <span class="k">this</span><span class="p">.</span><span class="nx">palette</span><span class="p">.</span><span class="nx">colors</span><span class="p">[(</span><span class="nb">Math</span><span class="p">.</span><span class="nx">random</span><span class="p">()</span> <span class="o">*</span> <span class="k">this</span><span class="p">.</span><span class="nx">palette</span><span class="p">.</span><span class="nx">colors</span><span class="p">.</span><span class="nx">length</span><span class="p">)</span> <span class="o">|</span> <span class="mi">0</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span></span></span></code></pre></div>
+
+<p>The swirls are emergent and depend on the <em>landscape</em> described by our function. We need to define a good one in order to make the swirls appearance feel natural.</p>
+<h2 id="one-swirl">One swirl<a hidden class="anchor" aria-hidden="true" href="#one-swirl">#</a></h2>
+<p>Any such landscape can be described as a collection of hills of different heights, $\psi(\tilde{x}, \tilde{y})$: hills where $\psi$ is large, pits where it is small. The velocity we hand the particles is the perpendicular gradient at the current location in the landscape:</p>
+$$
+\mathbf{F} = \nabla^{\perp}\psi = \left(\frac{\partial \psi}{\partial \tilde{y}},\;
+-\frac{\partial \psi}{\partial \tilde{x}}\right)
+$$<p>The ordinary gradient $\nabla\psi$ points straight uphill; by rotating it a quarter
+turn we make the particles run <em>along</em> the contour lines of $\psi$ instead of across
+them. The contour might be extended by other hills that intersect, but ultimately they are closed loops so the flow just goes round and round resulting in the swirl effect. As a bonus, since particles ride contour lines, they never drain into a point, so the flow never collects into clumps.</p>
+<p>The simplest possible landscape is described by a single Gaussian hill, of height $h$ and width
+$\sigma$:</p>
+$$
+\psi(\tilde{x}, \tilde{y}) = h \, e^{-(\tilde{x}^2 + \tilde{y}^2) / 2\sigma^2}
+$$<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-js" data-lang="js"><span class="line"><span class="cl"><span class="nx">psi</span><span class="p">(</span><span class="nx">nx</span><span class="p">,</span> <span class="nx">ny</span><span class="p">,</span> <span class="nx">t</span><span class="p">,</span> <span class="nx">p</span><span class="p">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="c1">// one Gaussian hill, height p.height and width p.sigma
+</span></span></span><span class="line"><span class="cl">  <span class="k">return</span> <span class="nx">p</span><span class="p">.</span><span class="nx">height</span> <span class="o">*</span> <span class="nb">Math</span><span class="p">.</span><span class="nx">exp</span><span class="p">(</span><span class="o">-</span><span class="p">(</span><span class="nx">nx</span> <span class="o">*</span> <span class="nx">nx</span> <span class="o">+</span> <span class="nx">ny</span> <span class="o">*</span> <span class="nx">ny</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="nx">p</span><span class="p">.</span><span class="nx">sigma</span> <span class="o">*</span> <span class="nx">p</span><span class="p">.</span><span class="nx">sigma</span><span class="p">));</span>
+</span></span><span class="line"><span class="cl"><span class="p">},</span></span></span></code></pre></div>
+
+<p>We don&rsquo;t differentiate that by hand. We just measure the slope of $\psi$
+in each direction and rotate, exactly what $\nabla^{\perp}\psi$ says:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-js" data-lang="js"><span class="line"><span class="cl"><span class="nx">gradPerpPsi</span><span class="p">(</span><span class="nx">nx</span><span class="p">,</span> <span class="nx">ny</span><span class="p">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="kr">const</span> <span class="nx">e</span> <span class="o">=</span> <span class="mf">0.008</span><span class="p">,</span> <span class="nx">t</span> <span class="o">=</span> <span class="k">this</span><span class="p">.</span><span class="nx">time</span><span class="p">,</span> <span class="nx">p</span> <span class="o">=</span> <span class="k">this</span><span class="p">.</span><span class="nx">p</span><span class="p">,</span> <span class="nx">psi</span> <span class="o">=</span> <span class="k">this</span><span class="p">.</span><span class="nx">stage</span><span class="p">.</span><span class="nx">psi</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">  <span class="kr">const</span> <span class="nx">dPsi_dx</span> <span class="o">=</span> <span class="p">(</span><span class="nx">psi</span><span class="p">(</span><span class="nx">nx</span> <span class="o">+</span> <span class="nx">e</span><span class="p">,</span> <span class="nx">ny</span><span class="p">,</span> <span class="nx">t</span><span class="p">,</span> <span class="nx">p</span><span class="p">)</span> <span class="o">-</span> <span class="nx">psi</span><span class="p">(</span><span class="nx">nx</span> <span class="o">-</span> <span class="nx">e</span><span class="p">,</span> <span class="nx">ny</span><span class="p">,</span> <span class="nx">t</span><span class="p">,</span> <span class="nx">p</span><span class="p">))</span> <span class="o">/</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="nx">e</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">  <span class="kr">const</span> <span class="nx">dPsi_dy</span> <span class="o">=</span> <span class="p">(</span><span class="nx">psi</span><span class="p">(</span><span class="nx">nx</span><span class="p">,</span> <span class="nx">ny</span> <span class="o">+</span> <span class="nx">e</span><span class="p">,</span> <span class="nx">t</span><span class="p">,</span> <span class="nx">p</span><span class="p">)</span> <span class="o">-</span> <span class="nx">psi</span><span class="p">(</span><span class="nx">nx</span><span class="p">,</span> <span class="nx">ny</span> <span class="o">-</span> <span class="nx">e</span><span class="p">,</span> <span class="nx">t</span><span class="p">,</span> <span class="nx">p</span><span class="p">))</span> <span class="o">/</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="nx">e</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">  <span class="k">return</span> <span class="p">[</span><span class="nx">dPsi_dy</span><span class="p">,</span> <span class="o">-</span><span class="nx">dPsi_dx</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span></span></span></code></pre></div>
+
+<p>I&rsquo;ve added a small demo in the top right corner displaying a miniature screen and the hill placed inside of it. The actual behavior can be adjusted by dragging <code>peak height</code> below zero and turning the hill into a pit, thereby reversing the swirl.
+to turn the hill into a pit and watch the swirl reverse.</p>
+<figure class="flow-demo" data-stage="swirl">
+  <canvas></canvas>
+  <div class="flow-demo-controls"></div>
+</figure><script src="/js/flow-demos.js" defer></script>
+<p>Visually it is easier three dimensions, tracking a single particle. The shadow on the floor traces the path you&rsquo;d see from straight above.</p>
+<figure class="surface-demo">
+  <canvas></canvas>
+  <span class="surface-demo-hint">drag to rotate</span>
+</figure><script src="/js/surface3d.js" defer></script>
+<h2 id="a-grid-of-swirls">A grid of swirls<a hidden class="anchor" aria-hidden="true" href="#a-grid-of-swirls">#</a></h2>
+<p>One bump makes one swirl. To fill the screen we need a landscape full of hills and
+pits and the simplest one that repeats is a product of two sine waves:</p>
+$$
+\psi(\tilde{x}, \tilde{y}) = \sin(k\tilde{x})\,\cos(k\tilde{y})
+$$<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-js" data-lang="js"><span class="line"><span class="cl"><span class="nx">psi</span><span class="p">(</span><span class="nx">nx</span><span class="p">,</span> <span class="nx">ny</span><span class="p">,</span> <span class="nx">t</span><span class="p">,</span> <span class="nx">p</span><span class="p">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="c1">// a repeating egg-carton of hills and pits; the 1/k keeps the flow speed
+</span></span></span><span class="line"><span class="cl">  <span class="c1">// steady as k changes (differentiating a wave multiplies it by k)
+</span></span></span><span class="line"><span class="cl">  <span class="kr">const</span> <span class="nx">k</span> <span class="o">=</span> <span class="mf">2.2</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">  <span class="k">return</span> <span class="nb">Math</span><span class="p">.</span><span class="nx">sin</span><span class="p">(</span><span class="nx">k</span> <span class="o">*</span> <span class="nx">nx</span><span class="p">)</span> <span class="o">*</span> <span class="nb">Math</span><span class="p">.</span><span class="nx">cos</span><span class="p">(</span><span class="nx">k</span> <span class="o">*</span> <span class="nx">ny</span><span class="p">)</span> <span class="o">/</span> <span class="nx">k</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="p">},</span></span></span></code></pre></div>
+
+<p>Call that egg-carton.</p>
+<figure class="flow-demo" data-stage="follow">
+  <canvas></canvas>
+  <div class="flow-demo-controls"></div>
+</figure>
+<p>So we need to get from this orderly, tidy grid to a scattered one that never quite repeats.
+in.</p>
+<h2 id="stacking-waves">Stacking waves<a hidden class="anchor" aria-hidden="true" href="#stacking-waves">#</a></h2>
+<p>A single wave gives a perfectly regular grid, because its landscape repeats on a
+fixed pitch. In order to break that regularity we need add more waves and sum them up. We chose $p$ out of a set of primes.</p>
+$$
+\psi(\tilde{x}, \tilde{y}) = \sum_{p}\; \frac{1}{p^2}\,
+\sin(pK\tilde{x} + \varphi_p)\,\cos(pK\tilde{y} + \phi_p)
+$$<p>Each term is a grid of its own at wavenumber $pK$ (higher primes → finer grids),
+nudged by a fixed phase and weighted by $1/p^2$ so the big, low-frequency swirls
+lead. (Why $1/p^2$ and not $1/p$? The flow is the <em>derivative</em> of $\psi$, and
+differentiating a wave of wavenumber $pK$ multiplies it by $pK$ — so a $1/p^2$
+weight in the landscape becomes a $1/p$ weight in the flow. We&rsquo;ll come back to it.)</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-js" data-lang="js"><span class="line"><span class="cl"><span class="nx">psi</span><span class="p">(</span><span class="nx">nx</span><span class="p">,</span> <span class="nx">ny</span><span class="p">,</span> <span class="nx">t</span><span class="p">,</span> <span class="nx">p</span><span class="p">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="kr">const</span> <span class="nx">K</span> <span class="o">=</span> <span class="mf">1.15</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">  <span class="kr">const</span> <span class="nx">primes</span> <span class="o">=</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">11</span><span class="p">,</span> <span class="mi">13</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl">  <span class="kd">let</span> <span class="nx">sum</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">  <span class="k">for</span> <span class="p">(</span><span class="kd">let</span> <span class="nx">k</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="nx">k</span> <span class="o">&lt;</span> <span class="nx">primes</span><span class="p">.</span><span class="nx">length</span><span class="p">;</span> <span class="nx">k</span><span class="o">++</span><span class="p">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kr">const</span> <span class="nx">q</span> <span class="o">=</span> <span class="nx">primes</span><span class="p">[</span><span class="nx">k</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl">    <span class="k">if</span> <span class="p">(</span><span class="o">!</span><span class="nx">p</span><span class="p">[</span><span class="s2">&#34;p&#34;</span> <span class="o">+</span> <span class="nx">q</span><span class="p">])</span> <span class="k">continue</span><span class="p">;</span>          <span class="c1">// this prime switched off
+</span></span></span><span class="line"><span class="cl">    <span class="c1">// each wave drifts slowly in time; the rates aren&#39;t multiples of p, so the
+</span></span></span><span class="line"><span class="cl">    <span class="c1">// field breathes and never freezes on a (mirror-)symmetric configuration
+</span></span></span><span class="line"><span class="cl">    <span class="kr">const</span> <span class="nx">ax</span> <span class="o">=</span> <span class="nx">q</span> <span class="o">*</span> <span class="nx">K</span> <span class="o">*</span> <span class="nx">nx</span> <span class="o">+</span> <span class="nx">q</span> <span class="o">*</span> <span class="mf">0.7</span> <span class="o">+</span> <span class="p">(</span><span class="mf">0.10</span> <span class="o">+</span> <span class="mf">0.03</span> <span class="o">*</span> <span class="nx">k</span><span class="p">)</span> <span class="o">*</span> <span class="nx">t</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">    <span class="kr">const</span> <span class="nx">ay</span> <span class="o">=</span> <span class="nx">q</span> <span class="o">*</span> <span class="nx">K</span> <span class="o">*</span> <span class="nx">ny</span> <span class="o">+</span> <span class="nx">q</span> <span class="o">*</span> <span class="mf">1.3</span> <span class="o">+</span> <span class="p">(</span><span class="mf">0.08</span> <span class="o">+</span> <span class="mf">0.025</span> <span class="o">*</span> <span class="nx">k</span><span class="p">)</span> <span class="o">*</span> <span class="nx">t</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">sum</span> <span class="o">+=</span> <span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="p">(</span><span class="nx">q</span> <span class="o">*</span> <span class="nx">q</span><span class="p">))</span> <span class="o">*</span> <span class="nb">Math</span><span class="p">.</span><span class="nx">sin</span><span class="p">(</span><span class="nx">ax</span><span class="p">)</span> <span class="o">*</span> <span class="nb">Math</span><span class="p">.</span><span class="nx">cos</span><span class="p">(</span><span class="nx">ay</span><span class="p">);</span>   <span class="c1">// 1/p^2 in psi -&gt; 1/p in the flow
+</span></span></span><span class="line"><span class="cl">  <span class="p">}</span>
+</span></span><span class="line"><span class="cl">  <span class="k">return</span> <span class="nx">sum</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="p">},</span></span></span></code></pre></div>
+
+<p>Switch the primes on one at a time. With one wave you get the grid; add a second at
+an incommensurate wavenumber and the peaks start pulling off the lattice; by the
+time all six are on, the mini-map is a scatter of hills and pits with no visible
+repeat — and the swirls follow.</p>
+<figure class="flow-demo" data-stage="primes">
+  <canvas></canvas>
+  <div class="flow-demo-controls"></div>
+</figure>
+<h2 id="primes">Primes<a hidden class="anchor" aria-hidden="true" href="#primes">#</a></h2>
+<p>Almost any mix of waves stacked would result in a scattered grid, but we care about <em>repetition</em>. A sum of waves repeats only where all of its terms line up again, so at the least common multiple of their periods. Wave $p$ has period $2\pi/(pK)$, so the whole field repeats on a tile of size</p>
+$$
+\text{tile} = \frac{2\pi}{\gcd(\text{wavenumbers}) \cdot K}.
+$$<p>Since primes share no common factor besides 1, the tile is as large as it can possibly be, $2\pi/K$, which is sized to spill past the edge of the screen.</p>
+<p>If we&rsquo;d swap in even wavenumbers for example that share $2$ as the $\gcd$, the tile halves. Now it fits on screen and the pattern visibly tiles.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-js" data-lang="js"><span class="line"><span class="cl"><span class="nx">psi</span><span class="p">(</span><span class="nx">nx</span><span class="p">,</span> <span class="nx">ny</span><span class="p">,</span> <span class="nx">t</span><span class="p">,</span> <span class="nx">p</span><span class="p">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="kr">const</span> <span class="nx">K</span> <span class="o">=</span> <span class="mf">1.0</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">  <span class="kr">const</span> <span class="nx">set</span> <span class="o">=</span> <span class="nx">p</span><span class="p">.</span><span class="nx">commensurate</span> <span class="o">?</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">12</span><span class="p">]</span> <span class="o">:</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">11</span><span class="p">,</span> <span class="mi">13</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl">  <span class="kd">let</span> <span class="nx">sum</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">  <span class="k">for</span> <span class="p">(</span><span class="kd">let</span> <span class="nx">k</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="nx">k</span> <span class="o">&lt;</span> <span class="nx">set</span><span class="p">.</span><span class="nx">length</span><span class="p">;</span> <span class="nx">k</span><span class="o">++</span><span class="p">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kr">const</span> <span class="nx">q</span> <span class="o">=</span> <span class="nx">set</span><span class="p">[</span><span class="nx">k</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl">    <span class="kr">const</span> <span class="nx">ax</span> <span class="o">=</span> <span class="nx">q</span> <span class="o">*</span> <span class="nx">K</span> <span class="o">*</span> <span class="nx">nx</span> <span class="o">+</span> <span class="nx">q</span> <span class="o">*</span> <span class="mf">0.7</span> <span class="o">+</span> <span class="p">(</span><span class="mf">0.10</span> <span class="o">+</span> <span class="mf">0.03</span> <span class="o">*</span> <span class="nx">k</span><span class="p">)</span> <span class="o">*</span> <span class="nx">t</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">    <span class="kr">const</span> <span class="nx">ay</span> <span class="o">=</span> <span class="nx">q</span> <span class="o">*</span> <span class="nx">K</span> <span class="o">*</span> <span class="nx">ny</span> <span class="o">+</span> <span class="nx">q</span> <span class="o">*</span> <span class="mf">1.3</span> <span class="o">+</span> <span class="p">(</span><span class="mf">0.08</span> <span class="o">+</span> <span class="mf">0.025</span> <span class="o">*</span> <span class="nx">k</span><span class="p">)</span> <span class="o">*</span> <span class="nx">t</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">sum</span> <span class="o">+=</span> <span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="p">(</span><span class="nx">q</span> <span class="o">*</span> <span class="nx">q</span><span class="p">))</span> <span class="o">*</span> <span class="nb">Math</span><span class="p">.</span><span class="nx">sin</span><span class="p">(</span><span class="nx">ax</span><span class="p">)</span> <span class="o">*</span> <span class="nb">Math</span><span class="p">.</span><span class="nx">cos</span><span class="p">(</span><span class="nx">ay</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">  <span class="p">}</span>
+</span></span><span class="line"><span class="cl">  <span class="k">return</span> <span class="nx">sum</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="p">},</span></span></span></code></pre></div>
+
+<figure class="flow-demo" data-stage="tiling">
+  <canvas></canvas>
+  <div class="flow-demo-controls"></div>
+</figure>
+<p>That&rsquo;s the whole point of the primes: any coprime set pushes the repeat period to
+its maximum, so the base tile outgrows the screen and the field looks endlessly
+varied.</p>
+<p><strong>Note:</strong> to make the effect of the even numbers more visible, I&rsquo;ve left it a little more zoomed out than it would typically be.</p>
+<h2 id="making-it-breathe">Making it breathe<a hidden class="anchor" aria-hidden="true" href="#making-it-breathe">#</a></h2>
+<p>Another addition to make it seem less like a snapshot is my making the landscape drift
+over time. We change each wave&rsquo;s phase slightly, each at varying rates. The idea is to
+make it sort of resemble clouds.</p>
+<p>Concretely, the this is done by keeping a clock that ticks forward a little each frame;
+that clock is fed into every wave&rsquo;s phase, each with a small rate of its own:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-js" data-lang="js"><span class="line"><span class="cl"><span class="k">this</span><span class="p">.</span><span class="nx">time</span> <span class="o">+=</span> <span class="mf">0.016</span><span class="p">;</span>               <span class="c1">// tick the clock once per frame
+</span></span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// ...then, per wave (k = 0…5), the phase carries a (rate)·t term:
+</span></span></span><span class="line"><span class="cl"><span class="kr">const</span> <span class="nx">ax</span> <span class="o">=</span> <span class="nx">q</span> <span class="o">*</span> <span class="nx">K</span> <span class="o">*</span> <span class="nx">nx</span> <span class="o">+</span> <span class="nx">q</span> <span class="o">*</span> <span class="mf">0.7</span> <span class="o">+</span> <span class="p">(</span><span class="mf">0.10</span> <span class="o">+</span> <span class="mf">0.03</span> <span class="o">*</span> <span class="nx">k</span><span class="p">)</span> <span class="o">*</span> <span class="nx">t</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="kr">const</span> <span class="nx">ay</span> <span class="o">=</span> <span class="nx">q</span> <span class="o">*</span> <span class="nx">K</span> <span class="o">*</span> <span class="nx">ny</span> <span class="o">+</span> <span class="nx">q</span> <span class="o">*</span> <span class="mf">1.3</span> <span class="o">+</span> <span class="p">(</span><span class="mf">0.08</span> <span class="o">+</span> <span class="mf">0.025</span> <span class="o">*</span> <span class="nx">k</span><span class="p">)</span> <span class="o">*</span> <span class="nx">t</span><span class="p">;</span>
+</span></span></code></pre></div><h2 id="implementation--optimization">Implementation &amp; Optimization<a hidden class="anchor" aria-hidden="true" href="#implementation--optimization">#</a></h2>
+<p>A few implementation details, since this runs as a live background behind every page
+and the cost has to stay low.</p>
+<p>The sketch earlier trimmed some bookkeeping from the real per-frame loop. What actually runs
+is we sample the arrow, step along it, draw a segment with it&rsquo;s brightness dependin on its
+speed, and fades in and out as mentioned. After that, it respawns.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-js" data-lang="js"><span class="line"><span class="cl"><span class="k">for</span> <span class="p">(</span><span class="kr">const</span> <span class="nx">pt</span> <span class="k">of</span> <span class="k">this</span><span class="p">.</span><span class="nx">particles</span><span class="p">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="kr">const</span> <span class="nx">nx</span> <span class="o">=</span> <span class="p">(</span><span class="nx">pt</span><span class="p">.</span><span class="nx">x</span> <span class="o">-</span> <span class="k">this</span><span class="p">.</span><span class="nx">cx</span><span class="p">)</span> <span class="o">/</span> <span class="k">this</span><span class="p">.</span><span class="nx">scale</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">  <span class="kr">const</span> <span class="nx">ny</span> <span class="o">=</span> <span class="p">(</span><span class="nx">pt</span><span class="p">.</span><span class="nx">y</span> <span class="o">-</span> <span class="k">this</span><span class="p">.</span><span class="nx">cy</span><span class="p">)</span> <span class="o">/</span> <span class="k">this</span><span class="p">.</span><span class="nx">scale</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">  <span class="kr">const</span> <span class="p">[</span><span class="nx">u</span><span class="p">,</span> <span class="nx">v</span><span class="p">]</span> <span class="o">=</span> <span class="k">this</span><span class="p">.</span><span class="nx">velocity</span><span class="p">(</span><span class="nx">nx</span><span class="p">,</span> <span class="nx">ny</span><span class="p">);</span>                    <span class="c1">// sample the arrow here
+</span></span></span><span class="line"><span class="cl">  <span class="kr">const</span> <span class="nx">sp</span> <span class="o">=</span> <span class="nb">Math</span><span class="p">.</span><span class="nx">sqrt</span><span class="p">(</span><span class="nx">u</span> <span class="o">*</span> <span class="nx">u</span> <span class="o">+</span> <span class="nx">v</span> <span class="o">*</span> <span class="nx">v</span><span class="p">);</span>                     <span class="c1">// speed → brightness
+</span></span></span><span class="line"><span class="cl">  <span class="kr">const</span> <span class="nx">xx</span> <span class="o">=</span> <span class="nx">pt</span><span class="p">.</span><span class="nx">x</span> <span class="o">+</span> <span class="nx">u</span> <span class="o">*</span> <span class="nx">step</span><span class="p">,</span> <span class="nx">yy</span> <span class="o">=</span> <span class="nx">pt</span><span class="p">.</span><span class="nx">y</span> <span class="o">+</span> <span class="nx">v</span> <span class="o">*</span> <span class="nx">step</span><span class="p">;</span>        <span class="c1">// step along it
+</span></span></span><span class="line"><span class="cl">  <span class="kr">const</span> <span class="nx">edge</span> <span class="o">=</span> <span class="nb">Math</span><span class="p">.</span><span class="nx">min</span><span class="p">(</span><span class="nx">pt</span><span class="p">.</span><span class="nx">age</span><span class="p">,</span> <span class="nx">pt</span><span class="p">.</span><span class="nx">life</span> <span class="o">-</span> <span class="nx">pt</span><span class="p">.</span><span class="nx">age</span><span class="p">)</span> <span class="o">/</span> <span class="mi">16</span><span class="p">;</span>    <span class="c1">// fade in at birth, out at death
+</span></span></span><span class="line"><span class="cl">  <span class="nx">c</span><span class="p">.</span><span class="nx">globalAlpha</span> <span class="o">=</span> <span class="nx">pal</span><span class="p">.</span><span class="nx">baseAlpha</span> <span class="o">*</span> <span class="p">(</span><span class="mf">0.35</span> <span class="o">+</span> <span class="mf">0.65</span> <span class="o">*</span> <span class="nb">Math</span><span class="p">.</span><span class="nx">min</span><span class="p">(</span><span class="nx">sp</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span> <span class="o">*</span> <span class="nb">Math</span><span class="p">.</span><span class="nx">min</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nx">edge</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">c</span><span class="p">.</span><span class="nx">strokeStyle</span> <span class="o">=</span> <span class="nx">pt</span><span class="p">.</span><span class="nx">color</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">c</span><span class="p">.</span><span class="nx">beginPath</span><span class="p">();</span> <span class="nx">c</span><span class="p">.</span><span class="nx">moveTo</span><span class="p">(</span><span class="nx">pt</span><span class="p">.</span><span class="nx">x</span><span class="p">,</span> <span class="nx">pt</span><span class="p">.</span><span class="nx">y</span><span class="p">);</span> <span class="nx">c</span><span class="p">.</span><span class="nx">lineTo</span><span class="p">(</span><span class="nx">xx</span><span class="p">,</span> <span class="nx">yy</span><span class="p">);</span> <span class="nx">c</span><span class="p">.</span><span class="nx">stroke</span><span class="p">();</span>  <span class="c1">// the trail segment
+</span></span></span><span class="line"><span class="cl">  <span class="nx">pt</span><span class="p">.</span><span class="nx">x</span> <span class="o">=</span> <span class="nx">xx</span><span class="p">;</span> <span class="nx">pt</span><span class="p">.</span><span class="nx">y</span> <span class="o">=</span> <span class="nx">yy</span><span class="p">;</span> <span class="nx">pt</span><span class="p">.</span><span class="nx">age</span><span class="o">++</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">  <span class="k">if</span> <span class="p">(</span><span class="nx">pt</span><span class="p">.</span><span class="nx">age</span> <span class="o">&gt;=</span> <span class="nx">pt</span><span class="p">.</span><span class="nx">life</span> <span class="o">||</span> <span class="nx">xx</span> <span class="o">&lt;</span> <span class="o">-</span><span class="mi">10</span> <span class="o">||</span> <span class="nx">xx</span> <span class="o">&gt;</span> <span class="k">this</span><span class="p">.</span><span class="nx">W</span> <span class="o">+</span> <span class="mi">10</span> <span class="o">||</span> <span class="nx">yy</span> <span class="o">&lt;</span> <span class="o">-</span><span class="mi">10</span> <span class="o">||</span> <span class="nx">yy</span> <span class="o">&gt;</span> <span class="k">this</span><span class="p">.</span><span class="nx">H</span> <span class="o">+</span> <span class="mi">10</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="k">this</span><span class="p">.</span><span class="nx">spawn</span><span class="p">(</span><span class="nx">pt</span><span class="p">);</span>                                        <span class="c1">// reborn when spent or off-screen
+</span></span></span><span class="line"><span class="cl"><span class="p">}</span></span></span></code></pre></div>
+
+<p>This generally cooks the CPU, but we can limit it by capping the pixel ratio. A soft trail
+field gains nothing from full retina resolution, and fill cost scales with the <em>square</em> of that ratio:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-js" data-lang="js"><span class="line"><span class="cl"><span class="k">this</span><span class="p">.</span><span class="nx">dpr</span> <span class="o">=</span> <span class="nb">Math</span><span class="p">.</span><span class="nx">min</span><span class="p">(</span><span class="nb">window</span><span class="p">.</span><span class="nx">devicePixelRatio</span> <span class="o">||</span> <span class="mi">1</span><span class="p">,</span> <span class="mf">1.5</span><span class="p">);</span>   <span class="c1">// cap the pixel ratio
+</span></span></span><span class="line"><span class="cl"><span class="k">this</span><span class="p">.</span><span class="nx">canvas</span><span class="p">.</span><span class="nx">width</span> <span class="o">=</span> <span class="nx">w</span> <span class="o">*</span> <span class="k">this</span><span class="p">.</span><span class="nx">dpr</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="k">this</span><span class="p">.</span><span class="nx">canvas</span><span class="p">.</span><span class="nx">height</span> <span class="o">=</span> <span class="nx">h</span> <span class="o">*</span> <span class="k">this</span><span class="p">.</span><span class="nx">dpr</span><span class="p">;</span></span></span></code></pre></div>
+
+<p>The loop is currently throttled to 30 frames a second rather than running at the
+display&rsquo;s full refresh rate. With the slow drift of the field the difference is
+imperceptible.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-js" data-lang="js"><span class="line"><span class="cl"><span class="nx">loop</span> <span class="o">=</span> <span class="p">(</span><span class="nx">now</span><span class="p">)</span> <span class="p">=&gt;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="k">if</span> <span class="p">(</span><span class="o">!</span><span class="k">this</span><span class="p">.</span><span class="nx">running</span><span class="p">)</span> <span class="k">return</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">requestAnimationFrame</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="nx">loop</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">  <span class="k">if</span> <span class="p">(</span><span class="nx">now</span> <span class="o">-</span> <span class="k">this</span><span class="p">.</span><span class="nx">lastFrame</span> <span class="o">&lt;</span> <span class="k">this</span><span class="p">.</span><span class="nx">MIN_DT</span><span class="p">)</span> <span class="k">return</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">  <span class="k">this</span><span class="p">.</span><span class="nx">lastFrame</span> <span class="o">=</span> <span class="nx">now</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">  <span class="k">this</span><span class="p">.</span><span class="nx">drawFrame</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl">  <span class="k">this</span><span class="p">.</span><span class="nx">time</span> <span class="o">+=</span> <span class="mf">0.016</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">  <span class="k">if</span> <span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="nx">stage</span><span class="p">.</span><span class="nx">animatedMap</span> <span class="o">&amp;&amp;</span> <span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="nx">_mapTick</span> <span class="o">=</span> <span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="nx">_mapTick</span> <span class="o">|</span> <span class="mi">0</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">%</span> <span class="mi">15</span> <span class="o">===</span> <span class="mi">0</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="k">this</span><span class="p">.</span><span class="nx">renderMap</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl"><span class="p">};</span></span></span></code></pre></div>
+
+<p>The velocity itself is the numerical $\nabla^{\perp}\psi$ from earlier, and each demo
+only animates while it&rsquo;s scrolled into view.</p>
+<hr>
+<p>Of course these changes leave the per-frame particle work unchanged in shape. With
+the hardcoded amounts I get 9600 trig calls and 400 draws per frame. Going from the
+default settings I had before and assuming a 120 Hz display is used, we run it 4x
+fewer per second. And folding the DPR cap, the full-screen trail-fill scales as:
+</p>
+$$fps \times \text{dpr}^2$$<p>, so we go from </p>
+$$120 \times 2^2$$<p> to </p>
+$$30 \times 1.5^2$$<p>
+and thereby have an additional 7x fewer pixels pushed per second.</p>
+<hr>
+<p>Some more pragmatic changes were adding a mobile detection, and running the render engine
+in a self-contained function rather than in the main thread so it never competes with
+scrolling/interaction. And of course, adding a button to turn it off entirely. I didn&rsquo;t
+have time to do full <em>perf</em> testing yet but at least btop tells me there&rsquo;s a noticeable
+improvement.</p>
+<p><strong>Note</strong> I have not much Javascript experience, so the code can probably be improved in many
+places. For this I mostly cared about the mathematics of it. Also, I did not write the 3d demo version
+in this particular article myself, but used Claude for it.</p>
 
 
   </div>
 
   <footer class="post-footer">
     <ul class="post-tags">
-      <li><a href="http://localhost:58247/tags/math/">Math</a></li>
+      <li><a href="http://localhost:50815/tags/math/">Math</a></li>
     </ul>
 <nav class="paginav">
-  <a class="prev" href="http://localhost:58247/posts/mac-book-filing/">
+  <a class="prev" href="http://localhost:50815/posts/mac-book-filing/">
     <span class="title">« Prev</span>
     <br>
     <span>I also filed the edges off my MacBook</span>
   </a>
-  <a class="next" href="http://localhost:58247/posts/losing-context/">
+  <a class="next" href="http://localhost:50815/posts/losing-context/">
     <span class="title">Next »</span>
     <br>
     <span></span>

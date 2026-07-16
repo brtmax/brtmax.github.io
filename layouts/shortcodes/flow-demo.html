@@ -1,0 +1,9 @@
+{{- $stage := .Get "stage" | default (.Get 0) -}}
+<figure class="flow-demo" data-stage="{{ $stage }}">
+  <canvas></canvas>
+  <div class="flow-demo-controls"></div>
+</figure>
+{{- if not (.Page.Store.Get "flowDemosLoaded") -}}
+<script src="{{ "js/flow-demos.js" | relURL }}" defer></script>
+{{- .Page.Store.Set "flowDemosLoaded" true -}}
+{{- end -}}

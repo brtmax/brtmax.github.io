@@ -2,23 +2,23 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Coffee Machine Maintenance on brt.fyi</title>
-    <link>http://localhost:58247/tags/coffee-machine-maintenance/</link>
+    <link>http://localhost:50815/tags/coffee-machine-maintenance/</link>
     <description>Recent content in Coffee Machine Maintenance on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:58247/images/papermod-cover.png</url>
-      <link>http://localhost:58247/images/papermod-cover.png</link>
+      <url>http://localhost:50815/images/papermod-cover.png</url>
+      <link>http://localhost:50815/images/papermod-cover.png</link>
     </image>
     <generator>Hugo -- 0.159.2</generator>
     <language>en</language>
     <copyright>©Max Bretschneider </copyright>
     <lastBuildDate>Sat, 03 May 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:58247/tags/coffee-machine-maintenance/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:50815/tags/coffee-machine-maintenance/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Moccamaster KBG Select Repair and Cleaning Guide</title>
-      <link>http://localhost:58247/posts/moccamaster-repair/</link>
+      <link>http://localhost:50815/posts/moccamaster-repair/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:58247/posts/moccamaster-repair/</guid>
+      <guid>http://localhost:50815/posts/moccamaster-repair/</guid>
       <description>Complete disassembly, cleaning and repair guide for Moccamaster KBG Select coffee makers. Step-by-step instructions for fixing leaks, cleaning, and maintenance with photos.</description>
     </item>
   </channel>

@@ -1,0 +1,24 @@
+{{- /*
+  Embed a marked region of a source file, syntax-highlighted, so the post
+  always shows the real code. Mark regions in the source with:
+      // #region NAME
+      ...code...
+      // #endregion
+  Usage: {{< codesnippet file="static/js/flow-demos.js" region="NAME" lang="js" dedent="6" >}}
+*/ -}}
+{{- $file := .Get "file" -}}
+{{- $region := .Get "region" -}}
+{{- $lang := .Get "lang" | default "js" -}}
+{{- $dedent := .Get "dedent" | default "0" -}}
+{{- $content := os.ReadFile $file -}}
+{{- $parts := split $content (printf "// #region %s" $region) -}}
+{{- if lt (len $parts) 2 -}}
+  {{- errorf "codesnippet: region %q not found in %s" $region $file -}}
+{{- end -}}
+{{- $body := index (split (index $parts 1) "// #endregion") 0 -}}
+{{- $body = replaceRE "(?m)[ \t]+$" "" $body -}}
+{{- $body = trim $body "\r\n" -}}
+{{- if ne $dedent "0" -}}
+  {{- $body = replaceRE (printf "(?m)^ {%s}" $dedent) "" $body -}}
+{{- end -}}
+{{ highlight $body $lang "" }}

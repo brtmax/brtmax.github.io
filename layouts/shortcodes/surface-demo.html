@@ -1,0 +1,8 @@
+<figure class="surface-demo">
+  <canvas></canvas>
+  <span class="surface-demo-hint">drag to rotate</span>
+</figure>
+{{- if not (.Page.Store.Get "surface3dLoaded") -}}
+<script src="{{ "js/surface3d.js" | relURL }}" defer></script>
+{{- .Page.Store.Set "surface3dLoaded" true -}}
+{{- end -}}
