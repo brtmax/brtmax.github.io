@@ -2,7 +2,6 @@
 title: "Prime Flow Field Background"
 date: 2026-07-16
 draft: false
-hiddenInHomeList: false 
 tags: ["math"]
 ShowToc: false
 summary: "This websites background"

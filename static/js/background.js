@@ -195,7 +195,7 @@ document.addEventListener("DOMContentLoaded", () => {
       st.id = "bg-toggle-style";
       st.textContent = "#bg-toggle{position:fixed;left:14px;bottom:14px;z-index:60;width:34px;height:34px;" +
         "border-radius:50%;border:1px solid var(--border,rgba(128,128,128,.4));background:var(--entry,rgba(128,128,128,.14));" +
-        "color:var(--primary,#8a8a8a);font-size:12px;line-height:1;cursor:pointer;opacity:.4;padding:0;" +
+        "color:var(--primary,#8a8a8a);font-size:12px;line-height:1;cursor:pointer;opacity:.6;padding:0;" +
         "display:flex;align-items:center;justify-content:center;transition:opacity .2s}" +
         "#bg-toggle:hover,#bg-toggle:focus-visible{opacity:1}";
       document.head.appendChild(st);
