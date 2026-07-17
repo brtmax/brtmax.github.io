@@ -2,23 +2,23 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Algorithms on brt.fyi</title>
-    <link>http://localhost:60872/tags/algorithms/</link>
+    <link>http://localhost:61927/tags/algorithms/</link>
     <description>Recent content in Algorithms on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:60872/images/papermod-cover.png</url>
-      <link>http://localhost:60872/images/papermod-cover.png</link>
+      <url>http://localhost:61927/images/papermod-cover.png</url>
+      <link>http://localhost:61927/images/papermod-cover.png</link>
     </image>
     <generator>Hugo -- 0.159.2</generator>
     <language>en</language>
     <copyright>©Max Bretschneider </copyright>
     <lastBuildDate>Fri, 28 Nov 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:60872/tags/algorithms/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:61927/tags/algorithms/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>leiden-flamegraph</title>
-      <link>http://localhost:60872/posts/leiden-flamegraph/</link>
+      <link>http://localhost:61927/posts/leiden-flamegraph/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:60872/posts/leiden-flamegraph/</guid>
+      <guid>http://localhost:61927/posts/leiden-flamegraph/</guid>
       <description>A C++ implementation of the Leiden algorithm</description>
     </item>
   </channel>

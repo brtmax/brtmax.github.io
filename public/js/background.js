@@ -7,11 +7,13 @@ document.addEventListener("DOMContentLoaded", () => {
     const ctx = canvas.getContext("2d");
     let cfg = null, pal = null, bg = "#000";
     let W = 0, H = 0, dpr = 1, cx = 0, cy = 0, scale = 1, minDt = 33.3;
-    let P, driftX, driftY, phaseX, phaseY, pool = [], particles = [], time = 0, timer = 0;
+    let P, pK, invP, driftX, driftY, phaseX, phaseY, pool = [], particles = [], time = 0, timer = 0;
     const vel = { x: 0, y: 0 };
 
     function buildField() {
       P = cfg.primes;
+      pK = P.map((p) => p * cfg.K);            // wavenumber per prime (constant)
+      invP = P.map((p) => 1 / p);              // 1/p amplitude weight (constant)
       driftX = P.map((p, k) => 0.18 + 0.05 * k);
       driftY = P.map((p, k) => 0.13 + 0.045 * k);
       phaseX = P.map((p) => p * 0.7);
@@ -21,10 +23,9 @@ document.addEventListener("DOMContentLoaded", () => {
       const nx = (x - cx) / scale, ny = (y - cy) / scale;
       let u = 0, v = 0;
       for (let k = 0; k < P.length; k++) {
-        const p = P[k];
-        const ax = p * cfg.K * nx + driftX[k] * t + phaseX[k];
-        const ay = p * cfg.K * ny + driftY[k] * t + phaseY[k];
-        const w = 1 / p;
+        const ax = pK[k] * nx + driftX[k] * t + phaseX[k];
+        const ay = pK[k] * ny + driftY[k] * t + phaseY[k];
+        const w = invP[k];
         u -= w * Math.sin(ax) * Math.sin(ay);
         v -= w * Math.cos(ax) * Math.cos(ay);
       }
