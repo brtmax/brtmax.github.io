@@ -1,11 +1,11 @@
 ---
 title: "Prime Flow Field Background"
-date: 2026-06-14
+date: 2026-07-16
 draft: false
-hiddenInHomeList: true
+hiddenInHomeList: false 
 tags: ["math"]
 ShowToc: false
-summary: "The maths behind the swirly background on this site"
+summary: "This websites background"
 ---
 
 I've gotten some influx of people visiting my webpage recently, and there were many questions about my prime flow field background, so I thought I'd go over it in more detail. There were also some mentions about the poor performance, so I optimized it while I was at it .
@@ -37,29 +37,36 @@ It all reduces to one question, asked at every point: *which way, and how fast?*
 The answer is a function — feed it a location, it returns an arrow (a velocity):
 
 ```js
-field(nx, ny, t, p)   // → [u, v], the velocity at that one point
+field(nx, ny, t)   // → [u, v], the velocity at that one point
 ```
 
 - **`nx`, `ny`** — where we're asking, in the normalized coordinates from above;
 - **`t`** — elapsed time, which lets the field drift; hold it fixed and the field
-  stands still;
-- **`p`** — a handful of parameters that reshape the field.
+  stands still.
 
 Motion is then nothing more than sampling this function, over and over. Each frame,
 a particle looks up the arrow at its own position, takes a small step along it, and
 leaves a fading mark:
 
 ```js
-const [u, v] = field(particle.x, particle.y, t, p);  // the arrow right here
-particle.x += u * dt;                                // step along it
-particle.y += v * dt;                                // ...and repeat next frame
+const [u, v] = field(particle.x, particle.y, t);  // the arrow right here
+particle.x += u * dt;                             // step along it
+particle.y += v * dt;                             // ...and repeat next frame
 ```
 
 Each particle is disposable, born at a random spot with a lifetime of a few seconds. Starting age is also chosen randomly, so they are all out of step rather than blinking in unison. Each particle melts in as it is born and out as it dies (and then gets reborn at a random other spot). 
 
 That whole life is one little function:
 
-{{< codesnippet file="static/js/flow-demos.js" region="spawn" dedent="4" >}}
+```js
+spawn(pt) {
+  pt.x = Math.random() * this.W;                 // a random spot on the canvas
+  pt.y = Math.random() * this.H;
+  pt.life = 60 + Math.random() * 180;            // random lifetime (~2–8s at 30fps)
+  pt.age = Math.random() * pt.life;              // random starting age → all out of sync
+  pt.color = this.palette.colors[(Math.random() * this.palette.colors.length) | 0];
+}
+```
 
 The swirls are emergent and depend on the *landscape* described by our function. We need to define a good one in order to make the swirls appearance feel natural.
 
@@ -83,62 +90,84 @@ $$
 \psi(\tilde{x}, \tilde{y}) = h \, e^{-(\tilde{x}^2 + \tilde{y}^2) / 2\sigma^2}
 $$
 
-{{< codesnippet file="static/js/flow-demos.js" region="psi-swirl" dedent="6" >}}
+```js
+psi(nx, ny) {
+  // one Gaussian hill of height h and width sigma
+  return h * Math.exp(-(nx * nx + ny * ny) / (2 * sigma * sigma));
+}
+```
 
-We don't differentiate that by hand. We just measure the slope of $\psi$
-in each direction and rotate, exactly what $\nabla^{\perp}\psi$ says:
+We work that derivative out once, by hand — the perpendicular gradient of the
+Gaussian is a clean rotation around the peak:
 
-{{< codesnippet file="static/js/flow-demos.js" region="grad-perp" dedent="4" >}}
+$$
+\mathbf{F} = \nabla^{\perp}\psi = \frac{\psi}{\sigma^2}\,(-\tilde{y},\; \tilde{x})
+$$
+
+So the background never differentiates anything at run time; it evaluates a
+closed-form velocity directly (the full field's is in *Implementation* below).
 
 I've added a small demo in the top right corner displaying a miniature screen and the hill placed inside of it. The actual behavior can be adjusted by dragging `peak height` below zero and turning the hill into a pit, thereby reversing the swirl. 
 to turn the hill into a pit and watch the swirl reverse.
 
 {{< flow-demo stage="swirl" >}}
 
-Visually it is easier three dimensions, tracking a single particle. The shadow on the floor traces the path you'd see from straight above.
+Visually it is best in three dimensions, tracking a single particle. The shadow on the floor traces the path you'd see from straight above.
 
 {{< surface-demo >}}
 
+I've added a second hill to show how the particle behaves in the full landscape. It never leaves it's elevation, but it's path is determined by the different hills that intersect at the same elevation. The velocity changes depending on the slope, so technically it keeps speeding up and slowing down again, but this is not fully visible since the lifetime of a particle is typically not long enough to observe this fully.
+
 ## A grid of swirls
 
-One bump makes one swirl. To fill the screen we need a landscape full of hills and
+One bump makes one swirl. To fill the screen we need such a landscape full of hills and
 pits and the simplest one that repeats is a product of two sine waves:
 
 $$
 \psi(\tilde{x}, \tilde{y}) = \sin(k\tilde{x})\,\cos(k\tilde{y})
 $$
 
-{{< codesnippet file="static/js/flow-demos.js" region="psi-follow" dedent="6" >}}
+```js
+psi(nx, ny) {
+  const k = 2.2;
+  // the 1/k keeps the flow speed steady as k changes (differentiating multiplies by k)
+  return Math.sin(k * nx) * Math.cos(k * ny) / k;
+}
+```
 
 Call that egg-carton. 
 
 {{< flow-demo stage="follow" >}}
 
 So we need to get from this orderly, tidy grid to a scattered one that never quite repeats. 
-in.
 
 ## Stacking waves
 
-A single wave gives a perfectly regular grid, because its landscape repeats on a
-fixed pitch. In order to break that regularity we need add more waves and sum them up. We chose $p$ out of a set of primes. 
+In order to break that regularity we need add more waves and sum them up. We chose $p$ out of a set of primes. 
 
 $$
 \psi(\tilde{x}, \tilde{y}) = \sum_{p}\; \frac{1}{p^2}\,
 \sin(pK\tilde{x} + \varphi_p)\,\cos(pK\tilde{y} + \phi_p)
 $$
 
-Each term is a grid of its own at wavenumber $pK$ (higher primes → finer grids),
-nudged by a fixed phase and weighted by $1/p^2$ so the big, low-frequency swirls
-lead. (Why $1/p^2$ and not $1/p$? The flow is the *derivative* of $\psi$, and
-differentiating a wave of wavenumber $pK$ multiplies it by $pK$ — so a $1/p^2$
-weight in the landscape becomes a $1/p$ weight in the flow. We'll come back to it.)
+Each term is a grid of its own at wavenumber $pK$ (with higher primes resulting in finer grids), with a fixed phase and additionally weighted by $1/p^2$ so the big, low-frequency swirls lead. 
 
-{{< codesnippet file="static/js/flow-demos.js" region="psi-primes" dedent="6" >}}
+```js
+psi(nx, ny) {
+  const K = 1.15;
+  const primes = [2, 3, 5, 7, 11, 13];
+  let sum = 0;
+  for (let k = 0; k < primes.length; k++) {
+    const q = primes[k];
+    const ax = q * K * nx + q * 0.7;   // fixed phase (the time-drift comes later)
+    const ay = q * K * ny + q * 1.3;
+    sum += (1 / (q * q)) * Math.sin(ax) * Math.cos(ay);
+  }
+  return sum;
+}
+```
 
-Switch the primes on one at a time. With one wave you get the grid; add a second at
-an incommensurate wavenumber and the peaks start pulling off the lattice; by the
-time all six are on, the mini-map is a scatter of hills and pits with no visible
-repeat — and the swirls follow.
+The demo below shows how it behaves with more and more primes enabled.
 
 {{< flow-demo stage="primes" >}}
 
@@ -154,7 +183,18 @@ Since primes share no common factor besides 1, the tile is as large as it can po
 
 If we'd swap in even wavenumbers for example that share $2$ as the $\gcd$, the tile halves. Now it fits on screen and the pattern visibly tiles.
 
-{{< codesnippet file="static/js/flow-demos.js" region="psi-tiling" dedent="6" >}}
+```js
+psi(nx, ny) {
+  const K = 1.0;
+  const primes = [2, 3, 5, 7, 11, 13];   // swap for [2, 4, 6, …] to watch it tile
+  let sum = 0;
+  for (let k = 0; k < primes.length; k++) {
+    const q = primes[k];
+    sum += (1 / (q * q)) * Math.sin(q * K * nx + q * 0.7) * Math.cos(q * K * ny + q * 1.3);
+  }
+  return sum;
+}
+```
 
 {{< flow-demo stage="tiling" >}}
 
@@ -183,28 +223,62 @@ const ay = q * K * ny + q * 1.3 + (0.08 + 0.025 * k) * t;
 
 ## Implementation & Optimization
 
-A few implementation details, since this runs as a live background behind every page
-and the cost has to stay low.
+A few implementation details, since this runs as a live background and the cost has to stay low (which it didn't at first).
 
 The sketch earlier trimmed some bookkeeping from the real per-frame loop. What actually runs
 is we sample the arrow, step along it, draw a segment with it's brightness dependin on its
-speed, and fades in and out as mentioned. After that, it respawns.
+speed, and fades in and out as mentioned. After that, it respawns. By "Sampling the arrow" 
+I mean we evaluate the closed-form velocity as mentioned before. 
 
-{{< codesnippet file="static/js/flow-demos.js" region="draw-loop" dedent="6" >}}
+```js
+function field(x, y, t) {                          
+  const nx = (x - cx) / scale, ny = (y - cy) / scale;
+  let u = 0, v = 0;
+  for (let k = 0; k < primes.length; k++) {
+    const p = primes[k];
+    const ax = p * K * nx + driftX[k] * t + phaseX[k];
+    const ay = p * K * ny + driftY[k] * t + phaseY[k];
+    u -= (1 / p) * Math.sin(ax) * Math.sin(ay);    
+    v -= (1 / p) * Math.cos(ax) * Math.cos(ay);
+  }
+  vel.x = u; vel.y = v;
+}
+```
+
+and the per-frame loop steps each particle along it, draws the segment, and respawns:
+
+```js
+for (const pt of particles) {
+  field(pt.x, pt.y, time);                                   
+  const sp = Math.sqrt(vel.x * vel.x + vel.y * vel.y);        
+  const nx = pt.x + vel.x * speed, ny = pt.y + vel.y * speed; 
+  const f = Math.min(pt.age, pt.life - pt.age) / 18;          
+  ctx.globalAlpha = baseAlpha * (0.35 + 0.65 * Math.min(sp / maxSpeed, 1)) * Math.min(1, f);
+  ctx.strokeStyle = pt.color;
+  ctx.beginPath(); ctx.moveTo(pt.x, pt.y); ctx.lineTo(nx, ny); ctx.stroke();
+  pt.x = nx; pt.y = ny; pt.age++;
+  if (pt.age >= pt.life || nx < -20 || nx > W + 20 || ny < -20 || ny > H + 20) spawn(pt);
+}
+```
 
 This generally cooks the CPU, but we can limit it by capping the pixel ratio. A soft trail
-field gains nothing from full retina resolution, and fill cost scales with the *square* of that ratio:
+field gains nothing from full retina resolution, and fill cost scales with the square of that ratio:
 
-{{< codesnippet file="static/js/flow-demos.js" region="dpr-cap" dedent="6" >}}
+```js
+const dpr = Math.min(window.devicePixelRatio || 1, dprCap);   // dprCap = 1.5 (on mobile this is 1.25 
+canvas.width = W * dpr;
+canvas.height = H * dpr;
+```
 
-The loop is currently throttled to 30 frames a second rather than running at the
-display's full refresh rate. With the slow drift of the field the difference is 
-imperceptible.
+The loop runs on a timer at about 30 frames a second. 
 
-{{< codesnippet file="static/js/flow-demos.js" region="throttle" dedent="4" >}}
+```js
+function tick() {
+  step();
+  timer = setTimeout(tick, 1000 / fps);}
+```
 
-The velocity itself is the numerical $\nabla^{\perp}\psi$ from earlier, and each demo
-only animates while it's scrolled into view. 
+Each demo now also only animates while it's scrolled into view. 
 
 ---
 
@@ -213,16 +287,20 @@ the hardcoded amounts I get 9600 trig calls and 400 draws per frame. Going from 
 default settings I had before and assuming a 120 Hz display is used, we run it 4x 
 fewer per second. And folding the DPR cap, the full-screen trail-fill scales as:
 $$fps \times \text{dpr}^2$$, so we go from $$120 \times 2^2$$ to $$30 \times 1.5^2$$
-and thereby have an additional 7x fewer pixels pushed per second.
+and thereby have about 7x fewer pixels pushed per second. Still probably not efficient 
+by design, but a good trade-off.
 
 ---
 
-Some more pragmatic changes were adding a mobile detection, and running the render engine
+Some more pragmatic changes were adding a mobile detection, and running the rendering 
 in a self-contained function rather than in the main thread so it never competes with 
-scrolling/interaction. And of course, adding a button to turn it off entirely. I didn't 
+scrolling/interaction. And of course, adding a button to turn it off entirely (bottom left). I didn't 
 have time to do full *perf* testing yet but at least btop tells me there's a noticeable
 improvement.
 
 **Note** I have not much Javascript experience, so the code can probably be improved in many
-places. For this I mostly cared about the mathematics of it. Also, I did not write the 3d demo version
-in this particular article myself, but used Claude for it.
+places. For this I mostly cared about the mathematics of it. Also, I did not write the 3d demo version in this particular article myself, but used Claude to do it.
+
+Thanks for all the questions and comments about it. Really made me re-think the concept and 
+go over some optimizations again. And I finally got around to finishing the write-up because 
+of it!
