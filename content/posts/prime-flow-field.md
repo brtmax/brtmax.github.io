@@ -9,6 +9,8 @@ summary: "This website's background"
 
 I've gotten some influx of people visiting my webpage recently, and there were many questions about my prime flow field background, so I thought I'd go over it in more detail. There were also some mentions about the poor performance, so I optimized it while I was at it .
 
+Feel free to use it: [Repo](https://github.com/brtmax/prime-flow-field)
+
 ---
 
 At it's foundation is a flow field, that's made by particles drifting through a vector field and leaving little fading trails. I'll build it up from scratch as I go along. 
