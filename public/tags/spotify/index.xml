@@ -2,23 +2,23 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Spotify on brt.fyi</title>
-    <link>http://localhost:63635/tags/spotify/</link>
+    <link>http://localhost:63005/tags/spotify/</link>
     <description>Recent content in Spotify on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:63635/images/papermod-cover.png</url>
-      <link>http://localhost:63635/images/papermod-cover.png</link>
+      <url>http://localhost:63005/images/papermod-cover.png</url>
+      <link>http://localhost:63005/images/papermod-cover.png</link>
     </image>
     <generator>Hugo -- 0.159.2</generator>
     <language>en</language>
     <copyright>©Max Bretschneider </copyright>
     <lastBuildDate>Mon, 28 Jul 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:63635/tags/spotify/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:63005/tags/spotify/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Actual Spotify Release Radar</title>
-      <link>http://localhost:63635/posts/actual-release-radar/</link>
+      <link>http://localhost:63005/posts/actual-release-radar/</link>
       <pubDate>Mon, 28 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:63635/posts/actual-release-radar/</guid>
+      <guid>http://localhost:63005/posts/actual-release-radar/</guid>
       <description>Using Spotifys API to recreate real release radar functionality.</description>
     </item>
   </channel>

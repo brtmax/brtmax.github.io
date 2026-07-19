@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" dir="auto" data-theme="dark">
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=63635&amp;path=livereload" data-no-instant defer></script>
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=63005&amp;path=livereload" data-no-instant defer></script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,16 +16,16 @@
 <meta name="keywords" content="Linux, Open Source">
 <meta name="description" content="Summary of my time at the Embedded Linux Conference 2025">
 <meta name="author" content="">
-<link rel="canonical" href="http://localhost:63635/posts/oss/">
+<link rel="canonical" href="http://localhost:63005/posts/oss/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.d9419833564d122f2ac29dfa57dd5b5295fac2899c3af8dfb995da7d658afe4d.css" integrity="sha256-2UGYM1ZNEi8qwp36V91bUpX6womcOvjfuZXafWWK/k0=" rel="preload stylesheet" as="style">
-<link rel="icon" href="http://localhost:63635/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:63635/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:63635/favicon-32x32.png">
-<link rel="apple-touch-icon" href="http://localhost:63635/apple-touch-icon.png">
-<link rel="mask-icon" href="http://localhost:63635/safari-pinned-tab.svg">
+<link rel="icon" href="http://localhost:63005/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:63005/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:63005/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:63005/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:63005/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" hreflang="en" href="http://localhost:63635/posts/oss/">
+<link rel="alternate" hreflang="en" href="http://localhost:63005/posts/oss/">
 <noscript>
     <style>
         #theme-toggle,
@@ -60,7 +60,7 @@
 </script>
 
 
-<meta property="og:url" content="http://localhost:63635/posts/oss/">
+<meta property="og:url" content="http://localhost:63005/posts/oss/">
   <meta property="og:site_name" content="brt.fyi">
   <meta property="og:title" content="Open Source Summit Europe & Embedded Linux Conference">
   <meta property="og:description" content="Summary of my time at the Embedded Linux Conference 2025">
@@ -71,9 +71,9 @@
     <meta property="article:modified_time" content="2025-08-30T11:54:29+02:00">
     <meta property="article:tag" content="Linux">
     <meta property="article:tag" content="Open Source">
-      <meta property="og:image" content="http://localhost:63635/images/papermod-cover.png">
+      <meta property="og:image" content="http://localhost:63005/images/papermod-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="http://localhost:63635/images/papermod-cover.png">
+<meta name="twitter:image" content="http://localhost:63005/images/papermod-cover.png">
 <meta name="twitter:title" content="Open Source Summit Europe &amp; Embedded Linux Conference">
 <meta name="twitter:description" content="Summary of my time at the Embedded Linux Conference 2025">
 
@@ -87,13 +87,13 @@
       "@type": "ListItem",
       "position":  1 ,
       "name": "Posts",
-      "item": "http://localhost:63635/posts/"
+      "item": "http://localhost:63005/posts/"
     }, 
     {
       "@type": "ListItem",
       "position":  2 ,
       "name": "Open Source Summit Europe \u0026 Embedded Linux Conference",
-      "item": "http://localhost:63635/posts/oss/"
+      "item": "http://localhost:63005/posts/oss/"
     }
   ]
 }
@@ -111,18 +111,18 @@
   "articleBody": "I was lucky enough to be able to attend the Open Source Summit Europe 2025 in Amsterdam last week. The event was hosted by the Linux Foundation and covered all sorts of topics ranging from cloud and containerization to embedded systems and AI (I think it is mandatory to mention AI at least five times in every article now?). The next couple of posts will be my attempt at summarizing the experience and some of the stuff I learned.\nMy interests range more towards the Linux Kernel Development, embedded systems and source control topics, which is reflected in the talks and workshops I visited. I am sure the talks from the other domains were just as educative, and if you are intersted in that, you should consider going! Next year will be in Prague\nDay One I missed the opening keynote sessions thanks to the efficiency of the German public transport system. Luckily, I arrived just in time to listen to Daniel Stenbergs talk “giants, standing on the shoulders of”. Daniel is really a great public speaker (and a great writer too! As the title suggests, the talk was about how giants, i.e. big companies, are standing on the shoulders of small, often unpaid development teams or single develoeprs like Daniel himself, while often providing relatively sparse support to the projects they so heavily rely on. To add to this, costs to provide services like curl keep rising. In several ways this is caused by AI: either through people that use AI to generate (often wrong and misleading) bug reports and issues, or more directly through the high impact of webscraping on pages like curl.se. While I had heard of the general issue before through the latest episode of Binaergewitter, I was unaware of the scale of this and it was interesting to see this impact in a numerical way. Daniel reported that of the roughly 65 TB of bandwith curl.se serves each month, only 0.01% (!) are actual tarball downloads. Current proposed solutions like robots.txt are insufficient and a proper one is yet to be found.\nSpace Grade Linux The second talk was about the Space Grade Linux SIG project and it was held by Ramon Roche. It initially focused on the current state of Linux in space, apparently Starlink is the biggest deployment right now. Some of the big advantages of Linux like lower energy consumption and increased safety due to a more reliable OS are even bigger when it comes to space and launching rockets. What makes it difficult right now is that most missions are one off and there is a big lack in standards currently. Even more interesting to me was that one of the main challenges is that space-grade Linux requires radiation tolerant operating systems, as well as radiation resistant hardware. Things like cosmic radiation and solar flares carry high-energy particles and can cause bit flips and change transistor behavior. Some of the things they do to solve that that were mentioned were radiation hardening (designing hardware accordingly, like thicker gate oxides and architectural redundancy), and memory scrubbing or RCC on the OS side. Memory Scrubbing periodically scans system memory and checks for errors using ECC. RCC just uses more redundancy and then cross checks outputs.\nAll in all very interesting. They also mentioned @cellskeggs MIT Master Thesis about Vivid: An Operating System Kernel for Radiation-Tolerant Flight Control which explores the use of redundant multithreading in that context.\nWhat have we found in Git Repos? This talk by Marta Rybczynska was a report covering what Ygreky broader risks there are in the metadata contained in Git repositories. Marta started by discussing whether it’s actually possible to remove a commit from history. More or less obviously the answer was no, maybe on a self-hosted git but otherwise no. She mentioned this blog post by Joe Leon covering how to access data from deleted forks, deleted repositories and even private repositories. Rotate your keys often.\nMy First Kernel Driver This was one of my favourite parts about the Summit. It was a workshop hosted by Hans de Goede. We were given an USB (ch341t) to qwiic converter and a qwiic sht40 temperature/humidity sensor. In the end we wrote our own (very simple) kernel driver for the sensor which offered sysfs attributes to provide temperature and humidity readings. This was a lot of fun and I learned many things. I’ll try to do a detailed summary of this workshop too.\nDay Two The first talk on the second day was by Dirk Hondel, titled “Why open matters”. We should think about how much of the essence of our projects (PRs, comments, issues, …) is owned and locked away by one of the largest copmanies in the world. He mentioned a good example, more specifically GitHub turning off certain repositories which contained malicious code related to crypto. Obviously he was not talking about whether turning those repositories off itself was the right decision, but simply that Microsoft has the power to do so. We should consider how much of what we are doing every day in our projects is no longer under our control.\nWe need to invest in a healthy open source infrastructure, for that whenever we can we should consider self-hosted alternatives.\nThree Decades in Kernel Land Jonathan Corbet talked about the many lessons learned during the over 30 years that the Linux kernel project has been going on. The talk was a tour of how the kernel got to where it is, and I’m just going to list a couple of lessons he mentioned that I found were especially noteworthy:\nLicensing really does matter Important projects need lawyers Invest in tools! 10 years without source code management system. Anytime we do invest in tools, it pays off many times over. Proprietary software is an unreliable solution. Integrate changes early. Get finished code to users quickly Stabilization takes a long time Stabilize in parallel with feature development Upstream first AMD opens up (2007). Patient engagement with companies eventually pays off. From the 2011 kernel.org break-in: Development infrastructure needs professional management We do long term projects well PREEMPT_RT support Also: Safer langauges, C is dangeours! Rust in the kernel and belief that it will be the face of Linux development going forward. Discussion on lwn.net Status of Embedded Linux Tim Bird and Marta Rybczynksa! The full talk is available here and far too detailed to name everything. Again, PREEMPT_RT support. Talks about the boot time special interest group, AT_EXECVE_CHECK, patches with AI slop, Sasha Levin’s patch generated by AI, performance gains in EXT4, Automotive Grade Linux, Realtime \u0026 Lazy Preemption, a lot of Rust talk, and many more topics.\nIdentifying safety weaknesses and fault propagation in the Linux kernel This talk was by Igor Stoppa from NVIDIA. The “holy grail” right now is linux based safe systems. The kernel is not safe by default, and can interfere with itself and with processes. The talk focused on injecting failures to identify data structures which are particularly relevvant from a safety perspective, specifically about failures which don’t immediately cause a clean crash but lead to slow system degredation.\nInterrupts - The Hidden World of Linux Performance - Shaghayegh Tavakoli This was about interrupts and how Linux handles them in two stages: HardIRQ for urgent work, and SoftIRQ for deferred cleanup in a safer context. They have a big impact on real-time performance and explain why low CPU usage doesn’t always mean an idle system. You can check how much CPU time interrupts are using with tools like top or by looking at /proc/interrupts, which shows each interrupt per CPU. As a developer, you can influence this by batching your work—writing large chunks of data at once instead of byte by byte—to reduce the number of interrupts. Hidden workloads like this are everywhere, and batching is a simple way to make your programs more efficient. Interrupts have a high impact on real-time performance. Interrupts are what causes the unpredictabillity\nWhat to do?\nListen to the kernel (tools like top, can see how much percentage of kernel is actually used on interrupts) Look at proc/interrupts (cat /proc/interrupts) each row shows each unique interrupts and columns each unique CPu processor and description shows which has caused the interrupt! also very interesting, did not know that You can also influence how many interrupts your program generates. Simple concept, use LESS I/O. Batch your work! Instead of writing byte by byte into a file, bundle the data into batches and do one large request!\nThe Interrupt Iceberg. Low CPU does not mean an Idle system! It might just be distracted. Hidden workloads are often hardware and software interrupts! Most practical takeaway: directly influence this as developers by batching data.\nDay Three Automotive Grade Linux - Walt Miner Walter Miner (Project Manager at the Linux Foundation and such a nice guy!) talked about the Automotive Grade Linux project. He gave a quick overview, where AGL is like Mercedes-Benz (yay!) Vans, and the complete Toyota and Lexus line mainly. For example Toyota put flutter embedded into their vehicles, and also the general move from Tizen to Yocto as pimary upstream. Walt joined AGL more than ten years ago and gave a lessons-learned style conclusion which I’m again going to list:\nLesson one: Get on the same page. Way too many mail lists. Cut down to a single dev mail list that covers everything. Lesson two: Embrace change. UCB is dramatically different n 2025 from first release in 2015. Change should be organic. Also on the financial side from companies: easier to contribute cash than to contribute FTE/developers AGL releases aquarium. Lesson three: Educate the industry. Very few automotive OEMS had OS contribution process. It is very hard for automotive copmanies to contribute code (I’ve experienced this myself). The legal process can bog everything down. OSPO EG solution can help with that. ALso things like slide decks to educate senior management about the benefits. Embedded Linux Conference Closing Game: Cheers to 20 Years! Tim Bird as Grandmoff Tarkin Although this was my first time at ECL, I could see why everyone was sad when Tim Bird announced that he would be stepping down from the Program Committee Chair for the Embedded Linux Conference. The closing games were a lot of fun, involving Star Wars costumes and technical and nerd trivia question games. Topics covered were doom, the airspeed velocity of unladen swallows, and rock, paper, scissor. Unfortunately I lost during the Rock, Paper, Scissors round, but I did of course get the answer to the airspeed velocity of unladen swallows right (it depends if it’s an African or European one).\nGit Mini Summit The conference ended with a number of different mini summits you could attend, I chose to go to the Git Mini Summit.\nGitButler CLI - Scott Chacon After some technical difficulties with the local hardware {GitHub, GitButler} Co-Founder Scott Chacon started the event off smoothly with a sneak peek into new features of the GitButler CLI. While I haven’t used it yet (at least not extensively), I keep hearing a lot of good things about JJ, and GitButler takes some of these concepts and tries to improve upon them. There’s a hybrid CLI/UI approach for more complex git operations, but also one thing I found suprising (since it seems to intuitive) is the ability to work with parallel branches that have stacks where each stack has its own staging area. The short for GitButler operations is but. This ability to assign changes to different branch “lanes” is called Rubbing, so naturally the cli command for this would be\nbut rub You can also do things like splitting commits and marking them so that anything done afterwards is appended to it and so on. All of this is still fully compatible with standard Git commands. I haven’t gotten around to yet but it’s very high up on my bucket list of tools that I want to try.\nReftable Backend - Patrick Steinhart “Steiny” Git has a new way to store references called “reftables”, which will become default with Git 3.0. The talk detailed how they made it very fast, which was really interesting. Traditionally, every ref is stored as a separate file, which becomes inefficient when there are many refs. This can be at least partially adressed by packed references, but reftables takes this further. You can initialize a repo with\ngit init repo --ref-format=reftable to create it with a reftable backend. The existing packed-refs format was not designed with the amount of references some repositories can contain (android has almost one million references). Just a single lookup of a reference requires linearly scanning this file. Even worse, if we need to perform something like atomic pushes that m odify multiple references, the entire file needs to be copied which can be a significant amount of data.\nScan of 866k refs: reading all refs, looking up a single ref by name, and looking up refs by SHA-1. Image source: https://git-scm.com/docs/reftable There's a lot of metadata that can be used to optimize this. These reftables are stored in a binary format customized for reference storage. It's then possible to do many optimizations on this, atomic updates, and conflict checks can be batched. References are sorted which enables linear scans, binary searche lookup, and range scans. A whole lot of things can be done with it and there's a very nice technical explanation about it on the [jgit documentation page](https://github.com/eclipse-jgit/jgit/blob/master/Documentation/technical/reftable.md). Also a more general overview on the git-scm page.\nBranching in a Monorepo - Mark Juggurnauth-Thomas Next up was a talk by Mark Juggurnauth-Thomas, he works in the source control team @Meta in London. Meta uses a large Monorepo, and he talked about some of the unique challenges they faced with that approach. Especially on the scale that Meta is working at, things like merges are very expensive. There are tools to help with this like Sapling, but they generally favor rebases so that everyone moves the repo forward linearly (single straight line of commits instead of branching tree with merges) together. To retain the benefits of branches while working in a monorepo, directories are treated like branches. Sapling supports subtree copy operations, which essentially copy files around while maintaining history, and operations that function like cherry-picks (this is called grafts).\nExtending git without breaking it - Adrian Ratiu Collabora’s session focused on submodules. One issue highlighted was errors when submodules are nested back-to-back, caused by corner cases in naming or encoding. Solutions under consideration include hashing names or combining hashes with encodings while maintaining backwards compatibility. The second topic that Adrian covered was Parallel config-based hooks. This is an ongoing project in which the idea is to modernize git hooks by providing a unified interal hook API. For example hooks should optionally run in paralell, and it should be possible to specify them via configs, have “hook” trace categories and so on. He also gave some insights into their decision process whether parallelism should be on or off by default, which was interesting. Currently it’s sequential for everything, but they are carefully reviewing if/how this can also cause stuff to break and who’s fault it would be then. One option would be to enable it for known-safe hooks. A short talk but again a very interesting overview. It can be found here. Maybe something to keep in mind for Git Committi.\nPanel Discussion - How to ensure the Git community remains healthy The talk (and the summit for me) closed with a panel discussion featuring Emily Shaffer from Google, Daniele Sassoli from GerritForge, and Patrick Steinhardt (“Steiny”) and Karthik Nayak from GitLab. The panel focused on ways to encourage more contributions to Git and on strategies for restoring the importance of commit messages in the development process. Especially the last topic was something I didn’t really consider until then but now notice it more and more. There’s some interesting write-ups on this online. I found some comments about squash-merges being the culprit reasonable, although the whole debate on Hackernews about this was rather livid.\nImpressions from Amsterdam! Especially since I don’t like “bigger” cities, I was really suprised about how much I enjoyed spending time in Amsterdam. It really does not feel like there’s two million people living there. Infrastructure and public transport is great, and overall the city was very clean even in parts not frequented by tourists.\nThe food was another part that I really liked. This was also due to the convention, since we visited Foodhallen in the evening on the second day, where we could taste all kinds of different local dishes. Stroopwaffeln, Pastries, Ballen (Dutch Meatballs), Frites with Mayonaise of course just to name a few. The coffee was also particularly good, and I developed a taste for Vlag.\nAmsterdam was also really thoughtful about things like accessibility. Train stations and such always included elevators, and many of the sidewalks included ramps to make them more wheelchair-friendly.\nAs a German, I do have to mention though that I can't be convinced that Dutch is not just a made up language. ",
   "wordCount" : "2849",
   "inLanguage": "en",
-  "image": "http://localhost:63635/images/papermod-cover.png","datePublished": "2025-08-30T11:54:29+02:00",
+  "image": "http://localhost:63005/images/papermod-cover.png","datePublished": "2025-08-30T11:54:29+02:00",
   "dateModified": "2025-08-30T11:54:29+02:00",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "http://localhost:63635/posts/oss/"
+    "@id": "http://localhost:63005/posts/oss/"
   },
   "publisher": {
     "@type": "Organization",
     "name": "brt.fyi",
     "logo": {
       "@type": "ImageObject",
-      "url": "http://localhost:63635/favicon.ico"
+      "url": "http://localhost:63005/favicon.ico"
     }
   }
 }
@@ -134,7 +134,7 @@
     <header class="header">
     <nav class="nav">
         <div class="logo">
-            <a href="http://localhost:63635/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
+            <a href="http://localhost:63005/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
             <div class="logo-switches">
                 <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
                     <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
@@ -160,17 +160,17 @@
         </div>
         <ul id="menu">
             <li>
-                <a href="http://localhost:63635/about/" title="About">
+                <a href="http://localhost:63005/about/" title="About">
                     <span>About</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:63635/tags/" title="Tags">
+                <a href="http://localhost:63005/tags/" title="Tags">
                     <span>Tags</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:63635/publications/" title="Publications">
+                <a href="http://localhost:63005/publications/" title="Publications">
                     <span>Publications</span>
                 </a>
             </li>
@@ -181,7 +181,7 @@
 
 <article class="post-single">
   <header class="post-header">
-    <div class="breadcrumbs"><a href="http://localhost:63635/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:63635/posts/">Posts</a></div>
+    <div class="breadcrumbs"><a href="http://localhost:63005/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:63005/posts/">Posts</a></div>
     <h1 class="post-title entry-hint-parent">
       Open Source Summit Europe &amp; Embedded Linux Conference
     </h1>
@@ -324,16 +324,16 @@ As a German, I do have to mention though that I can't be convinced that Dutch is
 
   <footer class="post-footer">
     <ul class="post-tags">
-      <li><a href="http://localhost:63635/tags/linux/">Linux</a></li>
-      <li><a href="http://localhost:63635/tags/open-source/">Open Source</a></li>
+      <li><a href="http://localhost:63005/tags/linux/">Linux</a></li>
+      <li><a href="http://localhost:63005/tags/open-source/">Open Source</a></li>
     </ul>
 <nav class="paginav">
-  <a class="prev" href="http://localhost:63635/posts/anki/">
+  <a class="prev" href="http://localhost:63005/posts/anki/">
     <span class="title">« Prev</span>
     <br>
     <span>Anki Decks</span>
   </a>
-  <a class="next" href="http://localhost:63635/posts/blog-recommendations/">
+  <a class="next" href="http://localhost:63005/posts/blog-recommendations/">
     <span class="title">Next »</span>
     <br>
     <span>Blog Recommendations</span>

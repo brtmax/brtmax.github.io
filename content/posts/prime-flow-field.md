@@ -2,9 +2,9 @@
 title: "Prime Flow Field Background"
 date: 2026-07-16
 draft: false
-tags: ["math"]
+tags: ["math", "animation"]
 ShowToc: false
-summary: "This websites background"
+summary: "This website's background"
 ---
 
 I've gotten some influx of people visiting my webpage recently, and there were many questions about my prime flow field background, so I thought I'd go over it in more detail. There were also some mentions about the poor performance, so I optimized it while I was at it .
