@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" dir="auto" data-theme="dark">
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=63848&amp;path=livereload" data-no-instant defer></script>
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,16 +16,16 @@
 <meta name="keywords" content="math, animation">
 <meta name="description" content="This website&rsquo;s background">
 <meta name="author" content="">
-<link rel="canonical" href="http://localhost:63848/posts/prime-flow-field/">
+<link rel="canonical" href="http://localhost:1313/posts/prime-flow-field/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.d9419833564d122f2ac29dfa57dd5b5295fac2899c3af8dfb995da7d658afe4d.css" integrity="sha256-2UGYM1ZNEi8qwp36V91bUpX6womcOvjfuZXafWWK/k0=" rel="preload stylesheet" as="style">
-<link rel="icon" href="http://localhost:63848/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:63848/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:63848/favicon-32x32.png">
-<link rel="apple-touch-icon" href="http://localhost:63848/apple-touch-icon.png">
-<link rel="mask-icon" href="http://localhost:63848/safari-pinned-tab.svg">
+<link rel="icon" href="http://localhost:1313/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" hreflang="en" href="http://localhost:63848/posts/prime-flow-field/">
+<link rel="alternate" hreflang="en" href="http://localhost:1313/posts/prime-flow-field/">
 <noscript>
     <style>
         #theme-toggle,
@@ -60,7 +60,7 @@
 </script>
 
 
-<meta property="og:url" content="http://localhost:63848/posts/prime-flow-field/">
+<meta property="og:url" content="http://localhost:1313/posts/prime-flow-field/">
   <meta property="og:site_name" content="brt.fyi">
   <meta property="og:title" content="Prime Flow Field Background">
   <meta property="og:description" content="This website’s background">
@@ -71,9 +71,9 @@
     <meta property="article:modified_time" content="2026-07-16T00:00:00+00:00">
     <meta property="article:tag" content="Math">
     <meta property="article:tag" content="Animation">
-      <meta property="og:image" content="http://localhost:63848/images/papermod-cover.png">
+      <meta property="og:image" content="http://localhost:1313/images/papermod-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="http://localhost:63848/images/papermod-cover.png">
+<meta name="twitter:image" content="http://localhost:1313/images/papermod-cover.png">
 <meta name="twitter:title" content="Prime Flow Field Background">
 <meta name="twitter:description" content="This website&rsquo;s background">
 
@@ -87,13 +87,13 @@
       "@type": "ListItem",
       "position":  1 ,
       "name": "Posts",
-      "item": "http://localhost:63848/posts/"
+      "item": "http://localhost:1313/posts/"
     }, 
     {
       "@type": "ListItem",
       "position":  2 ,
       "name": "Prime Flow Field Background",
-      "item": "http://localhost:63848/posts/prime-flow-field/"
+      "item": "http://localhost:1313/posts/prime-flow-field/"
     }
   ]
 }
@@ -111,18 +111,18 @@
   "articleBody": "I’ve gotten some influx of people visiting my webpage recently, and there were many questions about my prime flow field background, so I thought I’d go over it in more detail. There were also some mentions about the poor performance, so I optimized it while I was at it .\nFeel free to use it: Repo\nAt it’s foundation is a flow field, that’s made by particles drifting through a vector field and leaving little fading trails. I’ll build it up from scratch as I go along.\nFlow Field A flow field is a rule that hands you an arrow at every point $(x, y)$:\n$$ \\mathbf{F}(x, y) = \\big(u(x, y),\\; v(x, y)\\big) $$Here $u$ is how fast to move horizontally and $v$ how fast to move vertically. At each frame the particle checks the arrow where it stands and takes a small step along it:\n$$ x \\leftarrow x + u\\,\\Delta t, \\qquad y \\leftarrow y + v\\,\\Delta t $$Doing that per particle while also fading the old trails a little each frames draws the desired effect.\nThe field, as a function We sample each point over and over again:\nfield(nx, ny, t) nx, ny — where we’re asking, in the normalized coordinates from above; t — elapsed time, which lets the field drift const [u, v] = field(particle.x, particle.y, t); particle.x += u * dt; particle.y += v * dt; We choose a random spot on the canvas, a random lifetime within certain limits, color, and a random starting age:\nspawn(pt) { pt.x = Math.random() * this.W; pt.y = Math.random() * this.H; pt.life = 60 + Math.random() * 180; pt.age = Math.random() * pt.life; pt.color = this.palette.colors[(Math.random() * this.palette.colors.length) | 0]; } Additionally, the particles “melt” in and out, which is accentuated by the trail. The swirls emerge and depend on the landscape described by our function. We need to define a good one in order to make the swirls appearance feel natural.\nOne swirl Any such landscape can be described as a collection of hills of different heights, $\\psi(\\tilde{x}, \\tilde{y})$: hills where $\\psi$ is large, pits where it is small. The velocity we hand the particles is the perpendicular gradient at the current location in the landscape:\n$$ \\mathbf{F} = \\nabla^{\\perp}\\psi = \\left(\\frac{\\partial \\psi}{\\partial \\tilde{y}},\\; -\\frac{\\partial \\psi}{\\partial \\tilde{x}}\\right) $$The ordinary gradient $\\nabla\\psi$ points straight uphill; by rotating it a quarter turn we make the particles run along the contour lines of $\\psi$ instead of across them. The contour might be extended by other hills that intersect, but ultimately they are closed loops so the flow just goes round and round resulting in the swirl effect. As a bonus, since particles ride contour lines, they never drain into a point, so the flow never collects into clumps.\nThe simplest possible landscape is described by a single Gaussian hill, of height $h$ and width $\\sigma$:\n$$ \\psi(\\tilde{x}, \\tilde{y}) = h \\, e^{-(\\tilde{x}^2 + \\tilde{y}^2) / 2\\sigma^2} $$psi(nx, ny) { // one Gaussian hill of height h and width sigma return h * Math.exp(-(nx * nx + ny * ny) / (2 * sigma * sigma)); } We work that derivative out once, by hand — the perpendicular gradient of the Gaussian is a clean rotation around the peak:\n$$ \\mathbf{F} = \\nabla^{\\perp}\\psi = \\frac{\\psi}{\\sigma^2}\\,(-\\tilde{y},\\; \\tilde{x}) $$At runtime, we never differentiate anything, but evaluate the closed-form velocity directly.\nI’ve added a small demo in the top right corner displaying a miniature screen and the hill placed inside of it. The actual behavior can be adjusted by dragging peak height below zero and turning the hill into a pit, thereby reversing the swirl. to turn the hill into a pit and watch the swirl reverse.\nVisually it is best in three dimensions, tracking a single particle. The shadow on the floor traces the path you’d see from straight above.\ndrag to rotate I’ve added a second hill to show how the particle behaves in the full landscape. It never leaves it’s elevation and would eventually loop, but it’s path is determined by the different hills that intersect at the same elevation. The velocity changes depending on the slope, so technically it keeps speeding up and slowing down again, but this is not as apparent since the lifetime of a particle is typically not long enough to observe it.\nA grid of swirls One bump makes one swirl. To fill the screen we need such a landscape full of hills and pits and the simplest one that repeats is a product of two sine waves:\n$$ \\psi(\\tilde{x}, \\tilde{y}) = \\sin(k\\tilde{x})\\,\\cos(k\\tilde{y}) $$psi(nx, ny) { const k = 2.2; // the 1/k keeps the flow speed steady as k changes return Math.sin(k * nx) * Math.cos(k * ny) / k; } Call that “egg-carton”.\nSo we need to get from this orderly, tidy grid to a scattered one that never quite repeats.\nStacking waves In order to break that regularity we need add more waves and sum them up. We chose $p$ out of a set of primes.\n$$ \\psi(\\tilde{x}, \\tilde{y}) = \\sum_{p}\\; \\frac{1}{p^2}\\, \\sin(pK\\tilde{x} + \\varphi_p)\\,\\cos(pK\\tilde{y} + \\phi_p) $$Each term is a grid of its own at wavenumber $pK$ (with higher primes resulting in finer grids), with a fixed phase and additionally weighted by $1/p^2$ so the big, low-frequency swirls lead.\npsi(nx, ny) { const K = 1.15; const primes = [2, 3, 5, 7, 11, 13]; let sum = 0; for (let k = 0; k \u003c primes.length; k++) { const q = primes[k]; const ax = q * K * nx + q * 0.7; const ay = q * K * ny + q * 1.3; sum += (1 / (q * q)) * Math.sin(ax) * Math.cos(ay); } return sum; } The demo below shows how it behaves with more and more primes enabled.\nPrimes Almost any mix of waves stacked would result in a scattered grid, but we care about repetition. A sum of waves repeats only where all of its terms line up again, so at the least common multiple of their periods. Wave $p$ has period $2\\pi/(pK)$, so the whole field repeats on a tile of size\n$$ \\text{tile} = \\frac{2\\pi}{\\gcd(\\text{wavenumbers}) \\cdot K}. $$Since primes share no common factor besides 1, the tile is as large as it can possibly be, $2\\pi/K$, which is sized to go past the edge of the screen.\nIf we’d swap in even wavenumbers for example that share $2$ as the $\\gcd$, the tile halves. Now it fits on screen and the pattern visibly tiles, which also looks cool but is not so desirable in my case.\npsi(nx, ny) { const K = 1.0; const primes = [2, 3, 5, 7, 11, 13]; let sum = 0; for (let k = 0; k \u003c primes.length; k++) { const q = primes[k]; sum += (1 / (q * q)) * Math.sin(q * K * nx + q * 0.7) * Math.cos(q * K * ny + q * 1.3); } return sum; } To make the effect of the even numbers more visible, I’ve left the demo a little more zoomed out than it would typically be.\nMaking it breathe Another addition to make it seem less like a snapshot is my making the landscape drift/breathe over time. We change each wave’s phase slightly, each at varying rates. The idea is to make it sort of resemble clouds going past in the sky.\nConcretely, the this is done by keeping a clock that ticks forward a little each frame; that clock is fed into every wave’s phase, each with a small rate of its own:\nthis.time += 0.016; const ax = q * K * nx + q * 0.7 + (0.10 + 0.03 * k) * t; const ay = q * K * ny + q * 1.3 + (0.08 + 0.025 * k) * t; Implementation \u0026 Optimization A few implementation details, since this runs as a live background and the cost has to stay low (which it didn’t at first).\nThe sketch earlier trimmed some bookkeeping from the real per-frame loop. What actually runs is we sample the arrow, step along it, draw a segment with it’s brightness dependin on its speed, and fades in and out as mentioned. After that, it respawns. By “Sampling the arrow” I mean we evaluate the closed-form velocity as mentioned before.\nfunction field(x, y, t) { const nx = (x - cx) / scale, ny = (y - cy) / scale; let u = 0, v = 0; for (let k = 0; k \u003c primes.length; k++) { const p = primes[k]; const ax = p * K * nx + driftX[k] * t + phaseX[k]; const ay = p * K * ny + driftY[k] * t + phaseY[k]; u -= (1 / p) * Math.sin(ax) * Math.sin(ay); v -= (1 / p) * Math.cos(ax) * Math.cos(ay); } vel.x = u; vel.y = v; } and the per-frame loop steps each particle along it, draws the segment, and respawns:\nfor (const pt of particles) { field(pt.x, pt.y, time); const sp = Math.sqrt(vel.x * vel.x + vel.y * vel.y); const nx = pt.x + vel.x * speed, ny = pt.y + vel.y * speed; const f = Math.min(pt.age, pt.life - pt.age) / 18; ctx.globalAlpha = baseAlpha * (0.35 + 0.65 * Math.min(sp / maxSpeed, 1)) * Math.min(1, f); ctx.strokeStyle = pt.color; ctx.beginPath(); ctx.moveTo(pt.x, pt.y); ctx.lineTo(nx, ny); ctx.stroke(); pt.x = nx; pt.y = ny; pt.age++; if (pt.age \u003e= pt.life || nx \u003c -20 || nx \u003e W + 20 || ny \u003c -20 || ny \u003e H + 20) spawn(pt); } This generally cooks the CPU, but we can limit it by capping the pixel ratio. A soft trail field gains nothing from full retina resolution, and fill cost scales with the square of that ratio:\nconst dpr = Math.min(window.devicePixelRatio || 1, dprCap); // dprCap = 1.5 (on mobile this is 1.25 canvas.width = W * dpr; canvas.height = H * dpr; The loop runs on a timer at about 30 frames a second.\nfunction tick() { step(); timer = setTimeout(tick, 1000 / fps);} Each demo now also only animates while it’s scrolled into view.\nOf course these changes leave the per-frame particle work unchanged in shape. With the hardcoded amounts I get 9600 trig calls and 400 draws per frame. Going from the default settings I had before and assuming a 120 Hz display is used, we run it 4x fewer per second. And folding the DPR cap, the full-screen trail-fill scales as: $$fps \\times \\text{dpr}^2$$, so we go from $$120 \\times 2^2$$ to $$30 \\times 1.5^2$$ and thereby have about 7x fewer pixels pushed per second. Still probably not efficient by design, but a good trade-off.\nOverall, the dominant term is clearly the fill since it theoreticlaly touches millions of pixels. Compared to that, the trig work is tiny. I thought about using a field LUT, but since it just trades the trig work for interpolation, it wouldn’t improve the results much since the trig isn’t the real bottleneck anyways. The $\\frac{1}{p}$ are also precomputed (although the code snippets here leave this out for better explainability).\nSome more pragmatic changes were adding a mobile detection, and running the rendering in a self-contained function rather than in the main thread so it never competes with scrolling/interaction. And of course, adding a button to turn it off entirely (bottom left). I didn’t have time to do full perf testing yet but at least btop tells me there’s a noticeable improvement.\nNote I have not much Javascript experience, so the code can probably be improved in many places. For this I mostly cared about the mathematics of it. Also, I did not write the 3d demo version in this particular article myself, but used Claude to do it.\nThanks for all the questions and comments about it. Really made me re-think the concept and go over some optimizations again. And I finally got around to finishing the write-up because of it! Also, Armin Ronacher’s beautiful website header served somewhat as inspiration for it, initially I also wanted some lavalamp like look (which I’ve deviated from obviously).\n",
   "wordCount" : "2021",
   "inLanguage": "en",
-  "image": "http://localhost:63848/images/papermod-cover.png","datePublished": "2026-07-16T00:00:00Z",
+  "image": "http://localhost:1313/images/papermod-cover.png","datePublished": "2026-07-16T00:00:00Z",
   "dateModified": "2026-07-16T00:00:00Z",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "http://localhost:63848/posts/prime-flow-field/"
+    "@id": "http://localhost:1313/posts/prime-flow-field/"
   },
   "publisher": {
     "@type": "Organization",
     "name": "brt.fyi",
     "logo": {
       "@type": "ImageObject",
-      "url": "http://localhost:63848/favicon.ico"
+      "url": "http://localhost:1313/favicon.ico"
     }
   }
 }
@@ -134,7 +134,7 @@
     <header class="header">
     <nav class="nav">
         <div class="logo">
-            <a href="http://localhost:63848/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
+            <a href="http://localhost:1313/" accesskey="h" title="brt.fyi (Alt + H)">brt.fyi</a>
             <div class="logo-switches">
                 <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
                     <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
@@ -160,17 +160,17 @@
         </div>
         <ul id="menu">
             <li>
-                <a href="http://localhost:63848/about/" title="About">
+                <a href="http://localhost:1313/about/" title="About">
                     <span>About</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:63848/tags/" title="Tags">
+                <a href="http://localhost:1313/tags/" title="Tags">
                     <span>Tags</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:63848/publications/" title="Publications">
+                <a href="http://localhost:1313/publications/" title="Publications">
                     <span>Publications</span>
                 </a>
             </li>
@@ -181,7 +181,7 @@
 
 <article class="post-single">
   <header class="post-header">
-    <div class="breadcrumbs"><a href="http://localhost:63848/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:63848/posts/">Posts</a></div>
+    <div class="breadcrumbs"><a href="http://localhost:1313/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:1313/posts/">Posts</a></div>
     <h1 class="post-title entry-hint-parent">
       Prime Flow Field Background
     </h1>
@@ -392,11 +392,16 @@ of it! Also, <a href="https://lucumr.pocoo.org/about/">Armin Ronacher&rsquo;s</a
 
   <footer class="post-footer">
     <ul class="post-tags">
-      <li><a href="http://localhost:63848/tags/math/">Math</a></li>
-      <li><a href="http://localhost:63848/tags/animation/">Animation</a></li>
+      <li><a href="http://localhost:1313/tags/math/">Math</a></li>
+      <li><a href="http://localhost:1313/tags/animation/">Animation</a></li>
     </ul>
 <nav class="paginav">
-  <a class="next" href="http://localhost:63848/posts/on-tennis/">
+  <a class="prev" href="http://localhost:1313/posts/the-design-of-everyday-things/">
+    <span class="title">« Prev</span>
+    <br>
+    <span>The Design of Everyday Things</span>
+  </a>
+  <a class="next" href="http://localhost:1313/posts/on-tennis/">
     <span class="title">Next »</span>
     <br>
     <span>On Tennis</span>
