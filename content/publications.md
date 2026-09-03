@@ -10,7 +10,7 @@ draft: false
 
 <ol>
 <li><span class="pub-authors">Bretschneider, M., Römer, J.</span> <span class="pub-title">Fahrzeug und Verfahren zur Steuerung eines zumindest teilweise automatisiert fahrenden Fahrzeuges</span> <span class="pub-venue">DE 10 2025 113 266 B3, Mercedes-Benz Group AG, granted 2026-04-02</span> <a class="pub-link" href="https://depatisnet.dpma.de/DepatisNet/depatisnet?action=bibdat&docid=DE102025113266B3" target="_blank" rel="noopener">dpma</a></li>
-<li><span class="pub-authors">Bretschneider, M. et al.</span> <span class="pub-title">Pending publication</span> <span class="pub-venue">Mercedes-Benz Group AG, filed</span> <span class="pub-link pub-todo">link TBD</span></li>
+<li><span class="pub-authors">Bretschneider, M., Römer, J.</span> <span class="pub-title">Verfahren zur Steuerung eines automatisiert fahrenden Fahrzeugs</span> <span class="pub-venue">DE 10 2025 126 918 B3, Mercedes-Benz Group AG, granted 2026-08-06</span> <a class="pub-link" href="https://depatisnet.dpma.de/DepatisNet/depatisnet?action=bibdat&docid=DE102025126918B3" target="_blank" rel="noopener">dpma</a></li>
 <li><span class="pub-authors">Bretschneider, M. et al.</span> <span class="pub-title">Pending publication</span> <span class="pub-venue">Mercedes-Benz Group AG, filed</span> <span class="pub-link pub-todo">link TBD</span></li>
 <li><span class="pub-authors">Bretschneider, M. et al.</span> <span class="pub-title">Pending publication</span> <span class="pub-venue">Mercedes-Benz Group AG, filed</span> <span class="pub-link pub-todo">link TBD</span></li>
 </ol>

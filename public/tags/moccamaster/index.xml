@@ -2,23 +2,41 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Moccamaster on brt.fyi</title>
+<<<<<<< HEAD
     <link>http://localhost:60848/tags/moccamaster/</link>
     <description>Recent content in Moccamaster on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
       <url>http://localhost:60848/images/papermod-cover.png</url>
       <link>http://localhost:60848/images/papermod-cover.png</link>
+=======
+    <link>http://localhost:1313/tags/moccamaster/</link>
+    <description>Recent content in Moccamaster on brt.fyi</description>
+    <image>
+      <title>brt.fyi</title>
+      <url>http://localhost:1313/images/papermod-cover.png</url>
+      <link>http://localhost:1313/images/papermod-cover.png</link>
+>>>>>>> e668d4e7e92dc41d3f8a79efbb901e39cc1f045d
     </image>
-    <generator>Hugo -- 0.159.2</generator>
+    <generator>Hugo -- 0.164.0</generator>
     <language>en</language>
     <copyright>©Max Bretschneider </copyright>
     <lastBuildDate>Sat, 03 May 2025 00:00:00 +0000</lastBuildDate>
+<<<<<<< HEAD
     <atom:link href="http://localhost:60848/tags/moccamaster/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Moccamaster KBG Select Repair and Cleaning Guide</title>
       <link>http://localhost:60848/posts/moccamaster-repair/</link>
       <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
       <guid>http://localhost:60848/posts/moccamaster-repair/</guid>
+=======
+    <atom:link href="http://localhost:1313/tags/moccamaster/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Moccamaster KBG Select Repair and Cleaning Guide</title>
+      <link>http://localhost:1313/posts/moccamaster-repair/</link>
+      <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/moccamaster-repair/</guid>
+>>>>>>> e668d4e7e92dc41d3f8a79efbb901e39cc1f045d
       <description>Complete disassembly, cleaning and repair guide for Moccamaster KBG Select coffee makers. Step-by-step instructions for fixing leaks, cleaning, and maintenance with photos.</description>
     </item>
   </channel>

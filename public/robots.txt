@@ -1,3 +1,7 @@
 User-agent: *
 Disallow:
+<<<<<<< HEAD
 Sitemap: http://localhost:60848/sitemap.xml
+=======
+Sitemap: http://localhost:1313/sitemap.xml
+>>>>>>> e668d4e7e92dc41d3f8a79efbb901e39cc1f045d
