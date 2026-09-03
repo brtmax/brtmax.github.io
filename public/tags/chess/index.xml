@@ -2,41 +2,23 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Chess on brt.fyi</title>
-<<<<<<< HEAD
-    <link>http://localhost:60848/tags/chess/</link>
+    <link>http://localhost:61117/tags/chess/</link>
     <description>Recent content in Chess on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:60848/images/papermod-cover.png</url>
-      <link>http://localhost:60848/images/papermod-cover.png</link>
-=======
-    <link>http://localhost:1313/tags/chess/</link>
-    <description>Recent content in Chess on brt.fyi</description>
-    <image>
-      <title>brt.fyi</title>
-      <url>http://localhost:1313/images/papermod-cover.png</url>
-      <link>http://localhost:1313/images/papermod-cover.png</link>
->>>>>>> e668d4e7e92dc41d3f8a79efbb901e39cc1f045d
+      <url>http://localhost:61117/images/papermod-cover.png</url>
+      <link>http://localhost:61117/images/papermod-cover.png</link>
     </image>
-    <generator>Hugo -- 0.164.0</generator>
+    <generator>Hugo -- 0.159.2</generator>
     <language>en</language>
     <copyright>©Max Bretschneider </copyright>
     <lastBuildDate>Tue, 10 Feb 2026 00:00:00 +0000</lastBuildDate>
-<<<<<<< HEAD
-    <atom:link href="http://localhost:60848/tags/chess/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:61117/tags/chess/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>pix2fen</title>
-      <link>http://localhost:60848/posts/pix2fen/</link>
+      <link>http://localhost:61117/posts/pix2fen/</link>
       <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:60848/posts/pix2fen/</guid>
-=======
-    <atom:link href="http://localhost:1313/tags/chess/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>pix2fen</title>
-      <link>http://localhost:1313/posts/pix2fen/</link>
-      <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/pix2fen/</guid>
->>>>>>> e668d4e7e92dc41d3f8a79efbb901e39cc1f045d
+      <guid>http://localhost:61117/posts/pix2fen/</guid>
       <description>CNN to perform OCR for Chessboard -&amp;gt; FEN</description>
     </item>
   </channel>

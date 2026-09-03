@@ -35,6 +35,7 @@ It was alright, about what you'd expect from a sports biography. It did it's job
 
 <br>
 <br>
+<br>
 
  <img src="/images/books-2026/homers-daughter.jpg"
              style="float:right; width:120px; margin:0 0 1em 1em; border-radius:8px;">
@@ -42,6 +43,7 @@ It was alright, about what you'd expect from a sports biography. It did it's job
 **Homers Daughter**, by Robert Graves [^26]. 
 The way Nolan intended it.
 
+<br>
 <br>
 <br>
 <br>

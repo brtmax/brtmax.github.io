@@ -2,41 +2,23 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Graphs on brt.fyi</title>
-<<<<<<< HEAD
-    <link>http://localhost:60848/tags/graphs/</link>
+    <link>http://localhost:61117/tags/graphs/</link>
     <description>Recent content in Graphs on brt.fyi</description>
     <image>
       <title>brt.fyi</title>
-      <url>http://localhost:60848/images/papermod-cover.png</url>
-      <link>http://localhost:60848/images/papermod-cover.png</link>
-=======
-    <link>http://localhost:1313/tags/graphs/</link>
-    <description>Recent content in Graphs on brt.fyi</description>
-    <image>
-      <title>brt.fyi</title>
-      <url>http://localhost:1313/images/papermod-cover.png</url>
-      <link>http://localhost:1313/images/papermod-cover.png</link>
->>>>>>> e668d4e7e92dc41d3f8a79efbb901e39cc1f045d
+      <url>http://localhost:61117/images/papermod-cover.png</url>
+      <link>http://localhost:61117/images/papermod-cover.png</link>
     </image>
-    <generator>Hugo -- 0.164.0</generator>
+    <generator>Hugo -- 0.159.2</generator>
     <language>en</language>
     <copyright>©Max Bretschneider </copyright>
     <lastBuildDate>Fri, 28 Nov 2025 00:00:00 +0000</lastBuildDate>
-<<<<<<< HEAD
-    <atom:link href="http://localhost:60848/tags/graphs/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:61117/tags/graphs/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>leiden-flamegraph</title>
-      <link>http://localhost:60848/posts/leiden-flamegraph/</link>
+      <link>http://localhost:61117/posts/leiden-flamegraph/</link>
       <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:60848/posts/leiden-flamegraph/</guid>
-=======
-    <atom:link href="http://localhost:1313/tags/graphs/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>leiden-flamegraph</title>
-      <link>http://localhost:1313/posts/leiden-flamegraph/</link>
-      <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/leiden-flamegraph/</guid>
->>>>>>> e668d4e7e92dc41d3f8a79efbb901e39cc1f045d
+      <guid>http://localhost:61117/posts/leiden-flamegraph/</guid>
       <description>A C++ implementation of the Leiden algorithm</description>
     </item>
   </channel>
