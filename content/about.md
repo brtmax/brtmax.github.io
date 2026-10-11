@@ -7,7 +7,7 @@ draft: false
 ### About Me
 
 <img src="/images/profile.png" alt="Hello! Me and our cat." width="200" style="float: right; margin: 0 0 1em 1em; border-radius: 8px;">
-Hello! My name is Max Bretschneider, and I am a software engineer from Germany. I am currently pursuing my Master's Degree in Computer Science with a minor in Math at Karlsruhe Institute of Technology. I also work as a student software engineer on cameras and embedded systems.<p>&nbsp;</>
+Hello! My name is Max Bretschneider, I come from the beautiful Lake of Constance and have studied CS at KIT in Karlsruhe. I am located in Switzerland, and work as a SWE at Leica Geosystems on cameras and embedded systems.<p>&nbsp;</>
 
 <br>
     
@@ -37,7 +37,7 @@ Video of one of our victories at the [competition](https://caudri-challenge.de/a
     
 ### Research & Interests 
 
-- Tinkering and automating on Linux, Neovim & OS development
+- Tinkering and automating on Linux & OS development
 - `C++`, `Haskell`, `Python` 
 - Robotics & Automation
 - Autonomous Navigation & AI
